@@ -1,0 +1,54 @@
+{
+  "_id": "8cNcmu5X6oT4drJP",
+  "_key": "!items!8cNcmu5X6oT4drJP",
+  "name": "Light on Your Feet",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Light on Your Feet.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<ul>\n<li><strong>Limitations:</strong> usable only by animals.</li>\n</ul>\n<p>With a running start of 10ft+ (a 10ft Step as this Skill), leap in an arcing trajectory. Unopposed Skill Check; on Success, leap a distance up to Rank x2 feet, height Dex x2 feet.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: distance becomes Rank x3, height becomes Dex x3</li>\n<li>Rank 10: may leap without an arcing trajectory (straight up)</li>\n<li>Rank 15: the leap may last up to Rank in seconds, resembling gliding</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.NjTKlTfldWH8b8UP]{Grulke}, @UUID[Compendium.dcc-carl-content.races.Item.f3rXZhRPyk09CcDh]{Pocket Kuma}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "usable only by animals.",
+    "group": "animal",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "distance becomes Rank x3, height becomes Dex x3"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "may leap without an arcing trajectory (straight up)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "the leap may last up to Rank in seconds, resembling gliding"
+      }
+    ]
+  }
+}

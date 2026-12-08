@@ -1,0 +1,197 @@
+{
+  "_id": "GajMn2eihLQ8Opdg",
+  "_key": "!actors!GajMn2eihLQ8Opdg",
+  "name": "Dwarf Employee",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Dwarf Employee.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dwarf Employee",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "EbyEKNlUm1pzbmH9",
+      "_key": "!actors.items!GajMn2eihLQ8Opdg.EbyEKNlUm1pzbmH9",
+      "name": "Clipboard",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d4+4 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.438 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "5d4+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Enraged Debuff."
+      }
+    },
+    {
+      "_id": "4a1VNmRtxJ0cY4Rw",
+      "_key": "!actors.items!GajMn2eihLQ8Opdg.4a1VNmRtxJ0cY4Rw",
+      "name": "Conducting",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 10ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.438 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "10ft Burst radius",
+        "effect": "Any hit crawler gains the Compliant Debuff: the crawler must make a Cha Stat Check. On Fail, they must obey the Dwarf Conductor's next command."
+      }
+    },
+    {
+      "_id": "JWDCHfcKymALVqSQ",
+      "_key": "!actors.items!GajMn2eihLQ8Opdg.JWDCHfcKymALVqSQ",
+      "name": "Unarmed Attack",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d4+4 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.438 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "5d4+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Stunned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 51,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 32,
+    "tier": "32",
+    "size": 4,
+    "creatureType": "NPC (Dwarf)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 21,
+      "max": 21
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.438 (Chapter 8: Training Day)",
+    "details": {
+      "biography": "<p>Dwarf NPC, Level 32, &quot;Iron Tangle Employee.&quot; Most commonly conductors on Tangle trains; sturdy, surly, mechanically skilled, but ironically trapped in a job the book calls &quot;useless and wasteful&quot; for a Race that despises uselessness and sloth.</p>\n<pre><code>Dwarf. Iron Tangle Employee. Level 32.\n\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n32 / 15+F / 14+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n12 (+4) / 21 (+5) / 51 (+6) / 11 (+4) / 6 (+3)\n\nClipboard: 14+F to hit, 5d4+4 Bludgeoning, 5ft range\n  Any hit crawler gains the Enraged Debuff.\nConducting: 15+F to hit, No damage, 10ft Burst radius\n  Any hit crawler gains the Compliant Debuff: the crawler must make a Cha Stat Check. On Fail, they must obey the Dwarf Conductor&#39;s next command.\nUnarmed Attack: 14+F to hit, 5d4+4 Bludgeoning, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Stunned Debuff.\n\nNotes: Pre-Production Stupor -- When a Dwarf Conductor completes their line/route, they blink out and reset at the depot or station, dazed and highly suggestible until their next shift begins. Crawlers have Advantage on Skill Checks and attacks against them during this window.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.438 (Chapter 8: Training Day)</em></p>",
+      "notes": ""
+    }
+  }
+}

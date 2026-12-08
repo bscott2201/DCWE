@@ -1,0 +1,38 @@
+{
+  "_id": "6yb3XVQSysJHjacl",
+  "_key": "!items!6yb3XVQSysJHjacl",
+  "name": "Frost Maiden",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Frost Maiden.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>A Fey Race of short, ice-skinned, pale-haired humanoids with indomitable mental fortitude, originating from European dark-age folklore. Highly charismatic with elemental ice powers. Strong choice for magic-users, Bards, and Tricksters.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Petite (3)</li>\n<li>+2 Charisma, Intelligence, and Dexterity (each)</li>\n<li>+2 Persuasion Skill</li>\n<li>Melee attacks deal +1d4 Ice damage</li>\n<li>Advantage on Int and Con Stat Checks</li>\n<li>Immunity to mental infirmity</li>\n<li>Their Game Guide becomes their Manager</li>\n<li>Capable of flight for up to 1 minute per scene</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.ZIceaLPAYs7AWZUG]{Elf, High}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.136</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.136",
+    "size": "Petite (3)",
+    "bonuses": [
+      "Size: Petite (3)",
+      "+2 Charisma, Intelligence, and Dexterity (each)",
+      "+2 Persuasion Skill",
+      "Melee attacks deal +1d4 Ice damage",
+      "Advantage on Int and Con Stat Checks",
+      "Immunity to mental infirmity",
+      "Their Game Guide becomes their Manager",
+      "Capable of flight for up to 1 minute per scene"
+    ]
+  }
+}

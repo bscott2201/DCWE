@@ -1,0 +1,41 @@
+{
+  "TYPES": {
+    "Actor": { "crawler": "Crawler", "mob": "Mob / NPC" },
+    "Item": {
+      "skill": "Skill", "spell": "Spell", "attack": "Mob Attack", "class": "Class", "race": "Race",
+      "gear": "Gear", "achievement": "Achievement", "feature": "Feature"
+    }
+  },
+  "DCC": {
+    "Stat": { "str": "Strength", "int": "Intelligence", "con": "Constitution", "dex": "Dexterity", "cha": "Charisma" },
+    "Check": "Check",
+    "EvadeCheck": "Evade Check",
+    "EvadeDifficulty": "Evade Check Difficulty",
+    "Damage": "Damage",
+    "RollDamage": "Roll Damage",
+    "RollEvade": "Roll Evade (selected crawlers)",
+    "DamageMajorFail": "Damage +F (Major Fail)",
+    "DamageCritFail": "Damage x2 (Crit Fail)",
+    "ApplyFull": "Apply",
+    "ApplyHalf": "Apply ½",
+    "ApplyQuarter": "Apply ¼",
+    "ApplyHealSlots": "Heal as slots",
+    "Takes": "takes",
+    "Dying": "DYING",
+    "Dead": "DEAD",
+    "Roll": {
+      "Mode": "Roll Mode", "Advantage": "Advantage", "Normal": "Normal", "Disadvantage": "Disadvantage",
+      "Situational": "Situational bonus", "Difficulty": "Difficulty", "Roll": "Roll"
+    },
+    "Warn": {
+      "SpellUntrained": "Spells can't be cast untrained (Rank 0).",
+      "NoMana": "{name} doesn't have {cost} Mana.",
+      "SelectCrawler": "Select one or more crawler tokens first.",
+      "SelectToken": "Select one or more tokens first."
+    },
+    "Settings": {
+      "Floor": { "Name": "Current Floor", "Hint": "The Floor Number (F) added to Mob Surprise, Evade, attack Difficulties and crawler Evade scores." }
+    },
+    "Sheet": { "Crawler": "Crawler Sheet", "Mob": "Mob Sheet", "Item": "DCC Item Sheet" }
+  }
+}

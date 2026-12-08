@@ -1,0 +1,29 @@
+{
+  "_id": "QQ1bfxJEc3wqAUxx",
+  "_key": "!items!QQ1bfxJEc3wqAUxx",
+  "name": "Enchanted Repeating Crossbow of the Scavenger Mother of Motherers",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Hand/Holding (two hands). A golden ranged weapon that never runs out of basic ammunition, said to be made by Nekhebit for her last faithful warrior; wieldable only by a female.</p>\n<ul>\n<li>Spend 1 AI Favor for an additional Attack with this weapon each round</li>\n<li>Add Str to damage plus +1 per female party member (max +30)</li>\n<li>+15 Dexterity</li>\n<li>+10 Strength</li>\n<li>On Success, the target gains the Birth Defect Debuff (their offspring will be &quot;off,&quot; GM&#39;s choice)</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "hands",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

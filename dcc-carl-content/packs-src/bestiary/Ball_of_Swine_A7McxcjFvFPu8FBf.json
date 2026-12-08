@@ -1,0 +1,166 @@
+{
+  "_id": "A7McxcjFvFPu8FBf",
+  "_key": "!actors!A7McxcjFvFPu8FBf",
+  "name": "Ball of Swine",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Ball of Swine.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ball of Swine",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "ahnrDn2qmLgtnzwl",
+      "_key": "!actors.items!A7McxcjFvFPu8FBf.ahnrDn2qmLgtnzwl",
+      "name": "Assimilated",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Bludgeoning, 5ft range. On an Evade Major Fail or worse, the crawler gains the Held Debuff (caught up in the rolling mass).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.142-143 (Threat Appendix: First Floor Bosses); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.15 (Borough Boss Room flavor: a maze of spiraling corridors around a central courtyard, in the Troglodyte Neighborhood)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Held Debuff (caught up in the rolling mass)."
+      }
+    },
+    {
+      "_id": "xCw1UyAt12ZZLWQl",
+      "_key": "!actors.items!A7McxcjFvFPu8FBf.xCw1UyAt12ZZLWQl",
+      "name": "Bowled Over",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d10+5 Bludgeoning, 40ft Line. On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.142-143 (Threat Appendix: First Floor Bosses); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.15 (Borough Boss Room flavor: a maze of spiraling corridors around a central courtyard, in the Troglodyte Neighborhood)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d10+5",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "40ft Line",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Take Down Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 15,
+    "tier": "15",
+    "size": 7,
+    "creatureType": "Amalgamation",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 1,
+    "health": {
+      "value": 16,
+      "max": 16
+    },
+    "mana": {
+      "value": 4,
+      "max": 4
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.142-143 (Threat Appendix: First Floor Bosses); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.15 (Borough Boss Room flavor: a maze of spiraling corridors around a central courtyard, in the Troglodyte Neighborhood)",
+    "details": {
+      "biography": "<p><strong>Threat Appendix Borough Boss (First Floor).</strong> A 15-foot-tall rolling formation of at least thirty fetish-friendly Tusklings joined together by magic -- one of the Orcish Supremacy&#39;s most formidable battle formations, combining speed, size, and unstoppable momentum into a crushing, unrelenting foe.</p>\n<h2>Stat Block</h2>\n<p><strong>Ball of Swine</strong> -- Borough Boss; Colossal (7), Amalgamation</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>15</td>\n<td>12+F</td>\n<td>14+F</td>\n<td>30+S</td>\n<td>1</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>20 (+5)</td>\n<td>4 (+2)</td>\n<td>50 (+6)</td>\n<td>10 (+4)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Assimilated:</strong> 14+F to hit, 3d6+5 Bludgeoning, 5ft range. On an Evade Major Fail or worse, the crawler gains the Held Debuff (caught up in the rolling mass).\n<strong>Bowled Over:</strong> 15+F to hit, 2d10+5 Bludgeoning, 40ft Line. On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.</p>\n<p><strong>Notes:</strong> <em>Amalgamation</em> -- comprised of 30 unarmed, untrained Tuskling Knights (Level 4) and 30 Tuskling Courtesans (Level 5). Below half Health, the Ball unravels and each Tuskling becomes an individual Mob that must be killed to finish the Boss -- all 60 are disoriented and don&#39;t fight back, each with 0 DR and 2 HB slots of 2 remaining. <em>Constant Momentum</em> -- can instantly change travel direction without losing speed. <em>Snagged</em> -- can be stopped by reducing its traveling space: three successful GM-determined Skill checks from different crawlers; while Snagged, attacks against it have Advantage.</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.142-143 (Threat Appendix: First Floor Bosses); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.15 (Borough Boss Room flavor: a maze of spiraling corridors around a central courtyard, in the Troglodyte Neighborhood)</em></p>",
+      "notes": ""
+    }
+  }
+}

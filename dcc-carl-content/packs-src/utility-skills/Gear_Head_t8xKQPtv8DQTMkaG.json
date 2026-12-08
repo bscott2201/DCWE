@@ -1,0 +1,54 @@
+{
+  "_id": "t8xKQPtv8DQTMkaG",
+  "_key": "!items!t8xKQPtv8DQTMkaG",
+  "name": "Gear Head",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Gear Head.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<ul>\n<li><strong>Limitations:</strong> limited Skill, learnable only via a Race, Class, or item; requires an Engine Stand attachment to an Engineering Table (2,000 gold).</li>\n</ul>\n<p>Builds high-performance engines (Crafting rules, p.221); each +5ft Move is a +1 Bonus Level at the default &quot;10 + Bonus Level x4&quot; Difficulty. Time and Misc. Junk cost follow mundane-item crafting rules. On Success, a custom engine is built.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can add vehicle accessories or build custom vehicles (using Engineering&#39;s crafting rules but this Skill, with no bonus-level limit on custom-crafted items)</li>\n<li>Rank 10: each +10ft Move is a +1 Bonus Level; can be used as a Repair Skill (p.197) when fixing engines</li>\n<li>Rank 15: crafting time for engines/vehicles built around them is halved</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.9cjTKh2YIXd1VFbn]{Engineering}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.7XmkWY0mSXDNePoq]{Vehicles}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "limited Skill, learnable only via a Race, Class, or item; requires an Engine Stand attachment to an Engineering Table (2,000 gold).",
+    "group": "limited",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can add vehicle accessories or build custom vehicles (using Engineering's crafting rules but this Skill, with no bonus-level limit on custom-crafted items)"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "each +10ft Move is a +1 Bonus Level; can be used as a Repair Skill (p.197) when fixing engines"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "crafting time for engines/vehicles built around them is halved"
+      }
+    ]
+  }
+}

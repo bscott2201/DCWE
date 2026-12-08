@@ -1,0 +1,54 @@
+{
+  "_id": "FOKXnVX3hJ6iGTMZ",
+  "_key": "!items!FOKXnVX3hJ6iGTMZ",
+  "name": "Shuriken",
+  "img": "icons/svg/sword.svg",
+  "folder": "CmbWtiCjRua2Sh1F",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Shuriken.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Attack Type:</strong> Ranged, Dex</p>\n<p>A Ranged Weapon Skill.</p>\n<ul>\n<li><strong>Range:</strong> 30ft</li>\n<li><strong>AI Favor:</strong> 1</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Piercing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage, and range becomes 40ft</li>\n<li>Rank 10: +1d4 base damage; may make an extra free Attack with Disadvantage</li>\n<li>Rank 15: +1d4 base damage; may make an extra free Attack with Disadvantage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.mG3MmcsIeprpB09e]{Dagger}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184",
+    "category": "attack",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "ranged",
+    "damage": "1d4",
+    "damageStat": "str",
+    "damageType": "piercing",
+    "range": "30ft",
+    "limitations": "",
+    "group": "ranged-weapon",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d4",
+        "text": "+1d4 base damage, and range becomes 40ft"
+      },
+      {
+        "rank": 10,
+        "dice": "1d4",
+        "text": "+1d4 base damage; may make an extra free Attack with Disadvantage"
+      },
+      {
+        "rank": 15,
+        "dice": "1d4",
+        "text": "+1d4 base damage; may make an extra free Attack with Disadvantage"
+      }
+    ]
+  }
+}

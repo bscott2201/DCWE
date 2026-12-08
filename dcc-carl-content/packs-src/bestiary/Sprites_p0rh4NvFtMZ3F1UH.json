@@ -1,0 +1,166 @@
+{
+  "_id": "p0rh4NvFtMZ3F1UH",
+  "_key": "!actors!p0rh4NvFtMZ3F1UH",
+  "name": "Sprites",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Sprites.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Sprites",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "z3Ae8hjz9wnBGUSf",
+      "_key": "!actors.items!p0rh4NvFtMZ3F1UH.z3Ae8hjz9wnBGUSf",
+      "name": "Pitchfork",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+2 Piercing, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.86",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "2d8+2",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "IQCNPMZ1vceU7M7m",
+      "_key": "!actors.items!p0rh4NvFtMZ3F1UH.IQCNPMZ1vceU7M7m",
+      "name": "Thrown Rock",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+2 Bludgeoning, 30ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.86",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "2d6+2",
+        "damageType": "bludgeoning",
+        "range": "30ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 7,
+    "tier": "7",
+    "size": 1,
+    "creatureType": "Humanoid, Winged Fairy",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 7,
+      "max": 7
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.86",
+    "details": {
+      "biography": "<p>A generic, tiny Fairy-class humanoid the System AI planted throughout @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM#arcadia]{Arcadia} -- a cross between a human and an elf, with plain features many Sprites share. Most can only repeat generic lines (weather small talk, threat warnings), though a few carry real dialogue; they communicate sub-harmonically among themselves. Not always hostile at first (white dot, turning red when annoyed or attacked). A large riled-up gathering (pitchforks and torches) is dangerous enough to burn down fortified positions.</p>\n<h2>Stat Block</h2>\n<p><strong>Sprites</strong> -- Mob; Tiny (1), Humanoid, Winged Fairy</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7</td>\n<td>12+F</td>\n<td>13+F</td>\n<td>20+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>3 (+2)</td>\n<td>3 (+2)</td>\n<td>6 (+3)</td>\n<td>7 (+3)</td>\n<td>7 (+3)</td>\n</tr>\n</tbody></table>\n<p><strong>Pitchfork:</strong> 12+F to hit, 2d8+2 Piercing, 5ft range.\n<strong>Thrown Rock:</strong> 12+F to hit, 2d6+2 Bludgeoning, 30ft range.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.6vk6GPtXcQ13syno]{Shambling Acid Impaler}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.yireYZb5e8C1e89L]{Canis Knights}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ZCvu8q0GjpGaNyo1]{Grimes}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.XqojitVLZhJe7JVl]{Trollogs}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.43YtvKkLhD86d8H6]{Dread Wizard Grimblegore}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.86</em></p>",
+      "notes": ""
+    }
+  }
+}

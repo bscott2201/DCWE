@@ -1,0 +1,135 @@
+{
+  "_id": "OvNwp5vmgoGNiqit",
+  "_key": "!actors!OvNwp5vmgoGNiqit",
+  "name": "Cave Mudge Bonker",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Cave Mudge Bonker.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Cave Mudge Bonker",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "Sav8FckHdPQJPSEp",
+      "_key": "!actors.items!OvNwp5vmgoGNiqit.Sav8FckHdPQJPSEp",
+      "name": "Bonk",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.492-493",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Stunned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 26,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 19,
+    "tier": "L19",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.492-493",
+    "details": {
+      "biography": "<p>Corpulent humanoid, ~4.5ft tall, porcine nose, beady black eyes, sharp teeth, wisps of greasy black hair -- the highest-ranking commoner among the Cave Mudges. Armed with nail-studded wooden clubs. Displaced from their caves by the @UUID[Compendium.dcc-carl-content.bestiary.Actor.bIioZM6CcGZEJnw9]{Drakes}, they&#39;ve taken over the abandoned station. Defeated Bonkers can be looted for a liver (alchemical ingredient rumored to be used in a Potion of Dire Flatulence).</p>\n<pre><code>Cave Mudge Bonker\nMob; Medium (4), Humanoid\n\nLevel: 19    Surprise: 13+F    Evade: 14+F    Move: 20+S    DR: 4\nStr: 26 (+5)   Int: 6 (+3)   Con: 12 (+4)   Dex: 12 (+4)   Cha: 6 (+3)\n\nBonk: 15+F to hit, 3d6+5 Bludgeoning, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Stunned Debuff.\n\nNotes:\nCharge -- Bonkers gain 10ft to their Move when moving toward an opponent they intend to Bonk.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.492-493</em></p>",
+      "notes": ""
+    }
+  }
+}

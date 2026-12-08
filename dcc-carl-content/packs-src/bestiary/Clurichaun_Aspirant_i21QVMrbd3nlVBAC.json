@@ -1,0 +1,166 @@
+{
+  "_id": "i21QVMrbd3nlVBAC",
+  "_key": "!actors!i21QVMrbd3nlVBAC",
+  "name": "Clurichaun Aspirant",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Clurichaun Aspirant.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Clurichaun Aspirant",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "Jntz6JakFcZc0TgD",
+      "_key": "!actors.items!i21QVMrbd3nlVBAC.Jntz6JakFcZc0TgD",
+      "name": "Cough",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8 Poison, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.503-504",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8",
+        "damageType": "poison",
+        "range": "10ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "CvTtPPToS2g72JrP",
+      "_key": "!actors.items!i21QVMrbd3nlVBAC.CvTtPPToS2g72JrP",
+      "name": "Sneeze",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 15ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.503-504",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "15ft Cone",
+        "effect": "Any hit crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 30,
+    "tier": "L30",
+    "size": 3,
+    "creatureType": "Fairy",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 25,
+      "max": 25
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.503-504",
+    "details": {
+      "biography": "<p>Fairy-class Mobs -- hapless trainee &quot;downline consultants&quot; hoping to escape drudgery by pushing Rev-Up poison on desperate Mobs across the Iron Tangle for the @UUID[Compendium.dcc-carl-content.bestiary.Actor.jh6soadKLfhqOFKf]{Krakaren Clone}&#39;s benefit. Sell the highly addictive &quot;Rev-Up&quot; moonshine.</p>\n<pre><code>Clurichaun Aspirant\nMob; Petite (3), Fairy\n\nLevel: 30    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 4\nStr: 13 (+4)   Int: 25 (+5)   Con: 12 (+4)   Dex: 21 (+5)   Cha: 24 (+5)\n\nCough: 15+F to hit, 5d8 Poison, 10ft range\nSneeze: 15+F to hit, No damage, 15ft Cone\n  Any hit crawler gains the Poisoned Debuff.\n\nNotes:\nPromoter -- Sells the highly addictive &quot;Rev-Up&quot; moonshine. Any crawler who drinks it must make a Con Stat Check; on Fail, gains the Shit-Faced Debuff.\n</code></pre>\n<p>A named elite variant, &quot;Clurichaun Aspirant Super Duper Star&quot; (Level 55), appears as @UUID[Compendium.dcc-carl-content.bestiary.Actor.Zf85CccGHGbrlh8K]{Haddley Luanne Montgomery}&#39;s stat block.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.503-504</em></p>",
+      "notes": ""
+    }
+  }
+}

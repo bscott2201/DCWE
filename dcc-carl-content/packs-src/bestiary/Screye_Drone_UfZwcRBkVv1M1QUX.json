@@ -1,0 +1,135 @@
+{
+  "_id": "UfZwcRBkVv1M1QUX",
+  "_key": "!actors!UfZwcRBkVv1M1QUX",
+  "name": "Screye Drone",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Screye Drone.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Screye Drone",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "CmB6a9f6IGVGP0KD",
+      "_key": "!actors.items!UfZwcRBkVv1M1QUX.CmB6a9f6IGVGP0KD",
+      "name": "Weeping Eye Discharge",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>no damage, 25ft range. Any hit crawler gains the Take Down and Fatigued Debuffs.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128-129",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "25ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Take Down and Fatigued Debuffs."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 7,
+    "tier": "7",
+    "size": 2,
+    "creatureType": "Organic Machinery",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "10+S",
+    "dr": 2,
+    "health": {
+      "value": 7,
+      "max": 7
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128-129",
+    "details": {
+      "biography": "<p>The evolved form of @UUID[Compendium.dcc-carl-content.bestiary.Actor.5hjSwRpHTmZIidTy]{Stiggy}&#39;s doorbell-camera surveillance devices (see the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.xqZpHa2jpgCP0TzZ#passive-aggressive-perception]{Quest: Passive (Aggressive) Perception}), cobbled together from harvested Goblin eyes and scrap. Drift through corridors in slow, wobbling patterns, tracking multiple targets at once with several independently-rotating eyes. Not built for combat -- they alert nearby Bugaboos and occasionally relay Stiggy&#39;s own voice to issue orders, threats, or bargains.</p>\n<h2>Stat Block</h2>\n<p><strong>Screye Drone</strong> -- Mob; Small (2), Organic Machinery</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7</td>\n<td>16+F</td>\n<td>13+F</td>\n<td>10+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>6 (+3)</td>\n<td>6 (+3)</td>\n<td>6 (+3)</td>\n<td>6 (+3)</td>\n<td>2 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Weeping Eye Discharge:</strong> 13+F to hit, no damage, 25ft range. Any hit crawler gains the Take Down and Fatigued Debuffs.</p>\n<p><strong>Notes:</strong> <em>Alarm</em> -- when threatened, emits high-pitched chimes that summon nearby Bugaboos. <em>The Eyes Have It</em> -- covered in eyes, hard to Surprise. <em>Hover</em> -- moves through the air as if on the ground; does not fight, but slowly retreats when threatened, shedding viscous fluid and loose eyeballs (the Discharge) as a slippery deterrent to pursuers.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.l4IItBgibu1uf6PQ]{Bugaboo Goblin-Napper}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.vaTzX3OIcehvCSwm]{Bugaboo Socket-Picker}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.n10U2UQSm9sESf3s]{Blind Goblin Survivor}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.bvgrQnbdlTNBqXfZ]{Melon Baller Marvin}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.5hjSwRpHTmZIidTy]{Stiggy}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128-129</em></p>",
+      "notes": ""
+    }
+  }
+}

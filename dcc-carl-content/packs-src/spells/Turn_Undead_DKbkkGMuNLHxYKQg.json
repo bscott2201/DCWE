@@ -1,0 +1,56 @@
+{
+  "_id": "DKbkkGMuNLHxYKQg",
+  "_key": "!items!DKbkkGMuNLHxYKQg",
+  "name": "Turn Undead",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Turn Undead.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;What is dead should stay dead… and far away.&quot;</em></p>\n<p><strong>Type:</strong> Attack, Area of Effect\n<strong>Favored:</strong> Bard, Cleric, &amp; Paladin\n<strong>Mana Cost:</strong> 9\n<strong>Range:</strong> 10ft Cone\n<strong>Duration:</strong> 3 rounds\n<strong>Limitations:</strong> Does not work against Bosses.\n<strong>Cooldown:</strong> 5 minutes</p>\n<p>Make a single Cha-Opposed Spell Check vs. the Undead Mobs in the affected area.</p>\n<p>On Success, the Undead Mob runs away for the duration of the Spell.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +5ft Cone. Duration is 5 rounds.</li>\n<li>Rank 10: +10ft Cone. Duration is 10 rounds.</li>\n<li>Rank 15: +15ft Cone. Duration is 15 rounds. On an Amazing Success or better, the Undead Mob is destroyed.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215",
+    "spellType": "Attack, Area of Effect",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 9,
+    "range": "10ft Cone",
+    "duration": "3 rounds",
+    "cooldown": "5 minutes",
+    "limitations": "Does not work against Bosses.",
+    "isAttack": true,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "+5ft Cone. Duration is 5 rounds."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "+10ft Cone. Duration is 10 rounds."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+15ft Cone. Duration is 15 rounds. On an Amazing Success or better, the Undead Mob is destroyed."
+      }
+    ]
+  }
+}

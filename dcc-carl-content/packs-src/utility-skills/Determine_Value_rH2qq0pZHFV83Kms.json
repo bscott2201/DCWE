@@ -1,0 +1,54 @@
+{
+  "_id": "rH2qq0pZHFV83Kms",
+  "_key": "!items!rH2qq0pZHFV83Kms",
+  "name": "Determine Value",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Determine Value.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> Ranks only increase by magical means.</li>\n</ul>\n<p>Sorts the HUD Inventory by item value (actual gold value not displayed).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Inventory gains type tabs and a history tab tracking item usage and former owners</li>\n<li>Rank 10: can determine what type of loot box an item came from</li>\n<li>Rank 15: the gold value of a newly-added item is displayed</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.4cCcUJ0TyI1MKonU]{Caprid}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Ranks only increase by magical means.",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Inventory gains type tabs and a history tab tracking item usage and former owners"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "can determine what type of loot box an item came from"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "the gold value of a newly-added item is displayed"
+      }
+    ]
+  }
+}

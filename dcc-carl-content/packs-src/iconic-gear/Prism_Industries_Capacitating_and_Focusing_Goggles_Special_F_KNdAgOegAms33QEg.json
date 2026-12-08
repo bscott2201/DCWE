@@ -1,0 +1,29 @@
+{
+  "_id": "KNdAgOegAms33QEg",
+  "_key": "!items!KNdAgOegAms33QEg",
+  "name": "Prism Industries Capacitating and Focusing Goggles, Special Fashion Edition (\"The Princess Donut\")",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Head. Signed and gifted by Princess D&#39;Nadia to Princess Donut.</p>\n<ul>\n<li>Immunity to the Blindness Debuff</li>\n<li>Enhances vision, calibratable across visible-light spectra including heat</li>\n<li>May cast Magic Missile twice with one Action, paying mana as usual and rolling to hit twice</li>\n<li>May cast Magic Missile using two Actions and double the Mana, dealing x2 damage</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "head",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

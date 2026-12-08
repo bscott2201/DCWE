@@ -1,0 +1,17 @@
+{
+  "_id": "dsXUKJopN8lqgCD0",
+  "_key": "!folders!dsXUKJopN8lqgCD0",
+  "name": "Mobs",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

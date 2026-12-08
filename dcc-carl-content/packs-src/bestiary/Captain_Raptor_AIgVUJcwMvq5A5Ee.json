@@ -1,0 +1,197 @@
+{
+  "_id": "AIgVUJcwMvq5A5Ee",
+  "_key": "!actors!AIgVUJcwMvq5A5Ee",
+  "name": "Captain Raptor",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Captain Raptor.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Captain Raptor",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "3Az3eeCqUuAGiEBT",
+      "_key": "!actors.items!AIgVUJcwMvq5A5Ee.3Az3eeCqUuAGiEBT",
+      "name": "Cutlass",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+6 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d8+6",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler immediately gains the Major Injury Debuff."
+      }
+    },
+    {
+      "_id": "q5I7uHmLxn2C0Oa9",
+      "_key": "!actors.items!AIgVUJcwMvq5A5Ee.q5I7uHmLxn2C0Oa9",
+      "name": "Fast Talking",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 20ft Burst Radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "20ft Burst Radius",
+        "effect": "Any hit crawler must make an Int-Opposed Detect Lies Skill check or Int Stat Check at the same Difficulty. On Fail, the crawler is enamored and can do nothing but listen until the start of Captain Raptor's next turn."
+      }
+    },
+    {
+      "_id": "ZBMbbVznNfboTVt2",
+      "_key": "!actors.items!AIgVUJcwMvq5A5Ee.ZBMbbVznNfboTVt2",
+      "name": "Flask Fling",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d10+6 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d10+6",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Shit-Faced Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 32,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 23,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 20,
+    "tier": "20",
+    "size": 4,
+    "creatureType": "NPC (Skyfowl)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 11,
+      "max": 11
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)",
+    "details": {
+      "biography": "<p>Leader of the Broadside settlement -- dashing, debonair, always mid-swagger with a flask on his hip and an inappropriate joke ready. Every kind word is deliberate &quot;birdshit&quot;; his people consider lying to non-Skyfowl an art form and a kindness. His &quot;first mate,&quot; the City Elf Valeer, keeps trying (unconvincingly) to get him to stop drinking -- Valeer is secretly the shapeshifting @UUID[Compendium.dcc-carl-content.bestiary.Actor.lsml6AXGh42hZxog]{Fowl Player} in disguise.</p>\n<pre><code>Captain Raptor. Skyfowl Officer. Level 20.\n\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n20 / 14+F / 14+F / 25+S / 3\n\nStr / Int / Con / Dex / Cha\n32 (+5) / 11 (+4) / 10 (+4) / 13 (+4) / 23 (+5)\n\nCutlass: 16+F to hit, 5d8+6 Slashing, 5ft range\n  On an Evade Major Fail or worse, the crawler immediately gains the Major Injury Debuff.\nFast Talking: 16+F to hit, No damage, 20ft Burst Radius\n  Any hit crawler must make an Int-Opposed Detect Lies Skill check or Int Stat Check at the same Difficulty. On Fail, the crawler is enamored and can do nothing but listen until the start of Captain Raptor&#39;s next turn.\nFlask Fling: 15+F to hit, 4d10+6 Bludgeoning, 10ft range\n  Any hit crawler gains the Shit-Faced Debuff.\n\nNotes: Flight -- Captain Raptor can move through the air as though on the ground.\nLovable Liar -- Captain Raptor gains Advantage on Deception Checks.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#most-fowl-murder-quest-locations-over-city]{Most Fowl Murder} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#most-fowl-murder]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.lsml6AXGh42hZxog]{Fowl Player} -- Valeer is one of his shapeshifted forms</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)</em></p>",
+      "notes": ""
+    }
+  }
+}

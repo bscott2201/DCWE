@@ -1,0 +1,29 @@
+{
+  "_id": "c6fySh6FXIMsgWqi",
+  "_key": "!items!c6fySh6FXIMsgWqi",
+  "name": "Enchanted Pedicure Kit of the Sylph",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>A 12-item foot-care kit; 15 minutes of use activates its benefits (30 hours, requires staying barefoot).</p>\n<ul>\n<li>Add Str Mod a second time to damage from Foot Soldier Attacks</li>\n<li>+3 Smush Skill</li>\n<li>Unbreakable Feet Buff: feet/toes cannot be broken or severed</li>\n<li>Celestially Nimble and Tidy Feet Buff: traps triggered by your footfalls set off an alarm with a 5-second delay before the effect occurs</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "none",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

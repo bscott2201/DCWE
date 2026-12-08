@@ -1,0 +1,228 @@
+{
+  "_id": "jQ2UQNYsBLyfJF74",
+  "_key": "!actors!jQ2UQNYsBLyfJF74",
+  "name": "Pooka",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Pooka.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Pooka",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "KjTiBfkiGR8Kl5O6",
+      "_key": "!actors.items!jQ2UQNYsBLyfJF74.KjTiBfkiGR8Kl5O6",
+      "name": "Mind Devour",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Psychic, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "psychic",
+        "range": "30ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "6AbFeGPAdJvCvRiC",
+      "_key": "!actors.items!jQ2UQNYsBLyfJF74.6AbFeGPAdJvCvRiC",
+      "name": "Head Butt",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+5 Bludgeoning, 10ft range (goat form only)</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+5",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Woozy Debuff."
+      }
+    },
+    {
+      "_id": "eWAaCZg5Ec3pjmoc",
+      "_key": "!actors.items!jQ2UQNYsBLyfJF74.eWAaCZg5Ec3pjmoc",
+      "name": "Sweet Song",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 40ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "40ft Burst radius",
+        "effect": "Any crawler who fails to Evade gains the Unconscious Debuff (prone, no actions; damage wakes them)."
+      }
+    },
+    {
+      "_id": "f17JlIa6EbaS7Kae",
+      "_key": "!actors.items!jQ2UQNYsBLyfJF74.f17JlIa6EbaS7Kae",
+      "name": "Vitamin Shot",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Piercing, 5ft range, Armor-Piercing</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 35,
+    "tier": "35",
+    "size": 2,
+    "creatureType": "Neighborhood Boss (Shapeshifter)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 20,
+      "max": 20
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)",
+    "details": {
+      "biography": "<p><strong>Training Day Neighborhood Boss, Level 35.</strong> A cute, fuzzy goblin-like public face for a much more insidious enemy -- financially tied to the @UUID[Compendium.dcc-carl-content.bestiary.Actor.jh6soadKLfhqOFKf]{Krakaren Clone} somehow. Transforms into a large, angry goat-creature the moment it isn&#39;t mollified or is refused/teased about what it wants. Broadcasts a lulling &quot;Sweet Song&quot; over electronic devices before pouncing to drain minds with Mind Devour; drained victims may be fed to its Krakaren Clone boss or turned loose as ghouls.</p>\n<pre><code>Pooka.\nNeighborhood Boss; Small (2) to Huge (6), Shapeshifter\n\nLevel / Surprise / Evade / Move / DR\n35 / 15+F / 15+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n20 (+5) / 20 (+5) / 50 (+6) / 20 (+5) / 20 (+5)\n\nMind Devour: 15+F to hit, 5d8+5 Psychic, 30ft range\nHead Butt: 15+F to hit, 5d6+5 Bludgeoning, 10ft range (goat form only)\n  On an Evade Major Fail or worse, the crawler gains the Woozy Debuff.\nSweet Song: 15+F to hit, No damage, 40ft Burst radius\n  Any crawler who fails to Evade gains the Unconscious Debuff (prone, no actions; damage wakes them).\nVitamin Shot: 15+F to hit, 4d6+5 Piercing, 5ft range, Armor-Piercing\n  Any hit crawler gains the Poisoned Debuff.\n\nNotes: Transformational -- When attacked, a Pooka transforms into a huge goat.\nYour Friendly Neighborhood Drug Dealer -- If outnumbered, can call upon client Mobs to help fight the crawlers (use other Training Day Mobs as example clients).\n</code></pre>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Gains -2 to Evade while transforming.</li>\n<li>Loud music disrupts its ability to lull enemies to sleep.</li>\n<li>Refusing or teasing it about what it wants angers it -- -2 to attacks while flailing in a tantrum.</li>\n</ul>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.jh6soadKLfhqOFKf]{Krakaren Clone} -- the Pooka&#39;s apparent boss/financial tie</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.444 (Chapter 8: Training Day)</em></p>",
+      "notes": ""
+    }
+  }
+}

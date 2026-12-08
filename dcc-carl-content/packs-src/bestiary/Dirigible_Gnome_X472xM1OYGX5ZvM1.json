@@ -1,0 +1,166 @@
+{
+  "_id": "X472xM1OYGX5ZvM1",
+  "_key": "!actors!X472xM1OYGX5ZvM1",
+  "name": "Dirigible Gnome",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Dirigible Gnome.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dirigible Gnome",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "7mza0MYyXlBUmAxI",
+      "_key": "!actors.items!X472xM1OYGX5ZvM1.7mza0MYyXlBUmAxI",
+      "name": "Gnomish Knock-Knocks",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8 Fire, 50ft range, 10ft Blast radius +10ft Splash</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.604-605",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d8",
+        "damageType": "fire",
+        "range": "50ft range",
+        "area": "10ft Blast radius +10ft Splash",
+        "effect": "Any crawler who fails to Evade gains the Burned Debuff. On an Evade Amazing Success or better, the unstable fuel lands in the cockpit and detonates on the crew instead."
+      }
+    },
+    {
+      "_id": "YxjnlDTERbvV6xUZ",
+      "_key": "!actors.items!X472xM1OYGX5ZvM1.YxjnlDTERbvV6xUZ",
+      "name": "Nose-Dive",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d10 Bludgeoning, 15ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.604-605",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d10",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "15ft Burst radius",
+        "effect": "A last-resort attack that kills the Dirigible Gnome using it."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 26,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 30,
+    "tier": "L30",
+    "size": 3,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 26,
+      "max": 26
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.604-605",
+    "details": {
+      "biography": "<p>Gnomes who took to the skies with aircraft and explosives after growing tired of being looked down on -- then turned that ingenuity into weapons of war on finding enemies in the air. Paranoid, especially toward anything taller than them, and unlikely to hear out a parley request.</p>\n<pre><code>Dirigible Gnome\nMob; Petite (3), Humanoid\n\nLevel: 30    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 25 (+5)   Int: 26 (+5)   Con: 9 (+3)   Dex: 25 (+5)   Cha: 10 (+4)\n\nGnomish Knock-Knocks: 15+F to hit, 4d8 Fire, 50ft range, 10ft Blast radius +10ft Splash\n  Any crawler who fails to Evade gains the Burned Debuff. On an Evade Amazing Success or better, the unstable fuel lands in the cockpit and detonates on the crew instead.\nNose-Dive: 15+F to hit, 5d10 Bludgeoning, 15ft Burst radius\n  A last-resort attack that kills the Dirigible Gnome using it.\n\nNotes:\nFlight -- Can move through the air as if on the ground; stays aloft, making melee attacks difficult.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.RbCukeTLjlSi4wF8]{Dirigible Gnome Commander} (leadership-tier variant used by @UUID[Compendium.dcc-carl-content.bestiary.Actor.dgU7yPBtNswt4CTH]{Braen} and @UUID[Compendium.dcc-carl-content.bestiary.Actor.Z4eln8q0m8AyPFTl]{Diana}).</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.604-605</em></p>",
+      "notes": ""
+    }
+  }
+}

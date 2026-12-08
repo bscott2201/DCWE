@@ -1,0 +1,197 @@
+{
+  "_id": "CvTHUh6zEmBhkN0w",
+  "_key": "!actors!CvTHUh6zEmBhkN0w",
+  "name": "Steph",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Steph.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Steph",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "cTbsy8s36kSomLEs",
+      "_key": "!actors.items!CvTHUh6zEmBhkN0w.cTbsy8s36kSomLEs",
+      "name": "Blue Magnum Look",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 20ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.386-388 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "20ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Paralyzed Debuff."
+      }
+    },
+    {
+      "_id": "Eu6rPcwzgNYchV2L",
+      "_key": "!actors.items!CvTHUh6zEmBhkN0w.Eu6rPcwzgNYchV2L",
+      "name": "Icy Touch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Ice, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.386-388 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "ice",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "pJfRUahytRH8QhUq",
+      "_key": "!actors.items!CvTHUh6zEmBhkN0w.pJfRUahytRH8QhUq",
+      "name": "Piercing Glare",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Piercing, 25ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.386-388 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "piercing",
+        "range": "25ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 27,
+    "tier": "27",
+    "size": 4,
+    "creatureType": "NPC (Elf)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 12,
+      "max": 12
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.386-388 (Chapter 7: Hate High)",
+    "details": {
+      "biography": "<p>King of the Cool Kids at Hate High -- white-blond Elf, &quot;I can fix him&quot; manipulative asshole archetype. Holds copies of every teacher&#39;s test answer key (bribed @UUID[Compendium.dcc-carl-content.bestiary.Actor.O1nYJqb9HwrShuam]{Myron Fowler} to steal them), and lets the other cliques fight each other over the blame while he angles for Prom King. Will pretend to help crawlers if it serves his interests. Working with Coach @UUID[Compendium.dcc-carl-content.bestiary.Actor.N3a4beweP7h1kTvM]{Yakov the Yeti} to protect the football team&#39;s grades.</p>\n<pre><code>Steph. Cool Kid. Level 27.\n\nTeen Bully\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n27 / 14+F / 14+F / 20+S / 3\n\nStr / Int / Con / Dex / Cha\n12 (+4) / 12 (+4) / 10 (+4) / 11 (+4) / 11 (+4)\n\nBlue Magnum Look: 15+F to hit, No damage, 20ft range\n  Any hit crawler gains the Paralyzed Debuff.\nIcy Touch: 15+F to hit, 3d8+5 Ice, 5ft range\nPiercing Glare: 15+F to hit, 3d6+5 Piercing, 25ft range\n  On an Evade Major Fail or worse, the crawler gains the Held Debuff.\n\nNotes: Manipulative -- Crawlers attempting Charisma-based Skills against Steph do so with Disadvantage.\n</code></pre>\n<p>If cornered mid-quest (Stage 4, Library) Steph bolts and triggers a chase rather than fighting to the death; if caught, he can be brought to @UUID[Compendium.dcc-carl-content.bestiary.Actor.N3a4beweP7h1kTvM]{Yakov the Yeti} to make the Boss stand down without a fight.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#hate-high-neighborhood]{Hate High} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#hate-high]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.jyWby7l6KFFCV7WS]{Cool Kid} -- Steph&#39;s clique</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.O1nYJqb9HwrShuam]{Myron Fowler}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.N3a4beweP7h1kTvM]{Yakov the Yeti}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.386-388 (Chapter 7: Hate High)</em></p>",
+      "notes": ""
+    }
+  }
+}

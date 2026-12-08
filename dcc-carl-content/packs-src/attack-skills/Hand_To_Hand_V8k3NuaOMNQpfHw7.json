@@ -1,0 +1,17 @@
+{
+  "_id": "V8k3NuaOMNQpfHw7",
+  "_key": "!folders!V8k3NuaOMNQpfHw7",
+  "name": "Hand To Hand",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

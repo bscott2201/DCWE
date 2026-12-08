@@ -1,0 +1,166 @@
+{
+  "_id": "9iKM0cpI4idlWtec",
+  "_key": "!actors!9iKM0cpI4idlWtec",
+  "name": "Guard Dwarf",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Guard Dwarf.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Guard Dwarf",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "w2LxJVLoqv5MhBLv",
+      "_key": "!actors.items!9iKM0cpI4idlWtec.w2LxJVLoqv5MhBLv",
+      "name": "Stiletto",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>7d8+6 Piercing, 5ft range, Armor-Piercing</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.607",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "7d8+6",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "6tse31SkHYX8ifmx",
+      "_key": "!actors.items!9iKM0cpI4idlWtec.6tse31SkHYX8ifmx",
+      "name": "Grapple",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d6+6 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.607",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d6+6",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 60,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 60,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 75,
+    "tier": "L75",
+    "size": 4,
+    "creatureType": "City Guard",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 30,
+      "max": 30
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.607",
+    "details": {
+      "biography": "<p>The City Guards of The Last Resort. Squat, polite, friendly off duty but consummate professionals on duty; understand Syndicate Standard but speak only ~3 memorized phrases (greeting, goodbye, one unique line each). Wear full plate and carry a slender dagger and small shield; prefer to charge and grapple, ripping foes apart with incredible strength or stabbing repeatedly.</p>\n<pre><code>Guard Dwarf\nMob; Medium (4), City Guard\n\nLevel: 75    Surprise: 15+F    Evade: 16+F    Move: 20+S    DR: 5\nStr: 60 (+6)   Int: 30 (+5)   Con: 60 (+6)   Dex: 50 (+6)   Cha: 30 (+5)\n\nStiletto: 16+F to hit, 7d8+6 Piercing, 5ft range, Armor-Piercing\nGrapple: 16+F to hit, 6d6+6 Bludgeoning, 5ft range\n  Any hit crawler gains the Held Debuff.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.607</em></p>",
+      "notes": ""
+    }
+  }
+}

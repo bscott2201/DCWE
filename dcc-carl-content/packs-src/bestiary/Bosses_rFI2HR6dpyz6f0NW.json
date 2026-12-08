@@ -1,0 +1,17 @@
+{
+  "_id": "rFI2HR6dpyz6f0NW",
+  "_key": "!folders!rFI2HR6dpyz6f0NW",
+  "name": "Bosses",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

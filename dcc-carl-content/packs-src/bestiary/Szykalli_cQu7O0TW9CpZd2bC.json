@@ -1,0 +1,103 @@
+{
+  "_id": "cQu7O0TW9CpZd2bC",
+  "_key": "!actors!cQu7O0TW9CpZd2bC",
+  "name": "Szykalli",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Szykalli.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Szykalli",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 1,
+    "tier": "n/a",
+    "size": 4,
+    "creatureType": "NPC (Arachnid, estranged royalty)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 1,
+      "max": 1
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.594-595, 601",
+    "details": {
+      "biography": "<p>Estranged elder sister of @UUID[Compendium.dcc-carl-content.bestiary.Actor.yUNrQV2FKBQUcz16]{Queen Joro}, vanished with the Scepter of Dominance/Domination before Joro took the throne. Found cocooned in webs deep in Noxavel, alive but trapped a long time; befriends crawlers who help her. Not interested in reclaiming the throne, but wants revenge on Joro. Knows where the Scepter is hidden, but it stays hidden as long as Joro lives -- if freed and helped to kill Joro, she gives the crawlers the Scepter. No numeric stat block printed; also spelled &quot;Szikalli&quot; in one passage.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.594-595, 601</em></p>",
+      "notes": ""
+    }
+  }
+}

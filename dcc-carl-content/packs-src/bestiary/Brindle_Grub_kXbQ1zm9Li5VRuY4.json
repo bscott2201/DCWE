@@ -1,0 +1,135 @@
+{
+  "_id": "kXbQ1zm9Li5VRuY4",
+  "_key": "!actors!kXbQ1zm9Li5VRuY4",
+  "name": "Brindle Grub",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Brindle Grub.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Brindle Grub",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "2x9nHvJhPZDdxAZ7",
+      "_key": "!actors.items!kXbQ1zm9Li5VRuY4.2x9nHvJhPZDdxAZ7",
+      "name": "Chew",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d4+1 Bludgeoning, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.74, 106",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d4+1",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 2,
+    "tier": "2",
+    "size": 2,
+    "creatureType": "Beastly",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "5+S",
+    "dr": 2,
+    "health": {
+      "value": 2,
+      "max": 2
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.74, 106",
+    "details": {
+      "biography": "<p>The Second Floor&#39;s Janitor Mob (the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.ATVoKohw2e06bkCu]{Overview}&#39;s stated example, most visible in the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM#neighborhood-dungeon-mall]{Dungeon Mall}). Large, fuzzy, black-and-brown mottled worms roughly cat-sized. 1 to 15 spawn every time a corpse is created in an area, capping at 5,000 active per quarter; they prioritize eating corpses over attacking crawlers. Enough eating levels a Grub up into a @UUID[Compendium.dcc-carl-content.bestiary.Actor.MJuLowdkYL0QtH0d]{Cow-Tailed Brindle Grub} and eventually a @UUID[Compendium.dcc-carl-content.bestiary.Actor.K0Reb16AmO7HEbV6]{Brindled Vespa} -- destroying corpses stops the leveling-up but not the spawning, and eventually hordes can chase crawlers out of otherwise-secured Neighborhoods.</p>\n<h2>Stat Block</h2>\n<p><strong>Brindle Grub</strong> -- Mob; Small (2), Beastly</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>2</td>\n<td>11+F</td>\n<td>11+F</td>\n<td>5+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 (+1)</td>\n<td>1 (+1)</td>\n<td>7 (+3)</td>\n<td>1 (+1)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Chew:</strong> 11+F to hit, 1d4+1 Bludgeoning, 5ft range.</p>\n<p><strong>Notes:</strong> <em>Janitor Mob</em> -- responsible for cleaning up Floor 2, prioritizes eating corpses, targets crawlers only when no other food is available. The System AI spawns 1-15 Brindle Grubs per death in the area, up to 5,000 active per quarter. <em>Overcrowding</em> -- up to 5 Brindle Grubs can share a space; an entity moving through that space must succeed a Dex Stat Check (Difficulty 4 x number of Grubs present) or step on and kill one, triggering more to spawn to eat the corpse.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.MJuLowdkYL0QtH0d]{Cow-Tailed Brindle Grub}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.K0Reb16AmO7HEbV6]{Brindled Vespa}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.74, 106</em></p>",
+      "notes": ""
+    }
+  }
+}

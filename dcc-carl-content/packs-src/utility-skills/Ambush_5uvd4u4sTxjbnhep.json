@@ -1,0 +1,54 @@
+{
+  "_id": "5uvd4u4sTxjbnhep",
+  "_key": "!items!5uvd4u4sTxjbnhep",
+  "name": "Ambush",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Ambush.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Skilled at appearing out of nowhere. When a Mob is moving toward the crawler (even if generally aware of their presence), make an Int-Opposed Skill Check. On Success, gain a surprise Action before combat starts, attacking with Advantage as an unseen attacker.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: if attacking with the Surprise Action, add an Ambush Rank damage die to the Surprise Attack damage</li>\n<li>Rank 10: other party members rolling this Skill untrained roll normally (not with Disadvantage)</li>\n<li>Rank 15: gain a second bonus Action as a surprise Action (this bonus Action cannot be an Attack)</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "if attacking with the Surprise Action, add an Ambush Rank damage die to the Surprise Attack damage"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "other party members rolling this Skill untrained roll normally (not with Disadvantage)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "gain a second bonus Action as a surprise Action (this bonus Action cannot be an Attack)"
+      }
+    ]
+  }
+}

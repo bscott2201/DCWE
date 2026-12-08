@@ -1,0 +1,166 @@
+{
+  "_id": "EVB4uGjSbnriQMbu",
+  "_key": "!actors!EVB4uGjSbnriQMbu",
+  "name": "Rat Hooligan (Rat Hooligan. Level 4.\nMob; Petite (3), Rat Hybrid\nLevel / Surprise / Evade / Move / DR)",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Rat Hooligan.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Rat Hooligan (Rat Hooligan. Level 4.\nMob; Petite (3), Rat Hybrid\nLevel / Surprise / Evade / Move / DR)",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "piFZdWWEfu7fSQu6",
+      "_key": "!actors.items!EVB4uGjSbnriQMbu.piFZdWWEfu7fSQu6",
+      "name": "Longsword",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d8+2 Slashing, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41-42 (Neighborhood: Serving Warrens); p.63-64 (Quest: Food is Love -- stronger \"premium\" Level 8 tier)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d8+2",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "Dr45f7SiIhYzYsY6",
+      "_key": "!actors.items!EVB4uGjSbnriQMbu.Dr45f7SiIhYzYsY6",
+      "name": "Firebolt Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+2 Fire, 30ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41-42 (Neighborhood: Serving Warrens); p.63-64 (Quest: Food is Love -- stronger \"premium\" Level 8 tier)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d6+2",
+        "damageType": "fire",
+        "range": "30ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 4,
+    "tier": "4",
+    "size": 3,
+    "creatureType": "Mob (Rat Hybrid)",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 4,
+      "max": 4
+    },
+    "mana": {
+      "value": 4,
+      "max": 4
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41-42 (Neighborhood: Serving Warrens); p.63-64 (Quest: Food is Love -- stronger \"premium\" Level 8 tier)",
+    "details": {
+      "biography": "<p>The most intelligent Rat-kin -- trained in both combat and magic, clever, quiet, adaptable; serve as the Serving Warrens&#39; assassins, leaders, and (surprisingly) healers, finishing off wounded Rat-kin with needle-like swords or tending them with healing magic. Mordecai (@UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.HgbciVodMknqhdKu]{Sample Game Guides}) is himself a Rat Hooligan, Level 50.</p>\n<pre><code>Rat Hooligan. Level 4.\n\nMob; Petite (3), Rat Hybrid\n\nLevel / Surprise / Evade / Move / DR\n4 / 12+F / 12+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n3 (+2) / 4 (+2) / 3 (+2) / 3 (+2) / 4 (+2)\n\nLongsword: 12+F to hit, 1d8+2 Slashing, 5ft range\nFirebolt Spell: 12+F to hit, 1d6+2 Fire, 30ft range\nHeal Others Spell: none, -1d4, 10ft range -- heals one target within 10ft for 1d4 Health Bar slots.\n\nNotes: Versatile -- unlike the Brute (raw force) or Shaman (raw fire magic), the Hooligan can do a bit of everything, and many go unnoticed until it&#39;s too late.\n</code></pre>\n<h2>Food is Love Quest Tier: Level 8 &quot;Premium&quot; Rat Hooligan</h2>\n<p>The offspring of an arranged Rat Brute x Rat Shaman marriage -- lean but strong, magically capable but lucid, and considered the Rat-kin&#39;s &quot;premium product,&quot; pampered with pizza dough made from artisanal corpse starch. Fight dirty: set ambushes to pick off isolated targets, retreat to regroup, coordinate well, and taunt their victims throughout.</p>\n<pre><code>Rat Hooligan (Premium). Level 8.\n\nMob; Petite (3), Rat Hybrid\nHealth Bar: 8 slots (12% each)\n\nLevel / Surprise / Evade / Move / DR\n8 / 14+F / 12+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n8 (+3) / 11 (+4) / 3 (+2) / 3 (+2) / 4 (+2)\n\nLongsword: 13+F to hit, 2d8+2 Slashing, 5ft range\nFirebolt Spell: 14+F to hit, 2d6+2 Fire, 30ft range\nHeal Others Spell: none, -1d6, 10ft range -- heals one target within 10ft for 1d6 Health Bar slots.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.yGagamLrzvZ0cACh]{Rat Brute}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.PeFtWbgHBjLfKQTd]{Rat Shaman}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ehePW9os5D97GLsM]{Chef BoyardOoze}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Serving Warrens}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.xqZpHa2jpgCP0TzZ]{Quest: Food is Love}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41-42 (Neighborhood: Serving Warrens); p.63-64 (Quest: Food is Love -- stronger \"premium\" Level 8 tier)</em></p>",
+      "notes": ""
+    }
+  }
+}

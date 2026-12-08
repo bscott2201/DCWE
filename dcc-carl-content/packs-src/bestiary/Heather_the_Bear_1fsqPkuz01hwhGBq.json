@@ -1,0 +1,197 @@
+{
+  "_id": "1fsqPkuz01hwhGBq",
+  "_key": "!actors!1fsqPkuz01hwhGBq",
+  "name": "Heather the Bear",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Heather the Bear.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Heather the Bear",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "QLXQMLidcbF54jsR",
+      "_key": "!actors.items!1fsqPkuz01hwhGBq.QLXQMLidcbF54jsR",
+      "name": "Bear Hug",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.422-423 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    },
+    {
+      "_id": "ZKTgn8pIqJKw3tMd",
+      "_key": "!actors.items!1fsqPkuz01hwhGBq.ZKTgn8pIqJKw3tMd",
+      "name": "Boring Parasites",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d10+6 Piercing, 10ft range, Armor-Piercing</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.422-423 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d10+6",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Mental Intrusion Debuff (parasites talk directly into the crawler's mind, applying the Queasy and Staggered Debuffs)."
+      }
+    },
+    {
+      "_id": "yWAex3Vz9bxHnZ1K",
+      "_key": "!actors.items!1fsqPkuz01hwhGBq.yWAex3Vz9bxHnZ1K",
+      "name": "Worm Claw Whip",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+5 Bludgeoning, 20ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.422-423 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "2d8+5",
+        "damageType": "bludgeoning",
+        "range": "20ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler is pulled 10ft and gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 19,
+    "tier": "19",
+    "size": 5,
+    "creatureType": "Neighborhood Boss (Animal, Fungal)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 11,
+      "max": 11
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.422-423 (Chapter 7: The Show Must Go On)",
+    "details": {
+      "biography": "<p><strong>The Show Must Go On Neighborhood Boss</strong> (registers as one, but fought more like an empowered Mob -- the usual Boss fanfare is absent; still drops a Neighborhood Map on defeat). Once Grimaldi&#39;s Traveling Circus&#39;s beloved roller-skating bear, weeks from retirement when the cataclysm hit. Warped by Scolopendra&#39;s spores into a cruel, relentless hunter with worm-tendril claws -- but a flicker of the real Heather still surfaces, showing shame and sorrow for what she&#39;s become.</p>\n<pre><code>Heather the Bear.\nLevel 19 Neighborhood Boss\n\nNeighborhood Boss; Large (5), Animal\n\nLevel / Surprise / Evade / Move / DR\n19 / 14+F / 15+F / 30+S / 3\n\nStr / Int / Con / Dex / Cha\n21 (+5) / 11 (+4) / 21 (+5) / 22 (+5) / 7 (+3)\n\nBear Hug: 15+F to hit, 3d8+5 Bludgeoning, 5ft range\n  Any hit crawler gains the Held Debuff.\nBoring Parasites: 15+F to hit, 2d10+6 Piercing, 10ft range, Armor-Piercing\n  Any hit crawler gains the Mental Intrusion Debuff (parasites talk directly into the crawler&#39;s mind, applying the Queasy and Staggered Debuffs).\nWorm Claw Whip: 16+F to hit, 2d8+5 Bludgeoning, 20ft range\n  On an Evade Major Fail or worse, the crawler is pulled 10ft and gains the Held Debuff.\n\nNotes: I Got Better -- If Heather is healed by a crawler, her attacks are made with Disadvantage the following round.\nUnbearable -- If Heather fails to deal any damage during a round of combat, she gives up and asks to be put out of her misery.\n</code></pre>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Avoid her Parasites attack.</li>\n<li>She gets blurry-eyed when healed.</li>\n<li>If she deals no damage in a round, she&#39;s asking to be freed/killed (won&#39;t fight back).</li>\n</ul>\n<p>Fighting her is a precursor to earning @UUID[Compendium.dcc-carl-content.bestiary.Actor.AKBBmGLICKylndQI]{Tsarina Signet}&#39;s trust; the crawlers glimpse Heather&#39;s true, sorrowful self mid-fight.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{The Show Must Go On} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.AKBBmGLICKylndQI]{Tsarina Signet}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.evuSpRsTynXdiWw5]{Ringmaster Grimaldi}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.422-423 (Chapter 7: The Show Must Go On)</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "R5IVicxesaIyxoHv",
+  "_key": "!items!R5IVicxesaIyxoHv",
+  "name": "Improvised Explosive Device",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Improvised Explosive Device.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Manipulates explosive material into bombs/traps without a Sapper&#39;s Table (an Explosives Handling Skill Check is needed instead to avoid mishaps while crafting; see Crafting, p.221). On Success, creates the device -- bombs/traps can use timers and triggers more sophisticated than a burning fuse.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: crafting takes half the time</li>\n<li>Rank 10: devices deal d10s of damage instead of the default d6s</li>\n<li>Rank 15: devices can be set to trigger only against a specific Mob, Boss, NPC, or crawler</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.cXQDHs16cjDeWcE9]{Explosives-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "explosives",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "crafting takes half the time"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "devices deal d10s of damage instead of the default d6s"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "devices can be set to trigger only against a specific Mob, Boss, NPC, or crawler"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+<div class="dcc-sheet">
+  <header class="dcc-header">
+    <img class="dcc-portrait" src="{{actor.img}}" data-edit="img" data-action="editImage" alt=""/>
+    <div class="dcc-header-main">
+      <input class="dcc-name" type="text" name="name" value="{{actor.name}}" placeholder="Name"/>
+      <div class="dcc-header-row">
+        <label>Type <select name="system.category">{{selectOptions config.mobCategories selected=system.category}}</select></label>
+        <label>Level <input type="number" name="system.level" value="{{system.level}}"/></label>
+        <label>Tier <input type="text" name="system.tier" value="{{system.tier}}"/></label>
+      </div>
+      <div class="dcc-header-row">
+        <label>Creature <input type="text" name="system.creatureType" value="{{system.creatureType}}"/></label>
+        <label>Size <select name="system.size">{{selectOptions config.sizes selected=system.size}}</select></label>
+      </div>
+    </div>
+  </header>
+
+  <section class="dcc-derived">
+    <div class="dcc-box"><label>Surprise</label><div class="big">{{system.surprise.value}}</div>
+      <span class="small"><input type="number" name="system.surprise.base" value="{{system.surprise.base}}"/> <label><input type="checkbox" name="system.surprise.plusF" {{checked system.surprise.plusF}}/>+F</label></span></div>
+    <div class="dcc-box"><label>Evade</label><div class="big">{{system.evade.value}}</div>
+      <span class="small"><input type="number" name="system.evade.base" value="{{system.evade.base}}"/> <label><input type="checkbox" name="system.evade.plusF" {{checked system.evade.plusF}}/>+F</label></span></div>
+    <div class="dcc-box"><label>Move</label><input type="text" name="system.move" value="{{system.move}}"/></div>
+    <div class="dcc-box"><label>DR</label><input type="number" name="system.dr" value="{{system.dr}}"/></div>
+    {{> "systems/dcc-carl/templates/actor/parts/healthbar.hbs"}}
+    <div class="dcc-box"><label>Mana</label><div><input type="number" name="system.mana.value" value="{{system.mana.value}}"/> / <input type="number" name="system.mana.max" value="{{system.mana.max}}"/></div></div>
+  </section>
+
+  {{> "systems/dcc-carl/templates/actor/parts/stats.hbs"}}
+
+  <div class="dcc-body">
+    {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Attacks" type="attack" items=attacks}}
+    {{#if (or spells.length @root.editable)}}{{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Spells" type="spell" items=spells}}{{/if}}
+    {{#if (or attackSkills.length utilitySkills.length)}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Skills" type="skill" items=attackSkills}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Utility Skills" type="skill" category="utility" items=utilitySkills}}
+    {{/if}}
+    <div class="dcc-header-row"><label>Key Skills <input type="text" name="system.keySkills" value="{{system.keySkills}}"/></label></div>
+    <div class="dcc-header-row"><label>Key Items <input type="text" name="system.keyItems" value="{{system.keyItems}}"/></label></div>
+    <h3>Description</h3>
+    {{formInput systemFields.details.fields.biography name="system.details.biography" value=system.details.biography enriched=enrichedBiography toggled=true}}
+    <h3>GM Notes</h3>
+    {{formInput systemFields.details.fields.notes name="system.details.notes" value=system.details.notes enriched=enrichedNotes toggled=true}}
+    {{#if system.source}}<p class="dcc-source">Source: {{system.source}}</p>{{/if}}
+  </div>
+</div>

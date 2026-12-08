@@ -1,0 +1,103 @@
+{
+  "_id": "7Ux5jGLSWbNttgD1",
+  "_key": "!actors!7Ux5jGLSWbNttgD1",
+  "name": "Yolanda Martinez",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Yolanda Martinez.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Yolanda Martinez",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 1,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.31; par_for_the_course_digital_hi-res_watermarked.pdf p.7 (Ready-to-Play Starter Set framing: Meadow Lark's most experienced nurse, a skilled healer and archer); par_for_the_course_pre-gens.pdf p.21-24 (Ready-to-Play character sheet)",
+    "details": {
+      "biography": "<p>A caregiver at the Meadow Lark Elder Care Facility who descended into the World Dungeon alongside her fellow staff and residents during the Collapse. Known for her friendly demeanor and quick smile -- a beacon of light for those around her despite the Crawl&#39;s harsh conditions, even as terrified as everyone else.</p>\n<blockquote>\n<p>&quot;When the apocalypse came for Yolanda, she didn&#39;t once waver in her dedication to her patients. She was quick to laugh, quick to smile. And even though Yolanda Martinez was just as terrified as the rest of us, she stood her ground against a force she couldn&#39;t possibly hold back.&quot;\n-- Carl</p>\n</blockquote>\n<p>No stat block given in the novel-continuity sources; par_for_the_course_pre-gens.pdf is her first stat-blocked appearance.</p>\n<h2>Starter Set Ready-to-Play Sheet (par_for_the_course_pre-gens.pdf)</h2>\n<p>Human. Class: Not Yet Assigned (Tutorial Floor sheet -- Race/Class isn&#39;t chosen until the Third Floor). Crawler Number 7,450. Move 20/Step 10, AI Favor 1, Size Medium (4), Popularity 0.</p>\n<p><strong>Past Trauma:</strong> &quot;I burned myself out for the good of my family and patients, never letting them suffer if I could push myself just a little further.&quot;\n<strong>Loose End:</strong> &quot;I don&#39;t know if my son is alive, and I keep myself busy because I think about him during quiet moments.&quot;\n<strong>Regret:</strong> blank on the Level 1 sheet; added at Level 6 (see below).</p>\n<h3>Level 1 (Floor 1)</h3>\n<p>Str 2/2 (+1), Int 3/3 (+2), Con 5/5 (+2), Dex 6/6 (+3), Cha 4/4 (+2). HB 10 slots (Con Mod +2 each). Evade 3, DR 0, Max Mana 3.</p>\n<ul>\n<li>Bow: 3+3 to hit (DEX to hit, STR for damage), 1d6+1 Piercing (Range 100ft).</li>\n<li>Unarmed Combat: 3+1 to hit, 1d4+1 Bludgeoning.</li>\n<li>Skills: First Aid 3 (Int+2), Stealth 2 (Dex+2, Int-Opposed), Perception 3 (Int+2), Detect Lies 1 (Int+2, Cha-Opposed), Hide in Shadows 2 (Dex+3, Int-Opposed), Running 1 (Dex+3), Climbing 1 (Str+1), Endurance 1 (Con+2). (Skill rows transcribed as printed; Stealth&#39;s +2 Dex modifier is inconsistent with the character&#39;s +3 Dex Mod elsewhere on the sheet -- likely a print quirk.)</li>\n<li>Gear: Hands/Holding Bow, Torso/Legs Medical Scrubs. Accessories: Quiver with 16 arrows. Hotlist: Heal Spell, 2 Healing Potions.</li>\n</ul>\n<h3>Level 6 (Floor 2)</h3>\n<p>Str 8/6 (+3), Int 5/5 (+2), Con 5/5 (+2), Dex 20/10 (+5), Cha 7/4 (+3). HB 10 slots (Con Mod +2 each). Evade 5, DR 0, Max Mana 5.</p>\n<ul>\n<li>Bow of Arrow Dynamics: 6+5 to hit, 2d6+3 Piercing (two-handed, Range 100ft; Hit by 10+: add 1 Rank damage die/1d6).</li>\n<li>Dagger: 5+3 to hit, 2d4+3 Piercing (Armor-Piercing, ignores DR).</li>\n<li>Skills: First Aid 7 (Int+2; Rank 5 Upgrade: 5-min spend also heals Minor Injury Debuff), Stealth 2 (Dex+5, Int-Opposed), Perception 3 (Int+2), Detect Lies 2 (Int+2, Cha-Opposed), Hide in Shadows 3 (Dex+5, Int-Opposed), Running 4 (Dex+5), Climbing 3 (Str+3), Endurance 2 (Con+2).</li>\n<li>Gear: Hands/Holding Bow of Arrow Dynamics (+10 Dex), Torso/Legs Medical Scrubs. Accessories: Enchanted Quiver of Quintessence (+3 Cha, arrows never fall out, 20 arrows), Silver Ring (+2 Str). Hotlist: Heal Spell, 2 Healing Potions, Dagger.</li>\n<li><strong>Regret (new at this level):</strong> &quot;I carry others&#39; worries and problems with a smile, while their weight crushes me.&quot;</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.g9rkk1bjFmH0jprU]{Imani C}, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.sh87rbammblLMDbd]{Brandon Andrews}, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.XDGbbE3IIWUFJwUn]{Chris Andrews}</p>\n<p class=\"dcc-source\"><em>Source: atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.31; par_for_the_course_digital_hi-res_watermarked.pdf p.7 (Ready-to-Play Starter Set framing: Meadow Lark's most experienced nurse, a skilled healer and archer); par_for_the_course_pre-gens.pdf p.21-24 (Ready-to-Play character sheet)</em></p>",
+      "notes": ""
+    }
+  }
+}

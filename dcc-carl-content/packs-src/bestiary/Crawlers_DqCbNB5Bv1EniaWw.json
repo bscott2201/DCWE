@@ -1,0 +1,17 @@
+{
+  "_id": "DqCbNB5Bv1EniaWw",
+  "_key": "!folders!DqCbNB5Bv1EniaWw",
+  "name": "Crawlers",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

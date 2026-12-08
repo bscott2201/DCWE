@@ -1,0 +1,56 @@
+{
+  "_id": "4aj4PDsdjtpkiqEz",
+  "_key": "!items!4aj4PDsdjtpkiqEz",
+  "name": "Magic Missile",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Magic Missile.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Standard Spell detected. Viewers appreciate the nostalgia.&quot;</em></p>\n<p><strong>Type:</strong> Attack, Force\n<strong>Mana Cost:</strong> 5\n<strong>Range:</strong> Within your line of sight\n<strong>AI Favor:</strong> 1</p>\n<p>From glowing eyes, fingers, or whatever, a streak of pure force shoots out.</p>\n<p><strong>Base Damage:</strong> 1d4 + Int Force</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage, and you can cast the Spell at a higher or lower Mana cost: 3 Mana = -4 damage; 4 Mana = -2 damage; 6 Mana = add 1 Rank damage die.</li>\n<li>Rank 10: +1d4 base damage, and the missiles deal Force and Fire damage. The target gains the Burned Debuff.</li>\n<li>Rank 15: This attack deals base damage x3.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.210</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.210",
+    "spellType": "Attack, Force",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 5,
+    "range": "Within your line of sight",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": true,
+    "damage": "1d4",
+    "damageType": "force",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d4",
+        "text": "+1d4 base damage, and you can cast the Spell at a higher or lower Mana cost: 3 Mana = -4 damage; 4 Mana = -2 damage; 6 Mana = add 1 Rank damage die."
+      },
+      {
+        "rank": 10,
+        "dice": "1d4",
+        "text": "+1d4 base damage, and the missiles deal Force and Fire damage. The target gains the Burned Debuff."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "This attack deals base damage x3."
+      }
+    ]
+  }
+}

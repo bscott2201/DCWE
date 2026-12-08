@@ -1,0 +1,166 @@
+{
+  "_id": "a1N5ZnHhLR4tKS67",
+  "_key": "!actors!a1N5ZnHhLR4tKS67",
+  "name": "Bone Collector",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Bone Collector.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bone Collector",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "7RWvdw17caGGjjDT",
+      "_key": "!actors.items!a1N5ZnHhLR4tKS67.7RWvdw17caGGjjDT",
+      "name": "Grind",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.480-482",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "FrYhCXdqJmR8t0pk",
+      "_key": "!actors.items!a1N5ZnHhLR4tKS67.FrYhCXdqJmR8t0pk",
+      "name": "Pounce",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d4+5 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.480-482",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d4+5",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 19,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 20,
+    "tier": "L20",
+    "size": 5,
+    "creatureType": "Aberration",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.480-482",
+    "details": {
+      "biography": "<p>Enormous amorphous sacks of sagging flesh haunting the Junkyard Jumble&#39;s disassembly floors, resembling a swollen mass of skin stretched over a bowl of pudding. Created when a crawler or NPC&#39;s skeleton is removed and the resulting gelatinous puddle is revitalized through magic and mechanical engineering. Throws itself on moving prey with crushing force, pinning them while internal grinders extract bones and absorb them into its mass -- the largest grow to minivan size, bristling with consumed bone fragments. Patrols the Factory Line alongside @UUID[Compendium.dcc-carl-content.bestiary.Actor.u2U6zjYYXnMwlAVA]{Harvester}s.</p>\n<pre><code>Bone Collector\nMob; Large (5), Aberration\n\nLevel: 20    Surprise: 12+F    Evade: 14+F    Move: 20+S    DR: 4\nStr: 22 (+5)   Int: 3 (+2)   Con: 20 (+5)   Dex: 19 (+4)   Cha: 1 (+1)\n\nGrind: 15+F to hit, 3d8+5 Bludgeoning, 5ft range\nPounce: 15+F to hit, 3d4+5 Bludgeoning, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Held Debuff.\n\nNotes:\nOozy -- A Bone Collector can squeeze through size Small (2) and larger openings.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.480-482</em></p>",
+      "notes": ""
+    }
+  }
+}

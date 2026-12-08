@@ -1,0 +1,166 @@
+{
+  "_id": "FIEwDBxNJJZwUQvI",
+  "_key": "!actors!FIEwDBxNJJZwUQvI",
+  "name": "Rayzer",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Rayzer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Rayzer",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "c3Q2V4stNEUapJmM",
+      "_key": "!actors.items!FIEwDBxNJJZwUQvI.c3Q2V4stNEUapJmM",
+      "name": "Magic Missile Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d4+3 Force, Line of Sight range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.23 (Neighborhood: Bogbricks)",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d4+3",
+        "damageType": "force",
+        "range": "",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "4e2XYauEtI47JqTk",
+      "_key": "!actors.items!FIEwDBxNJJZwUQvI.4e2XYauEtI47JqTk",
+      "name": "Tail Sting",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d4+1 Poison, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.23 (Neighborhood: Bogbricks)",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d4+1",
+        "damageType": "poison",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains The Taint Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 3,
+    "creatureType": "Mob (Beastly)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.23 (Neighborhood: Bogbricks)",
+    "details": {
+      "biography": "<p>A large stingray with eyestalks that flies as easily as its aquatic cousins swim -- hangs upside-down from ceilings or rolls into bundles on the floor to ambush, patient enough to wait up to sixty hours motionless. Alternates magic missiles from its eyestalks with a poison sting. Found throughout @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Bogbricks} -- ceilings, underwater, anywhere it can ambush.</p>\n<pre><code>Rayzer. Level 3.\n\nMob; Petite (2), Beastly\n\nLevel / Surprise / Evade / Move / DR\n3 / 11+F / 13+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n2 (+1) / 1 (+1) / 4 (+2) / 6 (+3) / 1 (+1)\n\nMagic Missile Spell: 11+F to hit, 1d4+3 Force, Line of Sight range\nTail Sting: 11+F to hit, 1d4+1 Poison, 5ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\n\nNotes: Wall Cling -- Rayzers can land vertically or even upside down.\nFlight -- Rayzers can move through the air as though on the ground and hover in place.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.GZI5gWnS8R9rcxcu]{Gobblin' Gators}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.dHJnidi10XKq1Nbg]{Gnawtria}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Bogbricks}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.23 (Neighborhood: Bogbricks)</em></p>",
+      "notes": ""
+    }
+  }
+}

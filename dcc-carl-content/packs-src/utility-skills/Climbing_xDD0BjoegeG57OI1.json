@@ -1,0 +1,54 @@
+{
+  "_id": "xDD0BjoegeG57OI1",
+  "_key": "!items!xDD0BjoegeG57OI1",
+  "name": "Climbing",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "QfIsjmK2Lx2qTsZv",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Climbing.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Strength</p>\n<ul>\n<li><strong>Limitations:</strong> Disadvantage on Attack Checks made while Climbing.</li>\n</ul>\n<p>Not needed for a narrow flight of stairs or being fully roped in, but needed for racing, chasing, rappelling from a burning building, or other dangerous climbing. Unopposed Skill Check every minute (GM may apply Advantage, e.g. previously climbed it, or Disadvantage, e.g. no ropes); on Success, safe progress is made (see Special Forms of Movement, p.70, for distance).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Check every 5 minutes instead of every 1</li>\n<li>Rank 10: Check every 10 minutes; no longer Attack with Disadvantage while climbing</li>\n<li>Rank 15: Check every 15 minutes; other party members rolling this Skill untrained roll normally (not with Disadvantage)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.Nxctt4VeIRLhzfct]{Arachnid}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190",
+    "category": "utility",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Disadvantage on Attack Checks made while Climbing.",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Check every 5 minutes instead of every 1"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Check every 10 minutes; no longer Attack with Disadvantage while climbing"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Check every 15 minutes; other party members rolling this Skill untrained roll normally (not with Disadvantage)"
+      }
+    ]
+  }
+}

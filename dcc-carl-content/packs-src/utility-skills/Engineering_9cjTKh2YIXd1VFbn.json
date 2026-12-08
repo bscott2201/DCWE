@@ -1,0 +1,54 @@
+{
+  "_id": "9cjTKh2YIXd1VFbn",
+  "_key": "!items!9cjTKh2YIXd1VFbn",
+  "name": "Engineering",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Engineering.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<ul>\n<li><strong>Limitations:</strong> cannot create vehicles or high-powered engines (see @UUID[Compendium.dcc-carl-content.utility-skills.Item.t8xKQPtv8DQTMkaG]{Gear Head}).</li>\n</ul>\n<p>Designs and builds moving-parts/fluid/chemical items out of Misc. Junk (see Crafting, p.221) -- watches, water pumps, bullets, etc.; typically no inherent bonuses but may have situational ones. An Engineering Table (Fourth Floor+) eases crafting. Unopposed Skill Check; on Success, the item is created.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: choose a mundane item type to specialize in; Advantage creating that type</li>\n<li>Rank 10: the specialty item can be crafted with a +1 bonus level enchantment</li>\n<li>Rank 15: the specialty item can be crafted with up to +2 bonus level enchantment, taking half the time</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.uFVN042YMpj554kt]{Dwarf, Fathom}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.dhuZeVFetIGPqQsw]{Fabricate}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "cannot create vehicles or high-powered engines (see Gear Head).",
+    "group": "crafting",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "choose a mundane item type to specialize in; Advantage creating that type"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "the specialty item can be crafted with a +1 bonus level enchantment"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "the specialty item can be crafted with up to +2 bonus level enchantment, taking half the time"
+      }
+    ]
+  }
+}

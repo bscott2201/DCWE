@@ -1,0 +1,10 @@
+<section class="dcc-stats">
+  {{#each system.stats as |s key|}}
+  <div class="dcc-stat">
+    <a class="dcc-stat-label" data-action="rollStat" data-stat="{{key}}" data-tooltip="Roll {{s.label}} check">{{s.label}}</a>
+    <input type="number" name="system.stats.{{key}}.value" value="{{s.value}}" min="0"/>
+    <span class="dcc-stat-mod">{{#if (gte s.mod 0)}}+{{/if}}{{s.mod}}</span>
+    <label class="dcc-stat-bonus" data-tooltip="Bonus from gear, class, race">bonus <input type="number" name="system.stats.{{key}}.bonus" value="{{s.bonus}}"/></label>
+  </div>
+  {{/each}}
+</section>

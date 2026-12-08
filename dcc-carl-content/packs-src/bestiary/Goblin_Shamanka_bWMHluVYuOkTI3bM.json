@@ -1,0 +1,135 @@
+{
+  "_id": "bWMHluVYuOkTI3bM",
+  "_key": "!actors!bWMHluVYuOkTI3bM",
+  "name": "Goblin Shamanka",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Goblin Shamanka.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Goblin Shamanka",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "QodvPGs7CyH083gN",
+      "_key": "!actors.items!bWMHluVYuOkTI3bM.QodvPGs7CyH083gN",
+      "name": "Agony Missile",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Psychic, 50ft range. On an Evade Major Fail or worse, the crawler gains one of: Blood Trail, Woozy, or Stunned.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.137 (Threat Appendix: First Floor Mobs)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "psychic",
+        "range": "50ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains one of: Blood Trail, Woozy, or Stunned."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 7,
+    "tier": "7",
+    "size": 3,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 7,
+      "max": 7
+    },
+    "mana": {
+      "value": 10,
+      "max": 10
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.137 (Threat Appendix: First Floor Mobs)",
+    "details": {
+      "biography": "<p>Goblin Mob spellcaster variant listed in the Threat Appendix; enchants her clan&#39;s vehicles to redirect explosion damage back onto whoever destroyed them.</p>\n<h2>Stat Block</h2>\n<p><strong>Goblin Shamanka</strong> -- Mob; Petite (3), Humanoid</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7</td>\n<td>14+F</td>\n<td>12+F</td>\n<td>20+S</td>\n<td>1</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>2 (+1)</td>\n<td>10 (+4)</td>\n<td>6 (+3)</td>\n<td>3 (+2)</td>\n<td>5 (+2)</td>\n</tr>\n</tbody></table>\n<p><strong>Agony Missile:</strong> 14+F to hit, 2d6+4 Psychic, 50ft range. On an Evade Major Fail or worse, the crawler gains one of: Blood Trail, Woozy, or Stunned.</p>\n<p><strong>Notes:</strong> <em>Revenge</em> -- Goblin vehicles tend to explode when destroyed; Shamankas enchant their clan&#39;s vehicles to direct all explosion damage toward whoever destroyed them (avoidable by normal means of dodging an explosion).</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.jEQ9jRpahtLdbmIu]{Goblin}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.xJJeMXzwaO3YsabH]{Goblin Engineer}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.QBev6LSq3OyqaYk5]{Goblin Bomb Bard}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.137 (Threat Appendix: First Floor Mobs)</em></p>",
+      "notes": ""
+    }
+  }
+}

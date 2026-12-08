@@ -1,0 +1,197 @@
+{
+  "_id": "GsRjHqqL9XrgGuQ0",
+  "_key": "!actors!GsRjHqqL9XrgGuQ0",
+  "name": "Switchmaster Scotty",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Switchmaster Scotty.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Switchmaster Scotty",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "vaOPTCfvdGm6KK9N",
+      "_key": "!actors.items!GsRjHqqL9XrgGuQ0.vaOPTCfvdGm6KK9N",
+      "name": "An Actual Fucking Train",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d10 Bludgeoning, 60ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.455-456 (Chapter 8: Chartreuse Line)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "4d10",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "60ft Line",
+        "effect": "Any hit crawler gains the Take Down and Woozy Debuffs. Uses the train switches."
+      }
+    },
+    {
+      "_id": "NrkfTaS660PEE2O4",
+      "_key": "!actors.items!GsRjHqqL9XrgGuQ0.NrkfTaS660PEE2O4",
+      "name": "Switch Handle",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d10+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.455-456 (Chapter 8: Chartreuse Line)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d10+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Staggered Debuff."
+      }
+    },
+    {
+      "_id": "74LEu1ETSIJYwZvd",
+      "_key": "!actors.items!GsRjHqqL9XrgGuQ0.74LEu1ETSIJYwZvd",
+      "name": "Train Car Club",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d12 Bludgeoning, 20ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.455-456 (Chapter 8: Chartreuse Line)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "3d12",
+        "damageType": "bludgeoning",
+        "range": "20ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Hit By a Train Debuff: pushed 15ft, gains the Stunned, Staggered, and Sore as Shit Debuffs. Uses the crane."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 45,
+    "tier": "45",
+    "size": 4,
+    "creatureType": "Neighborhood Boss (Dwarf)",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 50,
+      "max": 50
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.455-456 (Chapter 8: Chartreuse Line)",
+    "details": {
+      "biography": "<p><strong>Chartreuse Line Neighborhood Boss, Level 45.</strong> Repair Dwarf &quot;Switchmaster General,&quot; self-appointed guardian of the Switching Yard and its union workforce; fights from a four-story crane control cabin, hurling train cars and rerouting live trains at crawlers rather than engaging directly. Blames crawlers for any collateral damage to his own Dwarves. Goggles, an oversized cigar, a mad-scientist demeanor backed by real brawn.</p>\n<pre><code>Switchmaster Scotty. Repair Dwarf Switchmaster General.\nNeighborhood Boss; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n45 / 16+F / 15+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n21 (+5) / 50 (+6) / 50 (+6) / 24 (+5) / 15 (+4)\n\nAn Actual Fucking Train: 16+F to hit, 4d10 Bludgeoning, 60ft Line\n  Any hit crawler gains the Take Down and Woozy Debuffs. Uses the train switches.\nSwitch Handle: 15+F to hit, 5d10+5 Bludgeoning, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Staggered Debuff.\nTrain Car Club: 16+F to hit, 3d12 Bludgeoning, 20ft range\n  Any hit crawler gains the Hit By a Train Debuff: pushed 15ft, gains the Stunned, Staggered, and Sore as Shit Debuffs. Uses the crane.\n\nNotes: Blindsided -- The crane cab has limited visibility; crawlers attacking from the periphery or rear gain Advantage.\nNo Power For You -- Crawlers can make an Unopposed Engineering Skill Check. On Success, the control room and crane lose power, preventing An Actual Fucking Train and Train Car Club for 1d4 rounds while Scotty reroutes power.\nReroute -- Crawlers can make an Int Stat Check to reroute the train cars. On Success, prevents An Actual Fucking Train specifically for 1d4 rounds.\n</code></pre>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Crawlers can reroute train cars themselves to cause havoc or dodge Scotty&#39;s attacks.</li>\n<li>The crane has limited visibility -- attacks from the periphery/rear gain Advantage.</li>\n<li>A dwarven battery runs the crane; shutting it down leaves only Scotty to deal with.</li>\n</ul>\n<p><strong>Arena:</strong> The Switching Yard -- a cavernous chamber where a dozen+ tunnels converge, live trains idling and passing through; forcefields seal the entry tunnels once the fight starts (train cars can still pass).</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#chartreuse-line-neighborhood]{Chartreuse Line} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#chartreuse-line]{Locations}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.455-456 (Chapter 8: Chartreuse Line)</em></p>",
+      "notes": ""
+    }
+  }
+}

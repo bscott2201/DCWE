@@ -1,0 +1,166 @@
+{
+  "_id": "TX7lQXbRp1CT2WdD",
+  "_key": "!actors!TX7lQXbRp1CT2WdD",
+  "name": "Ogre (Grimaldi's Traveling Circus)",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Ogre (Show Must Go On).md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ogre (Grimaldi's Traveling Circus)",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "hAVTZjyzmOTLDVEI",
+      "_key": "!actors.items!TX7lQXbRp1CT2WdD.hAVTZjyzmOTLDVEI",
+      "name": "Bear Hug",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.418 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d6+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    },
+    {
+      "_id": "4jcBGfVQ9M2NDXcd",
+      "_key": "!actors.items!TX7lQXbRp1CT2WdD.4jcBGfVQ9M2NDXcd",
+      "name": "Club",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d4+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.418 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d4+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Staggered Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 11,
+    "tier": "11",
+    "size": 5,
+    "creatureType": "Mob (Humanoid)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.418 (Chapter 7: The Show Must Go On)",
+    "details": {
+      "biography": "<p>Humanoid Mob, Level 11. Spore-infected circus Ogres sprouting tendrils/vines/branches from key joints; wear animal-hide clothing, favor clubs and hammers. Unlike player-Race Ogres, these Mob Ogres are easy to fool.</p>\n<pre><code>Ogre. Level 11.\n\nMob, Large (5), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n11 / 11+F / 13+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n21 (+5) / 1 (+1) / 7 (+3) / 6 (+3) / 3 (+2)\n\nBear Hug: 15+F to hit, 2d6+5 Bludgeoning, 5ft range\n  Any hit crawler gains the Held Debuff.\nClub: 15+F to hit, 3d4+5 Bludgeoning, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Staggered Debuff.\n\nNotes: Battle Worn -- Ogres gain Advantage on attacks against crawlers of equal or higher Level than they are.\n</code></pre>\n<p><strong>Naming note:</strong> filed as &quot;Ogre (Show Must Go On)&quot; to distinguish this Grimaldi&#39;s-Circus Mob variant from Ogre as a playable crawler Race and from any other Ogre Mob statline ingested elsewhere in the book.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{The Show Must Go On} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{Quests}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.418 (Chapter 7: The Show Must Go On)</em></p>",
+      "notes": ""
+    }
+  }
+}

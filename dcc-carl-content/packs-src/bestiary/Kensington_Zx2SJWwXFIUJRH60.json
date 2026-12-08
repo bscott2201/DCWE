@@ -1,0 +1,103 @@
+{
+  "_id": "Zx2SJWwXFIUJRH60",
+  "_key": "!actors!Zx2SJWwXFIUJRH60",
+  "name": "Kensington",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Kensington.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Kensington",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 60,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 51,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 54,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 102,
+        "bonus": 0,
+        "modOverride": 7
+      }
+    },
+    "level": 69,
+    "tier": "L69 Borough Boss",
+    "size": 6,
+    "creatureType": "Tree, Feral",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 15,
+      "max": 15
+    },
+    "mana": {
+      "value": 51,
+      "max": 51
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.601-602",
+    "details": {
+      "biography": "<p>&quot;Feral Pear Tree.&quot; Level 69 Borough Boss occupying the Donjon of Dolor (potential Castle) atop a 100ft marble tower in Noxavel -- replaced an &quot;uninspired&quot; demon-lord predecessor by killing it outright upon arriving from the Nothing. A 30ft tree-man, branches laden with white flowers and pears, a top hat in his branches, a frowning sad face with a monocled eye. Radiates an aura of Despondent-Debuff despair for 100ft: each round, affected creatures must make a Cha Stat Check (Difficulty 22) with escalating effects from acting normally (Amazing Success, also inspiring a companion) down to the Resigned to Die Debuff (Major Fail or worse -- 1 HB slot of damage/round until a Standard Success+, instant death if it drops them from 10% to 0%).</p>\n<p>Not a skilled tactician -- mainly whacks crawlers with branches and hurls pears that putrefy into noxious rot clouds on impact. Fighting on the tower means his Area Attack can be used to collapse it (100 total damage brings it down; he falls in slow motion singing an emo song, then takes 12d10 fall damage).</p>\n<p>Clues: he appreciates goth clothing (goth-dressed crawlers resist his Branch Manager attack); the tower is less sturdy than his trunk; standing near the tower and letting the fight play out can end it.</p>\n<pre><code>Kensington\nBorough Boss; Huge (6), Tree, Feral\n\nLevel: 69    Surprise: 16+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 60 (+6)   Int: 51 (+6)   Con: 54 (+6)   Dex: 24 (+5)   Cha: 102 (+7)\n\nBranch Manager: 16+F+F to hit, 6d10+6+F Bludgeoning, 100ft range\n  On an Evade Major Fail or worse, the crawler falls into a deep depression, doing nothing but staring blankly until the end of the round.\nPutrid Pear: 15+F+F to hit, 5d6+5+F Necrotic, 100ft range, 10ft Blast radius +10ft Splash\n  On an Evade Major Fail or worse, the crawler gains the Sepsis Debuff.\n\nNotes:\nSo Tragic -- Crawlers wearing goth clothing have Resistance to the Branch Manager attack.\nThe Tower -- Kensington&#39;s Area Attack also damages the tower (visibly flaking marble); 100 total damage collapses it, dropping Kensington for 12d10 fall damage.\nFeral -- all to-hit/damage values already include the extra +F.\n</code></pre>\n<p>Reward for the killing blow: Silver Arborcide Boss Box, containing a Pear of Despair -- an alchemical ingredient/consumable granting the Feral keyword (+F to attacks/damage) for a day, or making a crafted potion&#39;s user temporarily Feral in addition to its normal effect.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.601-602</em></p>",
+      "notes": ""
+    }
+  }
+}

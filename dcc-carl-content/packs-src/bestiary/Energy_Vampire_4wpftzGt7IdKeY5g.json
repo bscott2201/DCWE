@@ -1,0 +1,135 @@
+{
+  "_id": "4wpftzGt7IdKeY5g",
+  "_key": "!actors!4wpftzGt7IdKeY5g",
+  "name": "Energy Vampire",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Energy Vampire.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Energy Vampire",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "iRmnqjxq9nYGt6Pp",
+      "_key": "!actors.items!4wpftzGt7IdKeY5g.iRmnqjxq9nYGt6Pp",
+      "name": "Devour Energy",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+4 Psychic, 20ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.471",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d8+4",
+        "damageType": "psychic",
+        "range": "20ft range",
+        "area": "",
+        "effect": "Any hit crawler loses Mana instead of decreasing HB slots. Once all Mana has been depleted, the damage affects HB slots."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 19,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 23,
+    "tier": "L23",
+    "size": 4,
+    "creatureType": "Outsider",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 15,
+      "max": 15
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.471",
+    "details": {
+      "biography": "<p>Despite the name, not undead -- a mostly invisible, ethereal humanoid that drains creativity, intelligence, and Mana, then (once mental energy is exhausted) cellular energy, leaving victims as emaciated, artificially aged shells. Resembles a nearly eight-foot-tall Human shadow with spindly, overlong arms and fingers; drains by laying on hands. Primarily found in the Foxville Grapeshot train car.</p>\n<pre><code>Energy Vampire\nMob; Medium (4), Outsider\n\nLevel: 23    Surprise: 14+F    Evade: 14+F    Move: 20+S    DR: 4\nStr: 1 (+1)   Int: 15 (+4)   Con: 15 (+4)   Dex: 19 (+4)   Cha: 24 (+5)\n\nDevour Energy: 14+F to hit, 2d8+4 Psychic, 20ft range\n  Any hit crawler loses Mana instead of decreasing HB slots. Once all Mana has been depleted, the damage affects HB slots.\n\nNotes:\nEnergy Depletion -- Each time a crawler is hit by an Energy Vampire they must make a Con Stat Check. On Fail, they receive a temporary Debuff to both Charisma and Intelligence, each reduced by 2 for 2 hours. Stackable.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.471</em></p>",
+      "notes": ""
+    }
+  }
+}

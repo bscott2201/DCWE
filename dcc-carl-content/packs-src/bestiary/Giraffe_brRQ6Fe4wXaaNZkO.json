@@ -1,0 +1,197 @@
+{
+  "_id": "brRQ6Fe4wXaaNZkO",
+  "_key": "!actors!brRQ6Fe4wXaaNZkO",
+  "name": "Giraffe",
+  "type": "mob",
+  "img": null,
+  "folder": "zL5DFRDpemFqxAzN",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Giraffe.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Giraffe",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "W8BnmFIgaJfnj9ez",
+      "_key": "!actors.items!brRQ6Fe4wXaaNZkO.W8BnmFIgaJfnj9ez",
+      "name": "Back Kick",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.415-416 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Stunned Debuff."
+      }
+    },
+    {
+      "_id": "iK7qCfyu9bI6mpiC",
+      "_key": "!actors.items!brRQ6Fe4wXaaNZkO.iK7qCfyu9bI6mpiC",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.415-416 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+4",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    },
+    {
+      "_id": "AupXTmJcNy6zuYfm",
+      "_key": "!actors.items!brRQ6Fe4wXaaNZkO.AupXTmJcNy6zuYfm",
+      "name": "Hail of Lemurs",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.415-416 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "30ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff. Can be used twice per combat."
+      }
+    }
+  ],
+  "system": {
+    "category": "pet",
+    "stats": {
+      "str": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 10,
+    "tier": "10",
+    "size": 6,
+    "creatureType": "Mob (Animal)",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.415-416 (Chapter 7: The Show Must Go On)",
+    "details": {
+      "biography": "<p>Animal Mob, Level 10. Circus giraffes swollen and warped by parasitic spores; sprint over 35mph, can be ridden as cavalry by Lemurs/Clowns/other Mobs, and can fling a troop of Former Circus Lemurs at a target.</p>\n<pre><code>Giraffe. Level 10.\n\nMob; Huge (6), Animal\n\nLevel / Surprise / Evade / Move / DR\n10 / 13+F / 13+F / 30+S / 3\n\nStr / Int / Con / Dex / Cha\n10 (+4) / 6 (+3) / 10 (+4) / 6 (+3) / 3 (+2)\n\nBack Kick: 14+F to hit, 2d6+4 Bludgeoning, 10ft range\n  Any hit crawler gains the Stunned Debuff.\nBite: 14+F to hit, 3d6+4 Piercing, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\nHail of Lemurs: 13+F to hit, No damage, 30ft range\n  Any hit crawler gains the Held Debuff. Can be used twice per combat.\n\nNotes: Burst of Speed -- Giraffes can take one free Move Action once per combat.\nDisruption -- After using Burst of Speed to close distance, Giraffes can divide enemy groups by dropping 2d6 Former Circus Lemurs among them.\nHail of Lemurs -- Giraffes can fling 2d6 Former Circus Lemurs by whipping their necks; the Lemurs then swarm and attack the target. Usable twice per combat.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{The Show Must Go On} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.p5JbYHYlFWpdekCj]{Former Circus Lemur}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.415-416 (Chapter 7: The Show Must Go On)</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "_id": "jh6soadKLfhqOFKf",
+  "_key": "!actors!jh6soadKLfhqOFKf",
+  "name": "Krakaren Clone (Krakaren Clone.\nBorough Boss; Huge (6), Aberration\nLevel / Surprise / Evade / Move / DR)",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Krakaren Clone.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Krakaren Clone (Krakaren Clone.\nBorough Boss; Huge (6), Aberration\nLevel / Surprise / Evade / Move / DR)",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "yDb9n37j85wn5vL1",
+      "_key": "!actors.items!jh6soadKLfhqOFKf.yDb9n37j85wn5vL1",
+      "name": "Mega Munch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d10+6 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d10+6",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "gH0og7tsatLuFa1H",
+      "_key": "!actors.items!jh6soadKLfhqOFKf.gH0og7tsatLuFa1H",
+      "name": "Acidic Tentacles",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d8+6 Acid, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d8+6",
+        "damageType": "acid",
+        "range": "30ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    },
+    {
+      "_id": "2Thu8PzXwRfAVOXU",
+      "_key": "!actors.items!jh6soadKLfhqOFKf.2Thu8PzXwRfAVOXU",
+      "name": "Pyramid Pitch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+3 Psychic, 60ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "3d6+3",
+        "damageType": "psychic",
+        "range": "60ft range",
+        "area": "",
+        "effect": "Any hit crawler must make a free Cha Stat Check. On Fail, must spend their next Action attacking an ally."
+      }
+    },
+    {
+      "_id": "V7mITCN5hQJnrj9r",
+      "_key": "!actors.items!jh6soadKLfhqOFKf.V7mITCN5hQJnrj9r",
+      "name": "Spit Spray",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d10+3 Poison, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "4d10+3",
+        "damageType": "poison",
+        "range": "50ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains The Taint Debuff."
+      }
+    },
+    {
+      "_id": "75et6hcul91KKmn2",
+      "_key": "!actors.items!jh6soadKLfhqOFKf.75et6hcul91KKmn2",
+      "name": "Unnerving Screams",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 400,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8+3 Sonic, 60ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "4d8+3",
+        "damageType": "sonic",
+        "range": "",
+        "area": "60ft Burst radius",
+        "effect": "Any hit crawler gains the Queasy Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 59,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 157,
+        "bonus": 0,
+        "modOverride": 8
+      },
+      "dex": {
+        "value": 55,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 65,
+    "tier": "65",
+    "size": 6,
+    "creatureType": "Borough Boss (Aberration)",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 17,
+      "max": 17
+    },
+    "mana": {
+      "value": 8,
+      "max": 8
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)",
+    "details": {
+      "biography": "<p><strong>Training Day Borough Boss, Level 65.</strong> A copy of the Second Floor&#39;s Krakaren, not confined to that floor -- plays a vital role running the Iron Tangle&#39;s drug-distribution network (see also the DT-progression &quot;Rev-Up Amazing Cure-All Vitamin Immunity Shots&quot; questline previewed in this module&#39;s Encounters.md). Head of an international drug-peddling ring; offers &quot;extra-special vitamins&quot; before revealing its disgusting mind-control power to anyone who lets it get close.</p>\n<pre><code>Krakaren Clone.\nBorough Boss; Huge (6), Aberration\n\nLevel / Surprise / Evade / Move / DR\n65 / 13+F / 16+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n59 (+6) / 8 (+3) / 157 (+8) / 55 (+6) / 6 (+3)\n\nConstrict: No to-hit roll, 5d10+6 Bludgeoning, auto-hits a Held foe\nMega Munch: 16+F to hit, 6d10+6 Piercing, 10ft range\nAcidic Tentacles: 16+F to hit, 6d8+6 Acid, 30ft range\n  Any hit crawler gains the Held Debuff.\nPyramid Pitch: 13+F to hit, 3d6+3 Psychic, 60ft range\n  Any hit crawler must make a free Cha Stat Check. On Fail, must spend their next Action attacking an ally.\nSpit Spray: 16+F to hit, 4d10+3 Poison, 50ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\nUnnerving Screams: 16+F to hit, 4d8+3 Sonic, 60ft Burst radius\n  Any hit crawler gains the Queasy Debuff.\n\nNotes: Bad Hair Day -- Believes it has a flattering hairstyle; any attack against it that scores an Amazing Success or better causes all Held Debuffs it inflicted to cease.\nFire Weakness -- Takes x2 damage from Fire attacks.\nLightning Immunity -- Immune to Electric damage.\nPsychic Resistance -- Takes no damage from Psychic attacks, but gains the Stunned Debuff when hit by Psychic damage.\nSoft Goey Center -- Takes x2 damage from Piercing attacks that hit its main body.\nTough Enough -- Doubles its DR against Ice or Force damage.\n</code></pre>\n<h2>Dungeon Mall Tier: Level 10 Krakaren Clone (Neighborhood Boss)</h2>\n<p>A much weaker instance of the same concept, from the Tutorial-Floor companion book&#39;s Dungeon Mall Neighborhood (Second Floor) -- see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM#neighborhood-dungeon-mall]{Dungeon Mall}. Explicitly framed in-fiction as not <em>the</em> Krakaren but merely <em>a</em> Krakaren (for every one killed, &quot;Krakaren Prime&quot; births two more). Runs the Dungeon Mall&#39;s Rev-Up mafia from a rundown department store backroom, suspending itself above the ADHypermarket&#39;s central aisle as a knotted mass of shrieking, product-hawking tentacles. Fights less with strategy than sheer insistence -- battering the environment, flooding aisles with diseased minions, &quot;reorganizing&quot; the store to trap crawlers -- growing louder and sloppier as the fight drags on; it wants crawlers exhausted and credulous, not necessarily dead.</p>\n<pre><code>Krakaren Clone (Dungeon Mall Tier).\nNeighborhood Boss; Gargantuan (8), Aberrant\n\nLevel / Surprise / Evade / Move / DR\n10 / 11+F / 12+F / 20+S / 3\n\nStr / Int / Con / Dex / Cha\n20 (+5) / 1 (+1) / 10 (+4) / 5 (+2) / 15 (+4)\n\nTentacles: 14+F to hit, 2d4+5 Bludgeoning, 15ft Cone\n  Any hit crawler gains the Held Debuff.\nConstrict: No to-hit roll, 3d6+5 Bludgeoning, auto-hits a Held foe\nBeak Bite: 15+F to hit, 2d8+5 Piercing, 5ft range\nSpit Spray: 12+F to hit, 3d6+2 Poison, 30ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\nPyramid Pitch: 14+F to hit, no damage, 50ft range\n  Free Cha Stat Check vs the attack. On Fail, must spend next Action attacking an ally.\n\nNotes: Bad Hair Day -- believes it has a flattering hairstyle; any attack that scores an Amazing Success or better causes all Held Debuffs to cease.\n</code></pre>\n<p>This tier omits the Training Day/Cerulean Star printing&#39;s Fire Weakness, Lightning Immunity, Psychic Resistance, Soft Goey Center, and Tough Enough traits -- consistent with being an earlier-floor, lower-power instance of the same recurring Boss concept rather than the same creature restatted.</p>\n<h2>Reprint: Boss of the All Revved Up Quest (Cerulean Star)</h2>\n<p>This same Krakaren Clone stat block is reprinted as the Borough Boss of the @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.3p2HiRpLJuOq8sEQ#all-revved-up]{All Revved Up} Quest (p.510), running the Cerulean Star training-train drug operation. The reprint&#39;s numbers vary very slightly from the Training Day printing above (e.g. Mega Munch 7d10+6 vs 6d10+6, Acidic Tentacles 5d8+6 vs 6d8+6, Pyramid Pitch 4d6+3 vs 3d6+3, Spit Spray 6d8+3 vs 4d10+3, Unnerving Screams 4d8 vs 4d8+3) -- flagged as a minor source discrepancy between the two printings of the same Boss rather than a distinct creature.</p>\n<p>The Cerulean Star printing adds two Quest-specific mechanics not present in the Training Day version:</p>\n<ul>\n<li><strong>Whiteboards</strong> -- Spending two Actions erasing the Boss&#39;s whiteboards (which list her Immunities/Vulnerabilities) causes her to lose one Action for the remainder of combat. Works only once.</li>\n<li><strong>Decoupling</strong> -- The easiest way to defeat/escape (not necessarily kill) this Boss: decoupling the caboose she rides in takes two rounds with one crawler or one round with two. While decoupling, crawlers roll Evade with Disadvantage and she focuses attacks on them; once decoupled, the caboose (and the Boss with it) is loose.</li>\n</ul>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Krakarens are dumb -- any ploy involving their drug distribution network enrages it, focusing it on the crawler who exposed the scheme.</li>\n<li>Forcing it to confront a crawler&#39;s worst trauma (if it enters their mind) sickens it -- Disadvantage on its next attack.</li>\n</ul>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.dsAYv21RM00eCBNB]{Encounters} -- The Insidious Apothecary questline (DT progression, Krakaren Crotch Dumplings)</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.442-443 (Chapter 8: Training Day); gamemasters_toolkit_digital_hi-res_watermarked.pdf p.105, 113-115, 146 (Dungeon Mall Neighborhood Boss, a much weaker Level 10 clone; Threat Appendix reprint at p.146 confirms identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.17-18 (Krakaren Neighborhood flavor: a moonshine-and-pyramid-scheme Clurichaun community; the Boss Room note that what you think is the Boss room is not always the actual Boss room reconfirms the Second Floor rule that Bosses can leave their Boss rooms)</em></p>",
+      "notes": ""
+    }
+  }
+}

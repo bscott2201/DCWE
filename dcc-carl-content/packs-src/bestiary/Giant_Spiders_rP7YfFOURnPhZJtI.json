@@ -1,0 +1,166 @@
+{
+  "_id": "rP7YfFOURnPhZJtI",
+  "_key": "!actors!rP7YfFOURnPhZJtI",
+  "name": "Giant Spiders",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Giant Spiders.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Giant Spiders",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "wIJgd89gtdgSOMuI",
+      "_key": "!actors.items!rP7YfFOURnPhZJtI.wIJgd89gtdgSOMuI",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+3 Piercing, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51 (Neighborhood: The Webbinghoods)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "1d6+3",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poison Debuff."
+      }
+    },
+    {
+      "_id": "nlUyaGc4CJsAmcqy",
+      "_key": "!actors.items!rP7YfFOURnPhZJtI.nlUyaGc4CJsAmcqy",
+      "name": "Webshot",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d8+2 Bludgeoning, 50ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51 (Neighborhood: The Webbinghoods)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d8+2",
+        "damageType": "bludgeoning",
+        "range": "50ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 5,
+    "creatureType": "Mob (Beast)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 1,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51 (Neighborhood: The Webbinghoods)",
+    "details": {
+      "biography": "<p>Highland-heifer-sized arachnids that spin steel-strong webs throughout @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{The Webbinghoods}, their finest webs protecting egg-filled lairs guarded by symbiotic @UUID[Compendium.dcc-carl-content.bestiary.Actor.txapv8mdVTnWl8Uy]{Slimy Croakers} (immune to each other&#39;s slime/webbing, and known to cuddle while sleeping). Skilled weavers who also make the Slimy Croakers&#39; clothing -- the &quot;Silky Shirt&quot; loot drop offers strong protection and looks good, but clothing worn by a living Slimy Croaker is ruined by their slime if taken.</p>\n<pre><code>Giant Spiders. Level 3.\n\nMob; Large (5), Beast\n\nLevel / Surprise / Evade / Move / DR\n3 / 11+F / 12+F / 25+S / 1\n\nStr / Int / Con / Dex / Cha\n6 (+3) / 1 (+1) / 3 (+2) / 3 (+2) / 1 (+1)\n\nBite: 13+F to hit, 1d6+3 Piercing, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Poison Debuff.\nWebshot: 12+F to hit, 1d8+2 Bludgeoning, 50ft range\n  On an Evade Major Fail or worse, the crawler gains the Held Debuff.\n\nNotes: Other creatures on a Giant Spider&#39;s webs move at half speed and cannot take a 10ft Step.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.txapv8mdVTnWl8Uy]{Slimy Croaker}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.cJd1cwe24zKWpEBd]{Aranaea Magnus}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{The Webbinghoods}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51 (Neighborhood: The Webbinghoods)</em></p>",
+      "notes": ""
+    }
+  }
+}

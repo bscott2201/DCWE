@@ -1,0 +1,135 @@
+{
+  "_id": "NAgmrAhSZlOHKjOS",
+  "_key": "!actors!NAgmrAhSZlOHKjOS",
+  "name": "Grapple",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Grapple.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Grapple",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "SUToh6brdm7GgGr1",
+      "_key": "!actors.items!NAgmrAhSZlOHKjOS.SUToh6brdm7GgGr1",
+      "name": "Grab",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+6 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.439 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "3d8+6",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 25,
+    "tier": "25",
+    "size": 5,
+    "creatureType": "NPC (Hybrid Giant)",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.439 (Chapter 8: Training Day)",
+    "details": {
+      "biography": "<p>Hybrid-Giant NPC, Level 25. Bred by High Elves attempting to create a &quot;perfect slave race&quot; -- Hill Giants crossed with Ogrid, then selectively bred with Humans. Up to 10ft tall, slow/halting speech, extremely agreeable and rule-strict; serve as the Iron Tangle&#39;s porters. Left unsupervised too long, a Grapple&#39;s iron-hard sense of purpose can curdle into dangerous independent thought.</p>\n<pre><code>Grapple. Level 25.\n\nNPC; Large (5), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n25 / 13+F / 14+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n50 (+6) / 6 (+3) / 11 (+4) / 10 (+4) / 3 (+2)\n\nGrab: 16+F to hit, 3d8+6 Bludgeoning, 5ft range\n  Any hit crawler gains the Held Debuff.\n\nNotes: Highly Suggestible -- Grapples have Disadvantage against all attempts to charm, deceive, or persuade them.\nSquirrelly -- Grapples left without direction for 8+ hours become restless and behave erratically (running in circles, rearranging furniture, mimicking nearby crawlers).\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.439 (Chapter 8: Training Day)</em></p>",
+      "notes": ""
+    }
+  }
+}

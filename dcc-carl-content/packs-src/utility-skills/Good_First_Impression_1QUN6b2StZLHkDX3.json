@@ -1,0 +1,54 @@
+{
+  "_id": "1QUN6b2StZLHkDX3",
+  "_key": "!items!1QUN6b2StZLHkDX3",
+  "name": "Good First Impression",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Good First Impression.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<ul>\n<li><strong>Limitations:</strong> doesn&#39;t work on crawlers, Bosses, or Elites; only usable against individuals, not groups.</li>\n</ul>\n<p>Encountering a non-hostile NPC or Mob: Int-Opposed Skill Check; on Success, the Mob approaches with wary curiosity.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: a Mob of lower Level than the user won&#39;t attack the party unless attacked first</li>\n<li>Rank 10: a Mob up to double the user&#39;s Level won&#39;t attack unless attacked, or unless the party blocks its objective</li>\n<li>Rank 15: a same-type Mob group up to double the user&#39;s Level won&#39;t attack unless attacked, or unless the party blocks its objective</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.7xSihA8gAO5jEILP]{Elf, City}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "doesn't work on crawlers, Bosses, or Elites; only usable against individuals, not groups.",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "a Mob of lower Level than the user won't attack the party unless attacked first"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "a Mob up to double the user's Level won't attack unless attacked, or unless the party blocks its objective"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "a same-type Mob group up to double the user's Level won't attack unless attacked, or unless the party blocks its objective"
+      }
+    ]
+  }
+}

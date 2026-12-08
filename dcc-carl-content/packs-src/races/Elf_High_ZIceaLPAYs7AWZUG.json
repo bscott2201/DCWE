@@ -1,0 +1,34 @@
+{
+  "_id": "ZIceaLPAYs7AWZUG",
+  "_key": "!items!ZIceaLPAYs7AWZUG",
+  "name": "Elf, High",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Elf, High.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Graceful, tall, immortal, long-limbed and pointy-eared, with a natural affinity for magic -- and the arrogance to match. Reside in carefully-tended forest groves. Ideal magic-users, Bards, or anyone who&#39;d rather not get their hands dirty.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+4 Intelligence, Dexterity, and Charisma (each)</li>\n<li>+1 Lore Skill</li>\n<li>Two different Charisma-based Skills can be raised to Rank 20</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.7xSihA8gAO5jEILP]{Elf, City}, @UUID[Compendium.dcc-carl-content.races.Item.hCe7OmzYwehY4vx3]{Elf, Night}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.135</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.135",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+4 Intelligence, Dexterity, and Charisma (each)",
+      "+1 Lore Skill",
+      "Two different Charisma-based Skills can be raised to Rank 20"
+    ]
+  }
+}

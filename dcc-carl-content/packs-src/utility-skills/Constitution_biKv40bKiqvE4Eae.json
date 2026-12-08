@@ -1,0 +1,17 @@
+{
+  "_id": "biKv40bKiqvE4Eae",
+  "_key": "!folders!biKv40bKiqvE4Eae",
+  "name": "Constitution",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

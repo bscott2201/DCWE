@@ -1,0 +1,54 @@
+{
+  "_id": "XYcUzjrMnI5e831f",
+  "_key": "!items!XYcUzjrMnI5e831f",
+  "name": "Dirty Fighting",
+  "img": "icons/svg/sword.svg",
+  "folder": "kdUz1JDVA6L4ckW8",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Dirty Fighting.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Pugilism or Wrasslin&#39; Damage Effect, Passive.</strong></p>\n<p>Underhanded tactics. A Critical Fail on the Attack Skill Check costs 1 Popularity. Applies the Woozy Debuff to the target on a hit.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: also applies the Taint Debuff to the target</li>\n<li>Rank 10: also applies the Blinded Debuff to the target; no longer lose Popularity on Critical Fails</li>\n<li>Rank 15: also applies an immediate Minor Injury Debuff to the target</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8]{Pugilism}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.A1wUoTBTNfmdbYAo]{Wrasslin'}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "hand-to-hand-damage-effect",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "also applies the Taint Debuff to the target"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "also applies the Blinded Debuff to the target; no longer lose Popularity on Critical Fails"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "also applies an immediate Minor Injury Debuff to the target"
+      }
+    ]
+  }
+}

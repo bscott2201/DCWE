@@ -1,0 +1,166 @@
+{
+  "_id": "sByHWcpoqE2ILup0",
+  "_key": "!actors!sByHWcpoqE2ILup0",
+  "name": "City Elf Trapper",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/City Elf Trapper.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "City Elf Trapper",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "Blqm8pBY8WeWVjm1",
+      "_key": "!actors.items!sByHWcpoqE2ILup0.Blqm8pBY8WeWVjm1",
+      "name": "Hunting Knife",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "fqLh9ZvT3GjRk3gN",
+      "_key": "!actors.items!sByHWcpoqE2ILup0.fqLh9ZvT3GjRk3gN",
+      "name": "Duck Call",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6 Sonic, 15ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6",
+        "damageType": "sonic",
+        "range": "",
+        "area": "15ft Cone",
+        "effect": "Any hit crawler attracts an annoying duck, gaining the Sore as Shit Debuff; any non-Critical-Fail attack against the duck kills or scares it off."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 35,
+    "tier": "L35",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 20,
+      "max": 20
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+    "details": {
+      "biography": "<p>An offshoot of the High Elves who left to serve as bodyguards/security for other Races, now shunned by their own former kin -- most City Elves are batshit insane, and being away from the city doesn&#39;t fix it. Trappers are a specially trained detachment dedicated to eliminating as many Pterolykos as possible so the skies stay clear for &quot;Apito&#39;s angels&quot; (the Skyfowl).</p>\n<pre><code>City Elf Trapper\nNPC; Medium (4), Humanoid\n\nLevel: 35    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 20 (+5)   Int: 20 (+5)   Con: 30 (+5)   Dex: 30 (+5)   Cha: 10 (+4)\n\nHunting Knife: 15+F to hit, 5d8+5 Slashing, 5ft range\nDuck Call: 15+F to hit, 4d6 Sonic, 15ft Cone\n  Any hit crawler attracts an annoying duck, gaining the Sore as Shit Debuff; any non-Critical-Fail attack against the duck kills or scares it off.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553</em></p>",
+      "notes": ""
+    }
+  }
+}

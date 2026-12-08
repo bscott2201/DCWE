@@ -1,0 +1,91 @@
+{
+  "_id": "tTISXuXGYHVW7XHT",
+  "_key": "!journal!tTISXuXGYHVW7XHT",
+  "name": "Skill Lists",
+  "pages": [
+    {
+      "_id": "casiQQn5JxSUlJM1",
+      "_key": "!journal.pages!tTISXuXGYHVW7XHT.casiQQn5JxSUlJM1",
+      "name": "Attack Skills (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per weapon/attack Skill (Strike, Bashing, Edged, Hand-to-Hand, Ranged, Reach, and Explosives categories), <code>type: core-mechanic</code> in frontmatter, source-cited. See @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview} for the shared entry format (Attack Type, Range, AI Favor, Limitations, Cooldown, Base Damage, Upgrades) and Table 37 (Rank Damage Dice Scaling).</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "eCWv5sEUnbHPv75T",
+      "_key": "!journal.pages!tTISXuXGYHVW7XHT.eCWv5sEUnbHPv75T",
+      "name": "Utility Skills (Index)",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per non-Attack Skill (navigation, social, crafting, survival, etc.), <code>type: core-mechanic</code> in frontmatter, source-cited. These &quot;help crawlers survive, adapt, and solve problems that can&#39;t be fixed by hitting them until they stop moving.&quot; Unopposed Checks can become Opposed at GM discretion if something actively works against the crawler.</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 2000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

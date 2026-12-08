@@ -1,0 +1,180 @@
+{
+  "id": "dcc-carl-content",
+  "title": "Dungeon Crawler Carl RPG: Vault Content (Private)",
+  "description": "Private content pack built from Brad's DCC RPG Obsidian vault: classes, races, attack and utility skills, spells, iconic gear, bestiary, iconic crawlers, rules journals and adventures. For private use only; built from personally owned sourcebooks.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Brad"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dcc-carl",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/importer.mjs"
+  ],
+  "packs": [
+    {
+      "name": "rules",
+      "label": "DCC Rules Reference",
+      "type": "JournalEntry",
+      "path": "packs/rules",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adventures",
+      "label": "DCC Adventures",
+      "type": "JournalEntry",
+      "path": "packs/adventures",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classes",
+      "label": "Classes",
+      "type": "Item",
+      "path": "packs/classes",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "races",
+      "label": "Races",
+      "type": "Item",
+      "path": "packs/races",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "attack-skills",
+      "label": "Attack Skills",
+      "type": "Item",
+      "path": "packs/attack-skills",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "utility-skills",
+      "label": "Utility Skills",
+      "type": "Item",
+      "path": "packs/utility-skills",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells",
+      "label": "Spells",
+      "type": "Item",
+      "path": "packs/spells",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "iconic-gear",
+      "label": "Iconic Gear",
+      "type": "Item",
+      "path": "packs/iconic-gear",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiary",
+      "label": "Bestiary",
+      "type": "Actor",
+      "path": "packs/bestiary",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "iconic-crawlers",
+      "label": "Iconic Crawlers",
+      "type": "Actor",
+      "path": "packs/iconic-crawlers",
+      "system": "dcc-carl",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Dungeon Crawler Carl",
+      "sorting": "m",
+      "color": "#7a0f1f",
+      "packs": [
+        "rules",
+        "adventures"
+      ],
+      "folders": [
+        {
+          "name": "Character Options",
+          "sorting": "m",
+          "packs": [
+            "classes",
+            "races",
+            "attack-skills",
+            "utility-skills",
+            "spells",
+            "iconic-gear"
+          ]
+        },
+        {
+          "name": "Creatures",
+          "sorting": "m",
+          "packs": [
+            "bestiary",
+            "iconic-crawlers"
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "privateContent": true
+  },
+  "url": "https://github.com/bscott2201/DCWE",
+  "manifest": "https://github.com/bscott2201/DCWE/releases/latest/download/module.json",
+  "download": "https://github.com/bscott2201/DCWE/releases/latest/download/dcc-carl-content.zip"
+}

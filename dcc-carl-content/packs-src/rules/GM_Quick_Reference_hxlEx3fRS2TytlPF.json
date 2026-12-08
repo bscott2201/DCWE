@@ -1,0 +1,91 @@
+{
+  "_id": "hxlEx3fRS2TytlPF",
+  "_key": "!journal!hxlEx3fRS2TytlPF",
+  "name": "GM Quick Reference",
+  "pages": [
+    {
+      "_id": "KtJ5lh0JMmtUlBW0",
+      "_key": "!journal.pages!hxlEx3fRS2TytlPF.KtJ5lh0JMmtUlBW0",
+      "name": "Encounter Balance Table",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Party-size/level-vs-monster-tier balance math for this system. Needed by the (future) <code>encounter-architect</code> skill.</p>\n<blockquote>\n<p>Fill in from the core rulebook&#39;s encounter-building guidance during ingestion.</p>\n</blockquote>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "05-GM-Quick-Reference/Encounter-Balance-Table.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "mnG19HeChvld166w",
+      "_key": "!journal.pages!hxlEx3fRS2TytlPF.mnG19HeChvld166w",
+      "name": "GM Cheat Sheet",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One-page pointer into the Core-Mechanics notes -- open the linked note for full detail on anything below.</p>\n<h2>Difficulty (this system&#39;s DC) -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.YpZIXuuEDN3rubK7]{Difficulty-Classes}</h2>\n<table>\n<thead>\n<tr>\n<th>Check Type</th>\n<th>Formula</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Opposed (vs. a Mob/NPC/crawler)</td>\n<td><code>10 + antagonist&#39;s relevant Stat Mod + Floor Number</code></td>\n</tr>\n<tr>\n<td>Unopposed (vs. the dungeon itself)</td>\n<td><code>10 + (Floor Number x 2)</code></td>\n</tr>\n<tr>\n<td>Stat Check (no Skill Ranks)</td>\n<td><code>10 + Floor Number</code></td>\n</tr>\n<tr>\n<td>Evade score</td>\n<td><code>10 + Dex Mod + Floor Number</code></td>\n</tr>\n</tbody></table>\n<h2>Advantage / Disadvantage -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.pRLJpZIJz2hWZBHy]{Advantage-Disadvantage}</h2>\n<p>Roll an extra d20, keep best (Advantage) or worst (Disadvantage). They cancel 1-for-1; duplicates of the same type don&#39;t stack. <strong>Mobs</strong> (no d20): Advantage = +5 to the Mob&#39;s relevant Difficulty; Disadvantage = -5 (and vs. an Attack, the target gets a free Evade Check).</p>\n<h2>Degrees of Success/Failure -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.tWgxxKa8Rjn6eGhd]{Degrees-of-Success-and-Failure}</h2>\n<p>Nat 20 (Critical Hit) &gt; Success by 10+ (Amazing) &gt; Success by 0-9 (Standard) || Fail by 1-2 (Near Miss) &gt; Fail by 3-9 (Standard) &gt; Fail by 10+ (Major) &gt; Nat 1 (Critical Fail).</p>\n<h2>Turn Structure -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.R7N2dd4tvbWIDhQO]{Combat-Structure}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.o7yHDbbBbxZgowYy]{Combat-Rules}</h2>\n<ol>\n<li>Mob Action Declaration -&gt; 2. Crawler Reaction Phase (Interrupts: Evade, Intervene, Catcher, Healing, Taunt) -&gt; 3. Mob Action Resolution -&gt; 4. Crawler Action Phase (2 Actions each) -&gt; 5. Clean Up. Full Action list: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.7nOiv5EdT6JbQEHb]{Action-Economy}.</li>\n</ol>\n<h2>Damage Resolution -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.uwTGPlXRXuyUGObr]{Damage-Types}</h2>\n<p>DR (flat) -&gt; Elemental Resistance (halve) -&gt; Vulnerability (double) -&gt; Immunity (zero). Damage-dealing Debuffs bypass DR.</p>\n<h2>Health Bar &amp; Death -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.TzM68KkUMO5idCmv]{Health-Bar-and-Damage}</h2>\n<p>Crawlers: 10 HB slots. 0% HB = Dying Debuff, dies in (Con Mod) rounds unless healed to 10%+. Mobs die instantly at 0% (no Dying).</p>\n<table>\n<thead>\n<tr>\n<th>Rest</th>\n<th>Duration</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Short Rest</td>\n<td>2 hours</td>\n<td>Heal 5 HB slots; regain half Mana</td>\n</tr>\n<tr>\n<td>Long Rest</td>\n<td>8 hours</td>\n<td>Full HB and Mana; clears Fatigue</td>\n</tr>\n<tr>\n<td>Full Day&#39;s Rest</td>\n<td>30 hours</td>\n<td>Full HB and Mana; clears long-term injuries</td>\n</tr>\n</tbody></table>\n<h2>Buffs &amp; Debuffs Quick List -- full @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.hGb1XmWHSLZMalPS]{table}</h2>\n<p>Common combat Debuffs: Blinded, Burned, Held, Paralyzed, Poisoned, Staggered, Stunned, Take Down, Terrified. Max <strong>3 External Buffs</strong> active at once (Rule of Three).</p>\n<h2>Creature Size (Table 9) -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WHcLcV2S6s2s5BxR]{Attacks-and-Damage}</h2>\n<p>Tiny(1) &lt; Small(2) &lt; Petite(3) &lt; Medium(4) &lt; Large(5) &lt; Huge(6) &lt; Colossal(7) &lt; Gargantuan(8). Advantage attacking something 4+ classes larger; Disadvantage (but bonus damage) attacking something 4+ classes smaller.</p>\n<h2>Rank Damage Dice (weapons) -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.BOR5SxKEZauIaE2j]{Weapons}</h2>\n<p>Rank 1: +1 | 2-3: +1d2 | 4-5: +1d4 | 6-7: +1d6 | 8-9: +1d8 | 10-11: +1d10 | 12-13: +1d12 | 14-15: +1d8&amp;1d6 | 16-17: +2d8 | 18-19: +1d10&amp;1d8 | 20: +2d10</p>\n<h2>Racing &amp; Chasing -- @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.nNca8MXgnr4EjbRX]{Exploring-the-Environment}</h2>\n<p>Move Rate Mod = Move/10 (rounded down); NPCs &quot;roll&quot; <code>10 + Stat Mod + Floor + Move Rate Mod</code>. <strong>Race</strong>: sum placements across legs, lowest total wins. <strong>Chase</strong>: Opposed Check vs. quarry each leg -&gt; Ground (+2/+1/0/-1/-2, Crit Fail = out); +4 Ground catches early, -4 loses the quarry.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.o7yHDbbBbxZgowYy]{Combat-Rules}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.YpZIXuuEDN3rubK7]{Difficulty-Classes}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.R7N2dd4tvbWIDhQO]{Combat-Structure}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.TzM68KkUMO5idCmv]{Health-Bar-and-Damage}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.hGb1XmWHSLZMalPS]{Conditions}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.BOR5SxKEZauIaE2j]{Weapons}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.Yg0khUfthFdtdH5Z]{Armor}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.eYkYMJpNyaAGlhE4]{Item-Rules}</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "05-GM-Quick-Reference/Cheat-Sheet.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 8000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

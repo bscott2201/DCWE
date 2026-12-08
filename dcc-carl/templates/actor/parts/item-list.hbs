@@ -1,0 +1,9 @@
+<section class="dcc-list">
+  <header class="dcc-list-header">
+    <h3>{{title}}</h3>
+    {{#if @root.editable}}<a class="dcc-ctl" data-action="createItem" data-type="{{type}}" {{#if category}}data-category="{{category}}"{{/if}} data-tooltip="Add"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  </header>
+  <ol class="dcc-items">
+    {{#each items as |item|}}{{> "systems/dcc-carl/templates/actor/parts/item-row.hbs" item=item}}{{else}}<li class="dcc-empty">None</li>{{/each}}
+  </ol>
+</section>

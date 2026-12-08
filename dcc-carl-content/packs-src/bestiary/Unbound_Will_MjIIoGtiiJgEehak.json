@@ -1,0 +1,197 @@
+{
+  "_id": "MjIIoGtiiJgEehak",
+  "_key": "!actors!MjIIoGtiiJgEehak",
+  "name": "Unbound Will",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Unbound Will.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Unbound Will",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "qx2CF7uVBTQUfOI8",
+      "_key": "!actors.items!MjIIoGtiiJgEehak.qx2CF7uVBTQUfOI8",
+      "name": "Tsharknami!",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>7d12+6 Piercing, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.580-581",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "7d12+6",
+        "damageType": "piercing",
+        "range": "30ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "8RScB9voiTQwNNtH",
+      "_key": "!actors.items!MjIIoGtiiJgEehak.8RScB9voiTQwNNtH",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d6+6 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.580-581",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d6+6",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Swallowed Debuff (swallowed whole, cannot be attacked; removed on an Amazing Success+ hit against Unbound Will or his death; takes 1d10+F Acid/round while swallowed; attacks made while swallowed are at Disadvantage vs. 0 DR, and Slashing attacks deal x2 damage)."
+      }
+    },
+    {
+      "_id": "CRZDppsFKYpY41bT",
+      "_key": "!actors.items!MjIIoGtiiJgEehak.CRZDppsFKYpY41bT",
+      "name": "Tail Whip",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+6 Bludgeoning, 20ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.580-581",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d8+6",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "20ft Cone",
+        "effect": "Any hit crawler is pushed 5ft for each HB slot lost."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 75,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 80,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 18,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 60,
+    "tier": "L60 Neighborhood Boss",
+    "size": 7,
+    "creatureType": "Killer Whale",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "35+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 16,
+      "max": 16
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.580-581",
+    "details": {
+      "biography": "<p>&quot;Giant Orca.&quot; Level 60 Neighborhood Boss of Ocean Explosion, potential Castle occupant of Lightless Cavern. An enormous Killer Whale covered in prison tattoos, sleeping atop @UUID[Compendium.dcc-carl-content.bestiary.Actor.C5ie1qTlb6Ntkc6s]{Mel}&#39;s treasure map destination (Captain Bustabeard Trent&#39;s wrecked galleon) deep in a lightless cavern. Excellent sense of smell, deep hatred of crawlers -- their scent wakes him fast. Early in the fight he seals the only exit by collapsing loose stone with a tail-smash. Summons nearby Sharks via a roar, then unleashes Tsharknami! (a spinning storm of teeth) once surrounded.</p>\n<p>Clues: spoof crawler scent to distract him; enough non-crawler blood in the water pulls the sharks off the party; the unstable cave walls (from the orca&#39;s own earlier attack) can be collapsed onto him.</p>\n<pre><code>Unbound Will, Giant Orca\nNeighborhood Boss; Colossal (7), Killer Whale\n\nLevel: 60    Surprise: 14+F    Evade: 14+F    Move: 35+S    DR: 5\nStr: 75 (+6)   Int: 16 (+4)   Con: 80 (+6)   Dex: 18 (+4)   Cha: 16 (+4)\n\nTsharknami!: 14+F to hit, 7d12+6 Piercing, 30ft range\nBite: 16+F to hit, 6d6+6 Piercing, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Swallowed Debuff (swallowed whole, cannot be attacked; removed on an Amazing Success+ hit against Unbound Will or his death; takes 1d10+F Acid/round while swallowed; attacks made while swallowed are at Disadvantage vs. 0 DR, and Slashing attacks deal x2 damage).\nTail Whip: 16+F to hit, 5d8+6 Bludgeoning, 20ft Cone\n  Any hit crawler is pushed 5ft for each HB slot lost.\n\nNotes:\nBlood In the Water -- Each time another creature in the area dies, Unbound Will spends 1 Action moving toward the blood. If dead creatures in the area equal or exceed party size, the sharks spend all Actions feeding instead of attacking crawlers, and Tsharknami! cannot be used.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.580-581</em></p>",
+      "notes": ""
+    }
+  }
+}

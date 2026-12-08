@@ -1,0 +1,158 @@
+{
+  "_id": "gfDbr87eCAbYcbOf",
+  "_key": "!actors!gfDbr87eCAbYcbOf",
+  "name": "Ifechi",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Ifechi.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ifechi",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "L2epz31x25TiDcyH",
+      "_key": "!actors.items!gfDbr87eCAbYcbOf.L2epz31x25TiDcyH",
+      "name": "First Aid",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.VoGQRc3uggMwJKuV"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<ul>\n<li><strong>Limitations:</strong> a treated patient can&#39;t be treated again until they complete a Short or Long Rest.</li>\n</ul>\n<p>Minor medical aid to self or another. Unopposed Skill Check; on Success, the patient regains 1 Health Bar slot (each higher degree of Success heals 1 additional slot).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: spending 5 minutes also heals a Minor Injury Debuff</li>\n<li>Rank 10: spending 10 minutes also heals a Long-Term Minor Injury Debuff</li>\n<li>Rank 15: +1 additional Health Bar slot healed; spending 15 minutes also heals a Major Injury Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.FNkUgn96dm8pZacU]{Lifebringer}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194",
+        "category": "utility",
+        "stat": "int",
+        "rank": 9,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "a treated patient can't be treated again until they complete a Short or Long Rest.",
+        "group": "healing",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "spending 5 minutes also heals a Minor Injury Debuff"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "spending 10 minutes also heals a Long-Term Minor Injury Debuff"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "+1 additional Health Bar slot healed; spending 15 minutes also heals a Major Injury Debuff"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 27,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 10,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 27,
+      "max": 27
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "First Aid 9, Heal Others Spell 5, Herding Staff 3, Nature's Breath Spell 3, Vine Porn Spell 10",
+    "keyItems": "Enchanted Magic-User's Staff (+10 to Mana), Gold Standard Healing Potion",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52",
+    "details": {
+      "biography": "<p>A Red Cross medic turned dungeon healer (Physicker); entered with a 150-strong paramilitary unit, Le Mouvement. Kind, brave, steadfast. Met and teamed with Florin Dupont, forming a leaderboard-topping, fan-favorite pair.</p>\n<h2>Stat Block (Appendix 2, p.645)</h2>\n<p>Ifechi. Human. Physicker.\nLevel 10, Surprise 15+F, Evade 13+F, Move 20+S, DR 1\nStr 5 (+2), Int 27 (+5), Con 15 (+4), Dex 8 (+3), Cha 8 (+3)\nKey Skills: First Aid 9, Heal Others Spell 5, Herding Staff 3, Nature&#39;s Breath Spell 3, Vine Porn Spell 10\nKey Items: Enchanted Magic-User&#39;s Staff (+10 to Mana), Gold Standard Healing Potion</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.SJOHyqd6LA7byU62]{Florin Dupont}.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52</em></p>",
+      "notes": "<p><strong>Key Items:</strong> Enchanted Magic-User's Staff (+10 to Mana), Gold Standard Healing Potion</p>"
+    }
+  }
+}

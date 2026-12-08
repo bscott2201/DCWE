@@ -1,0 +1,212 @@
+{
+  "_id": "yZDX97biw4dYiNwO",
+  "_key": "!actors!yZDX97biw4dYiNwO",
+  "name": "Bubbles Donut (Level 40, Glass Cannon)",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Princess Donut.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bubbles Donut (Level 40, Glass Cannon)",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "vtbAi1njaoYdul55",
+      "_key": "!actors.items!yZDX97biw4dYiNwO.vtbAi1njaoYdul55",
+      "name": "Cockroach",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.QkGuP61w7PJHNC3T"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Governing Stat:</strong> Constitution</p>\n<ul>\n<li><strong>Limitations:</strong> limited Skill, only learnable via a Race, Class, or item; only marked for Advancement until Rank 5 -- after that, Ranks rise only via magic or training.</li>\n<li><strong>Cooldown:</strong> once per scene.</li>\n</ul>\n<p>When an Attack would drop the crawler to 0% Health Bar, roll an Unopposed Skill Check; on Success, drop to 10% instead.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: no Skill Check required anymore</li>\n<li>Rank 10: the crawler&#39;s Health Bar is unaffected by damage that would drop them to 0%</li>\n<li>Rank 15: cooldown becomes twice per scene; on trigger, heal to 100% and gain +Rank DR until the end of the next combat round</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.gKxuCH5NqKh3S9KE]{Former Child Actor}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190",
+        "category": "utility",
+        "stat": "con",
+        "rank": 5,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "limited Skill, only learnable via a Race, Class, or item; only marked for Advancement until Rank 5 -- after that, Ranks rise only via magic or training.",
+        "group": "limited",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "no Skill Check required anymore"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "the crawler's Health Bar is unaffected by damage that would drop them to 0%"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "cooldown becomes twice per scene; on trigger, heal to 100% and gain +Rank DR until the end of the next combat round"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "mMxeZZy1xePYRN5B",
+      "_key": "!actors.items!yZDX97biw4dYiNwO.mMxeZZy1xePYRN5B",
+      "name": "Slice Attack",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.3L2YTGvWe53Knl52"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Melee, Dex</p>\n<p>An Animal Crawler &amp; Pet Strike Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 1</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Slashing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +2d4 base damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.6TM1es1xlcfuslZm]{Back Claw}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.177</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.177",
+        "category": "attack",
+        "stat": "dex",
+        "rank": 7,
+        "attackType": "melee",
+        "damage": "1d4",
+        "damageStat": "str",
+        "damageType": "slashing",
+        "range": "",
+        "limitations": "",
+        "group": "animal-crawler",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "2d4",
+            "text": "+2d4 base damage"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 47,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 54,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 17,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 108,
+        "bonus": 0,
+        "modOverride": 7
+      }
+    },
+    "level": 40,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 54,
+      "max": 54
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Astral Paw Spell 1, Clockwork Triplicate Spell 3, Cockroach 5, Magic Missile Spell 11, Puddle Jumper Spell 5, Slice Attack 7, Second Chance Spell 5",
+    "keyItems": "Bracelet of Dexterity, Enchanted Anklet of the Fallen Oak, Enchanted Fae Quadruped Crupper of the Fleet, Enchanted Fur Brush of the Ecclesiastic, Enchanted Tiara of Mana Genita, Talisman of the Slate Butterfly, Prism Industries Capacitating and Focusing Goggles (\"The Princess Donut\")",
+    "source": "",
+    "details": {
+      "biography": "<p>Carl&#39;s cat -- a champion show-quality Persian, now sapient. Particular, expects to be treated as royalty, despises dogs, loves purple. Absolutely loyal to her self-appointed Royal Bodyguard, Carl; impulsive in ways that create complications but usually work out. Quote: &quot;Viva la revolucion, Carl.&quot;</p>\n<h2>Stat Blocks (Appendix 2, p.639-640)</h2>\n<p>Race: Cat. Class: Former Child Actor (subclass varies by tier).</p>\n<h3>Over City Donut (Level 13, Artist Alley Mogul)</h3>\n<p>Surprise 15+F, Evade 15+F, Move 20+S, DR 0\nStr 20 (+5), Int 29 (+5), Con 6 (+3), Dex 21 (+5), Cha 70 (+6)\nKey Skills: Cockroach 2, Good First Impression 6, Light on Your Feet 8, Magic Missile 9, Slice Attack 7, Second Chance Spell 5\nKey Items: Bracelet of Dexterity, Enchanted Anklet of the Fallen Oak, Enchanted Crown of the Sepsis Whore, Enchanted Fae Quadruped Crupper of the Fleet, Enchanted Fur Brush of the Ecclesiastic, Talisman of the Slate Butterfly</p>\n<h3>Iron Tangle Donut (Level 26, Football Hooligan)</h3>\n<p>Surprise 15+F, Evade 14+F, Move 20+S, DR 0\nStr 33 (+5), Int 40 (+5), Con 17 (+4), Dex 17 (+4), Cha 94 (+6)\nKey Skills: Clockwork Triplicate Spell 1, Cockroach 5, Magic Missile Spell 10, Puddle Jumper Spell 5, Slice Attack 7, Second Chance Spell 5\nKey Items: Bracelet of Dexterity, Enchanted Anklet of the Fallen Oak, Enchanted Fae Quadruped Crupper of the Fleet, Enchanted Fur Brush of the Ecclesiastic, Enchanted Tiara of Mana Genita, Talisman of the Slate Butterfly, Prism Industries Capacitating and Focusing Goggles (&quot;The Princess Donut&quot;)</p>\n<h3>Bubbles Donut (Level 40, Glass Cannon)</h3>\n<p>Surprise 15+F, Evade 14+F, Move 20+S, DR 0\nStr 47 (+5), Int 54 (+6), Con 9 (+3), Dex 17 (+4), Cha 108 (+7)\nKey Skills: Astral Paw Spell 1, Clockwork Triplicate Spell 3, Cockroach 5, Magic Missile Spell 11, Puddle Jumper Spell 5, Slice Attack 7, Second Chance Spell 5\nKey Items: Bracelet of Dexterity, Enchanted Anklet of the Fallen Oak, Enchanted Fae Quadruped Crupper of the Fleet, Enchanted Fur Brush of the Ecclesiastic, Enchanted Tiara of Mana Genita, Talisman of the Slate Butterfly, Prism Industries Capacitating and Focusing Goggles (&quot;The Princess Donut&quot;)</p>\n<h2>Starter Set Ready-to-Play Sheet (par_for_the_course_pre-gens.pdf)</h2>\n<p>Cat. Class: Not Yet Assigned (Tutorial Floor sheet -- Race/Class isn&#39;t chosen until the Third Floor; distinct, lower-power version from the Appendix 2 novel-canon stat blocks above). Crawler Number 4,119. Move 20/Step 10, Size Small (2), Popularity 0.</p>\n<p><strong>Past Trauma:</strong> &quot;I now realize I was OWNED like a piece of property, to be traded, discarded, or even bred.&quot;\n<strong>Loose End:</strong> &quot;I have to wonder if Miss Beatrice really loved me.&quot;\n<strong>Regret:</strong> &quot;I was robbed of a purple ribbon at a competition in Iowa.&quot;</p>\n<h3>Level 1 (Floor 1)</h3>\n<p>Str 11/1 (+4), Int 11/1 (+4), Con 2/1 (+1), Dex 8/8 (+3), Cha 25/5 (+5). HB 10 slots (Con Mod +1 each). Evade 4 (Dex +3, Dodge Buff +1), DR 0, AI Favor 0, Max Mana 11.</p>\n<ul>\n<li>Magic Missile: 1+4 to hit, 1d4+4 Force (Range: Sight).</li>\n<li>Slice Attack: 4+3 to hit (DEX to hit, STR for damage), 1d4+4 Slashing.</li>\n<li>Skills: Light on Your Feet 3 (Dex+3), Good First Impression 5 (Cha+5, Int-Opposed), Dodge 4 (Passive: grants +1 Evade).</li>\n<li>Gear: Accessories: Cat Collar. Hotlist: Heal Spell, Magic Missile Spell (Rank 1, Mana 5), 5 Mana Potions (Full Restore), 2 Healing Potions.</li>\n</ul>\n<h3>Level 10 (Floor 2)</h3>\n<p>Str 20/20 (+5), Int 26/20 (+5), Con 2/2 (+1), Dex 12/8 (+4), Cha 43/43 (+5). HB 10 slots (Con Mod +1 each). Evade 5 (Dex +4, Dodge Buff +1), DR not specified on sheet, AI Favor 2, Max Mana 26. External Buff: any hit by 10+ inflicts Sepsis.</p>\n<ul>\n<li>Magic Missile: 5+5 to hit, 2d4+5 Force (Range: Sight; Variable Mana Casting -- 3 Mana: -4 damage, 4 Mana: -2 damage, 6 Mana: +1 Rank damage die/1d4).</li>\n<li>Slice Attack: 4+5 to hit, 1d4+5 Slashing. Back Claw: 4+5 to hit, 1d6+5 Slashing.</li>\n<li>Skills: Magic Missile Spell 5 (Int+5, Evade; Rank 5 Upgrade: Variable Mana Casting), Puddle Jumper Spell 1 (Passive), Torch Spell 1 (Passive), Light on Your Feet 7 (Dex+4), Good First Impression 5 (Cha+5, Int-Opposed), Dodge 4 (Passive: +1 Evade), Second Chance Spell 1 (Passive).</li>\n<li>Gear: Head Enchanted Crown of the Sepsis Whore (+5 Int, +5 Good First Impression; any hit by 10+ infects target with Sepsis). Accessories: Talisman of the Slate Butterfly (+4 Light on Your Feet, +1 Int, removes Winged Fairy hostility), Enchanted Fae Scale Quadruped Crupper of the Fleet (+2 Dex), Bracelet (+2 Dex). Hotlist: Heal Spell, Magic Missile Spell, Puddle Jumper Spell (Mana 20: teleport self + 3 allies within 10ft to line-of-sight location), Torch Spell (Mana 1, Duration 15hr or until dismissed), Second Chance Spell (Mana 10, Duration 1min: spend 1 Action to command, then acts independently), 2 Mana Potions (Full Restore), 3 Healing Potions. Inventory: Misc. Junk x27.</li>\n<li>Sheet notes: Sepsis Debuff -- end of round, 1d8 + Floor Poison damage, target gains Staggered. Staggered Debuff -- cannot Move/Step next Action, next attack at Disadvantage.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.6rxRDJdCw21mQ4vR]{Iconic-Gear} for named item mechanics, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.PgITMI9CuZoKIXw1]{Carl}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.UM6LHOLIEXQMWyMv]{Mongo}.</p>\n",
+      "notes": "<p><strong>Key Items:</strong> Bracelet of Dexterity, Enchanted Anklet of the Fallen Oak, Enchanted Fae Quadruped Crupper of the Fleet, Enchanted Fur Brush of the Ecclesiastic, Enchanted Tiara of Mana Genita, Talisman of the Slate Butterfly, Prism Industries Capacitating and Focusing Goggles (\"The Princess Donut\")</p>"
+    }
+  }
+}

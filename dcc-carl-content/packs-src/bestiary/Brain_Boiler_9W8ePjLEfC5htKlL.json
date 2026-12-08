@@ -1,0 +1,166 @@
+{
+  "_id": "9W8ePjLEfC5htKlL",
+  "_key": "!actors!9W8ePjLEfC5htKlL",
+  "name": "Brain Boiler",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Brain Boiler.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Brain Boiler",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "QzOK8uMxVQWYyHrc",
+      "_key": "!actors.items!9W8ePjLEfC5htKlL.QzOK8uMxVQWYyHrc",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d4+2 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.335",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "3d4+2",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "LphWlHaLXCxwOdmj",
+      "_key": "!actors.items!9W8ePjLEfC5htKlL.LphWlHaLXCxwOdmj",
+      "name": "Flying Face Hug",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 15ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.335",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "15ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 10,
+    "tier": "Level 10",
+    "size": 2,
+    "creatureType": "Aberration",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 20,
+      "max": 20
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.335",
+    "details": {
+      "biography": "<p>A more advanced form of the Second Floor&#39;s Mind Horror — looks like a cross between a squid and an umbrella. Shares the Mind Horror&#39;s psionic attack, but Brain Boiler attacks can be countered with high Charisma; immune to the Fear Spell. Hunts in packs from perches above expected prey paths, launching into the air and pinwheeling down silently to wrap webbed bodies/tentacles around a victim&#39;s head before emitting toxic gas.</p>\n<pre><code>Brain Boiler\nMob; Small (2), Aberration\n\nLevel    Surprise    Evade    Move    DR\n  10        15+F       14+F    20+S     3\n\nStr        Int       Con       Dex      Cha\n3 (+2)    20 (+5)    1 (+1)    10 (+4)   1 (+1)\n\nBite: 12+F to hit, 3d4+2 Piercing, 5ft range\nFlying Face Hug: 14+F to hit, No damage, 15ft range\nAny hit crawler must make a Str Stat Check. On a Fail, they gain the Wrapped Debuff: their head is covered by the Brain Boiler and they gain the Burned Debuff until the creature is killed or removed. It cannot be extinguished as per the Burned Debuff rules.\n\nNotes: Wrapped — As an action, a crawler with the Wrapped Debuff may make a Str-Opposed Escape Artist Skill Check, or a Str Stat Check at the same Difficulty, to escape. Attacks against the Brain Boiler by anyone other than the affected crawler do half their damage to the crawler and half to the Brain Boiler.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8]{Locations} (Heavensworth), @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.QQ26t0yevYe7KC1W]{Stat-Block-Format}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.335</em></p>",
+      "notes": ""
+    }
+  }
+}

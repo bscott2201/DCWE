@@ -1,0 +1,166 @@
+{
+  "_id": "h4tXqIm6iLB3SvkN",
+  "_key": "!actors!h4tXqIm6iLB3SvkN",
+  "name": "Bolt Hawk",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Bolt Hawk.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bolt Hawk",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "ermybfyrTKVHZv1y",
+      "_key": "!actors.items!h4tXqIm6iLB3SvkN.ermybfyrTKVHZv1y",
+      "name": "Ride the Lightning Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8+2 Electric, 100ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.624-625",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "4d8+2",
+        "damageType": "electric",
+        "range": "",
+        "area": "100ft Line",
+        "effect": "Can Move 100ft along with this attack; usable every other round."
+      }
+    },
+    {
+      "_id": "YAdHPHbnufj6modk",
+      "_key": "!actors.items!h4tXqIm6iLB3SvkN.YAdHPHbnufj6modk",
+      "name": "Talons",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.624-625",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Blood Trail Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 30,
+    "tier": "L30",
+    "size": 2,
+    "creatureType": "Beast",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 5,
+      "max": 5
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.624-625",
+    "details": {
+      "biography": "<p>Large blue-and-yellow raptors, roughly 4ft tall with a 10ft+ wingspan, condor-sized but far worse-tempered. Nest near Whisper&#39;s cloud castle. When threatened, transforms into a literal stroke of lightning, flashing up to 100ft along an arc and blasting everything in its path, then needing a round to recover before repeating it.</p>\n<pre><code>Bolt Hawk\nMob; Small (2), Beast\n\nLevel: 30    Surprise: 12+F    Evade: 15+F    Move: 30+S    DR: 5\nStr: 21 (+5)   Int: 5 (+2)   Con: 22 (+5)   Dex: 35 (+5)   Cha: 12 (+4)\n\nRide the Lightning Spell: 12+F to hit, 4d8+2 Electric, 100ft Line\n  Can Move 100ft along with this attack; usable every other round.\nTalons: 15+F to hit, 4d6+5 Slashing, 5ft range\n  Any hit crawler gains the Blood Trail Debuff.\n\nNotes:\nFlight -- Can move through air as if on the ground.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.624-625</em></p>",
+      "notes": ""
+    }
+  }
+}

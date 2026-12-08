@@ -1,0 +1,97 @@
+{
+  "id": "dcc-carl",
+  "title": "Dungeon Crawler Carl RPG (Homebrew)",
+  "description": "A Foundry VTT v14 game system for the Dungeon Crawler Carl d20 tabletop RPG: Crawlers and Mobs, five Stats with banded Stat Mods, Skill Ranks with rank upgrades, Spells with Mana, Advantage/Disadvantage, Degrees of Success, Evade Checks against Mob attacks, slot-based Health Bars with DR and elemental resistance, and Floor-scaled (+F) Mob values. Code only; content ships in the separate dcc-carl-content module.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Brad"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "module/dcc-carl.mjs"
+  ],
+  "styles": [
+    "styles/dcc-carl.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "crawler": {
+        "htmlFields": [
+          "details.biography",
+          "details.notes"
+        ]
+      },
+      "mob": {
+        "htmlFields": [
+          "details.biography",
+          "details.notes"
+        ]
+      }
+    },
+    "Item": {
+      "skill": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "spell": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "attack": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "class": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "race": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "achievement": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "feature": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "health",
+  "secondaryTokenAttribute": "mana",
+  "initiative": "1d20 + @stats.dex.mod",
+  "socket": true,
+  "url": "https://github.com/bscott2201/DCWE",
+  "manifest": "https://github.com/bscott2201/DCWE/releases/latest/download/system.json",
+  "download": "https://github.com/bscott2201/DCWE/releases/latest/download/dcc-carl.zip"
+}

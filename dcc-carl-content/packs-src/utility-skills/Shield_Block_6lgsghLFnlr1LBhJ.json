@@ -1,0 +1,54 @@
+{
+  "_id": "6lgsghLFnlr1LBhJ",
+  "_key": "!items!6lgsghLFnlr1LBhJ",
+  "name": "Shield Block",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "QfIsjmK2Lx2qTsZv",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Shield Block.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Strength, Interrupt</p>\n<p><strong>Limitations:</strong> Requires you to be wielding a shield. Cannot be used against Area of Effect damage. A successful Shield Block still counts as &quot;a hit crawler&quot; or &quot;a crawler who failed to Evade.&quot;</p>\n<p>When you are attacked by a physical Attack, spend one Action to make a separate Shield Block Skill Check vs. the Mob&#39;s &quot;to hit&quot; for each of the Attacks targeting you. If 3 physical Attacks are directed at you, roll this Skill Check 3 times. Where an Evade Check is called for, ask your GM if you can use this Skill.</p>\n<p>On Success, take half the damage before applying your DR. Your Shield takes a -1 DR penalty on a Major Fail; -2 on a Critical Fail. It breaks at 0 DR. A broken shield and lost DR can be Repaired.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You may also use this Skill against Spells and magical damage.</li>\n<li>Rank 10: On a Critical Hit, you may make a Shield Bash Attack as a free melee-range Interrupt Attack (instead of Advantage on your next Attack) if you wish, dealing 3d6 base damage + Str Bludgeoning.</li>\n<li>Rank 15: +1d6 Shield Bash damage. Further reduce the damage you would take by your Str Mod. (Example: after halving 30 damage down to 15, a Str Mod of 5 reduces it to 10 damage.)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.A5FpbXfC2ezpHivy]{Repair}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.uwTGPlXRXuyUGObr]{Damage-Types}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.200</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.200",
+    "category": "utility",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Requires you to be wielding a shield. Cannot be used against Area of Effect damage. A successful Shield Block still counts as \"a hit crawler\" or \"a crawler who failed to Evade.\"",
+    "group": "interrupt",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You may also use this Skill against Spells and magical damage."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "On a Critical Hit, you may make a Shield Bash Attack as a free melee-range Interrupt Attack (instead of Advantage on your next Attack) if you wish, dealing 3d6 base damage + Str Bludgeoning."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+1d6 Shield Bash damage. Further reduce the damage you would take by your Str Mod. (Example: after halving 30 damage down to 15, a Str Mod of 5 reduces it to 10 damage.)"
+      }
+    ]
+  }
+}

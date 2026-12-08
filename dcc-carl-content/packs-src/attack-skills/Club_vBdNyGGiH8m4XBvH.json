@@ -1,0 +1,54 @@
+{
+  "_id": "vBdNyGGiH8m4XBvH",
+  "_key": "!items!vBdNyGGiH8m4XBvH",
+  "name": "Club",
+  "img": "icons/svg/sword.svg",
+  "folder": "SOc4dMX2ngxr9kY9",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Club.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Attack Type:</strong> Melee, Str</p>\n<p>A Bashing Weapon Skill.</p>\n<ul>\n<li><strong>Base Damage:</strong> 1d6 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d6 base damage</li>\n<li>Rank 10: +1d6 base damage, and the target gains the Woozy Debuff</li>\n<li>Rank 15: +1d6 base damage, and if the target loses at least 3 Health Bar slots, they gain the Take Down Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.sz49d1UUiCtcfnqI]{Warhammer}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.178</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.178",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "1d6",
+    "damageStat": "str",
+    "damageType": "bludgeoning",
+    "range": "",
+    "limitations": "",
+    "group": "bashing-weapon",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d6",
+        "text": "+1d6 base damage"
+      },
+      {
+        "rank": 10,
+        "dice": "1d6",
+        "text": "+1d6 base damage, and the target gains the Woozy Debuff"
+      },
+      {
+        "rank": 15,
+        "dice": "1d6",
+        "text": "+1d6 base damage, and if the target loses at least 3 Health Bar slots, they gain the Take Down Debuff"
+      }
+    ]
+  }
+}

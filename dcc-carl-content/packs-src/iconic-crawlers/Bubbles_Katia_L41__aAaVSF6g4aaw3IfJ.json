@@ -1,0 +1,374 @@
+{
+  "_id": "aAaVSF6g4aaw3IfJ",
+  "_key": "!actors!aAaVSF6g4aaw3IfJ",
+  "name": "Bubbles Katia (L41)",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Katia Grim.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bubbles Katia (L41)",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "DXBtZtSTY9tamw60",
+      "_key": "!actors.items!aAaVSF6g4aaw3IfJ.DXBtZtSTY9tamw60",
+      "name": "Axe",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.GT7LbpQJG8NXDvBc"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Melee, Str</p>\n<p>An Edged Weapon Skill.</p>\n<ul>\n<li><strong>Base Damage:</strong> 1d6 + Str, Slashing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d6 base damage</li>\n<li>Rank 10: +1d6 base damage; may make an extra free Attack with Disadvantage against another foe adjacent to both attacker and the original target</li>\n<li>Rank 15: +1d6 base damage; on an Amazing Success+, sever a foe&#39;s arm (or similar), disarming a two-handed wielder</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.mG3MmcsIeprpB09e]{Dagger}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.uuXkzJ3pFQH0Yy8u]{Longsword}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.2CmEGWJkVGFFrAuj]{Rapier}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.178</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.178",
+        "category": "attack",
+        "stat": "str",
+        "rank": 12,
+        "attackType": "melee",
+        "damage": "1d6",
+        "damageStat": "str",
+        "damageType": "slashing",
+        "range": "",
+        "limitations": "",
+        "group": "edged-weapon",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d6",
+            "text": "+1d6 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d6",
+            "text": "+1d6 base damage; may make an extra free Attack with Disadvantage against another foe adjacent to both attacker and the original target"
+          },
+          {
+            "rank": 15,
+            "dice": "1d6",
+            "text": "+1d6 base damage; on an Amazing Success+, sever a foe's arm (or similar), disarming a two-handed wielder"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "aaeGB3z1ihTzcevv",
+      "_key": "!actors.items!aAaVSF6g4aaw3IfJ.aaeGB3z1ihTzcevv",
+      "name": "Catcher",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.P9hDSrf00BgjAO27"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive, Interrupt</strong></p>\n<p>When a Successful direct (non-Area) Attack is about to damage an ally, leap in and take the damage instead. Must be adjacent to that ally, but may take a 10ft Step before using this Skill to get into position. The Catcher takes the damage and cannot use Evade, Shield Block, or other Skills/Spells to negate it.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +5 DR when using this Skill</li>\n<li>Rank 10: +5 DR when using this Skill (stacks with Rank 5&#39;s)</li>\n<li>Rank 15: +5 DR when using this Skill, and ignore any Debuffs attached to the redirected damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.uSSgoylTIXvV26Hz]{Boring Ol' Fighter}, @UUID[Compendium.dcc-carl-content.classes.Item.FiW0xvJdlqaQjGoe]{Cavalier}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189",
+        "category": "passive",
+        "stat": "int",
+        "rank": 5,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "+5 DR when using this Skill"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "+5 DR when using this Skill (stacks with Rank 5's)"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "+5 DR when using this Skill, and ignore any Debuffs attached to the redirected damage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "seKik414idEq6sFS",
+      "_key": "!actors.items!aAaVSF6g4aaw3IfJ.seKik414idEq6sFS",
+      "name": "Gear Head",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10002,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.t8xKQPtv8DQTMkaG"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<ul>\n<li><strong>Limitations:</strong> limited Skill, learnable only via a Race, Class, or item; requires an Engine Stand attachment to an Engineering Table (2,000 gold).</li>\n</ul>\n<p>Builds high-performance engines (Crafting rules, p.221); each +5ft Move is a +1 Bonus Level at the default &quot;10 + Bonus Level x4&quot; Difficulty. Time and Misc. Junk cost follow mundane-item crafting rules. On Success, a custom engine is built.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can add vehicle accessories or build custom vehicles (using Engineering&#39;s crafting rules but this Skill, with no bonus-level limit on custom-crafted items)</li>\n<li>Rank 10: each +10ft Move is a +1 Bonus Level; can be used as a Repair Skill (p.197) when fixing engines</li>\n<li>Rank 15: crafting time for engines/vehicles built around them is halved</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.9cjTKh2YIXd1VFbn]{Engineering}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.7XmkWY0mSXDNePoq]{Vehicles}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.194",
+        "category": "utility",
+        "stat": "int",
+        "rank": 6,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "limited Skill, learnable only via a Race, Class, or item; requires an Engine Stand attachment to an Engineering Table (2,000 gold).",
+        "group": "limited",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "can add vehicle accessories or build custom vehicles (using Engineering's crafting rules but this Skill, with no bonus-level limit on custom-crafted items)"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "each +10ft Move is a +1 Bonus Level; can be used as a Repair Skill (p.197) when fixing engines"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "crafting time for engines/vehicles built around them is halved"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "T4jyysaD8wc237Kr",
+      "_key": "!actors.items!aAaVSF6g4aaw3IfJ.T4jyysaD8wc237Kr",
+      "name": "Noggin Nocker",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10003,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.JT9WYvUQamdIkgFi"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p>A headbutt, only cooler. <strong>Attack Type:</strong> Melee, Str</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 1 (only if no Damage Effect is used)</li>\n<li><strong>Limitations:</strong> on Success, the user loses 1 Health Bar slot.</li>\n<li>May choose the Skullcracker or Powerful Strike Damage Effect before rolling to hit.</li>\n<li><strong>Base Damage:</strong> 1d4 + Con, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage, and no self-damage from this Attack</li>\n<li>Rank 10: +1d4 base damage, and add 1 Rank damage die</li>\n<li>Rank 15: +1d4 base damage, and the target gains the Woozy Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.ZKb0E9EnberJNu4Y]{Skullcracker}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.tx3FR35FlhbgReqx]{Powerful Strike}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+        "category": "attack",
+        "stat": "str",
+        "rank": 6,
+        "attackType": "melee",
+        "damage": "1d4",
+        "damageStat": "con",
+        "damageType": "bludgeoning",
+        "range": "",
+        "limitations": "on Success, the user loses 1 Health Bar slot.",
+        "group": "hand-to-hand",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 base damage, and no self-damage from this Attack"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage, and add 1 Rank damage die"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage, and the target gains the Woozy Debuff"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "hiZDjGj77vmaJE2n",
+      "_key": "!actors.items!aAaVSF6g4aaw3IfJ.hiZDjGj77vmaJE2n",
+      "name": "Wrasslin'",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10004,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.A1wUoTBTNfmdbYAo"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Melee, Str</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 1 (only if no Damage Effect is used)</li>\n<li><strong>Limitations:</strong> requires two hands to wield.</li>\n<li>May choose the Choke Out, Dirty Fighting, or Toss Damage Effect before rolling to hit.</li>\n<li>On Success, the target gains the Held Debuff -- held foes stay Held until spending an Action to attempt escape (Mobs may use their Move Action); preventing escape requires an Interrupt Action and a successful Wrasslin&#39; Str-Opposed Skill Check.</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: may maintain the Held Debuff at no Action cost, but the Skill Check to prevent escape is made with Disadvantage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +1d4 base damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.JTriYa6e3LYZgX4b]{Choke Out}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.XYcUzjrMnI5e831f]{Dirty Fighting}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+        "category": "attack",
+        "stat": "str",
+        "rank": 8,
+        "attackType": "melee",
+        "damage": "1d4",
+        "damageStat": "str",
+        "damageType": "bludgeoning",
+        "range": "",
+        "limitations": "requires two hands to wield.",
+        "group": "hand-to-hand",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "may maintain the Held Debuff at no Action cost, but the Skill Check to prevent escape is made with Disadvantage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 51,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 51,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 34,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 41,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 8,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 8,
+      "max": 8
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Axe 12, Catcher 5, Gear Head 6, Noggin Nocker 6, Wrasslin' 8",
+    "keyItems": "Enchanted Leather Jerkin, Enchanted Repeating Crossbow of the Scavenger Mother of Mothers, Enchanted Ring of Constitution +15, Enchanted Shade Gnoll Riot Forces Crowd Control Shield, Enchanted Wrestling Belt of the Great Gorgo, Left Fang of the Green Sultan",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52",
+    "details": {
+      "biography": "<p>A former art professor at a university in Reykjavik, Iceland (real surname likely &quot;Grimm&quot; -- printed inconsistently in source). Entered the dungeon under duress and joined Brynhild&#39;s Daughters alongside her friend Eva. Timid and shy at first, she grows in confidence and eventually ranks among the top crawlers, later joining Carl and Donut&#39;s party.</p>\n<h2>Stat Blocks (Appendix 2, p.641)</h2>\n<p>Race: Doppelganger. Class: Monster Truck Driver.</p>\n<h3>Over City/Iron Tangle Katia (Level 9)</h3>\n<p>Surprise 13+F, Evade 15+F, Move 20+S, DR 6\nStr 11 (+4), Int 8 (+3), Con 51 (+6), Dex 30 (+5), Cha 8 (+3)\nKey Skills: Axe 10, Driving 10, Gear Head 3, Noggin Nocker 3, Pathfinder 3\nKey Items: Enchanted Leather Jerkin, Enchanted Ring of Constitution +15</p>\n<h3>Bubbles Katia (Level 41)</h3>\n<p>Surprise 13+F, Evade 15+F, Move 20+S, DR 8\nStr 51 (+6), Int 8 (+3), Con 51 (+6), Dex 34 (+5), Cha 12 (+4)\nKey Skills: Axe 12, Catcher 5, Gear Head 6, Noggin Nocker 6, Wrasslin&#39; 8\nKey Items: Enchanted Leather Jerkin, Enchanted Repeating Crossbow of the Scavenger Mother of Mothers, Enchanted Ring of Constitution +15, Enchanted Shade Gnoll Riot Forces Crowd Control Shield, Enchanted Wrestling Belt of the Great Gorgo, Left Fang of the Green Sultan</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.6rxRDJdCw21mQ4vR]{Iconic-Gear} for named item mechanics.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52</em></p>",
+      "notes": "<p><strong>Key Items:</strong> Enchanted Leather Jerkin, Enchanted Repeating Crossbow of the Scavenger Mother of Mothers, Enchanted Ring of Constitution +15, Enchanted Shade Gnoll Riot Forces Crowd Control Shield, Enchanted Wrestling Belt of the Great Gorgo, Left Fang of the Green Sultan</p>"
+    }
+  }
+}

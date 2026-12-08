@@ -1,0 +1,54 @@
+{
+  "_id": "kaq3Kx4RbNxI3FhB",
+  "_key": "!items!kaq3Kx4RbNxI3FhB",
+  "name": "Dodge",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Dodge.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.</li>\n</ul>\n<p>Grants a +1 Evade Buff.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action</li>\n<li>Rank 10: +2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks</li>\n<li>Rank 15: +2 Evade Buff; may perform the Evade Action without spending an Action in combat</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.Bc3rpB4Pc7eemPD4]{Artist Alley Mogul}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "+1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "+2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+2 Evade Buff; may perform the Evade Action without spending an Action in combat"
+      }
+    ]
+  }
+}

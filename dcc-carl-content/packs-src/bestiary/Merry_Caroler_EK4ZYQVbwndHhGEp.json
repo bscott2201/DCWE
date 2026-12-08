@@ -1,0 +1,290 @@
+{
+  "_id": "EK4ZYQVbwndHhGEp",
+  "_key": "!actors!EK4ZYQVbwndHhGEp",
+  "name": "Merry Caroler",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Merry Caroler.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Merry Caroler",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "fJ4jmWA3uERSvX9s",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.fJ4jmWA3uERSvX9s",
+      "name": "Don't Rest Ye Merry Gentle Elves Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 30ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "30ft Burst radius",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "YQkwIJEnD0fZcfh7",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.YQkwIJEnD0fZcfh7",
+      "name": "Have You Ever Seen the Rain? Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Ice, 60ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "ice",
+        "range": "60ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "M0CREbde513es1bo",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.M0CREbde513es1bo",
+      "name": "Jingle Balls Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Bludgeoning, 60ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "bludgeoning",
+        "range": "60ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "Gxe2oPD4FKHUdlYT",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.Gxe2oPD4FKHUdlYT",
+      "name": "Shattering High Note Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Sonic, 5ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "sonic",
+        "range": "",
+        "area": "5ft Burst radius",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "3zimwg5s3r3EwZ8n",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.3zimwg5s3r3EwZ8n",
+      "name": "Silent Night Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 400,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 50ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "50ft Burst radius",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "M7xVc8XP4ALokHoW",
+      "_key": "!actors.items!EK4ZYQVbwndHhGEp.M7xVc8XP4ALokHoW",
+      "name": "Space Oddity Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 500,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Force, 40ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "force",
+        "range": "40ft range",
+        "area": "10ft Blast radius",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 14,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 17,
+    "tier": "Level 17",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 14,
+      "max": 14
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362",
+    "details": {
+      "biography": "<p>Also called the &quot;Merry Magic Corps,&quot; the officers and Mages attached to the Merry Militia -- top-hats, dark overcoats, cloaks over faded red-and-green uniforms. Cast entirely through vocal magic, needing no wands, items, or hand gestures -- power grows the more of them sing together, and further amplifies at night in the clear, resonant cold air. Stationed in the Frozen Foothills quarter to guard Big Daddy Nick&#39;s compound.</p>\n<pre><code>Merry Caroler\nMob; Medium (4), Humanoid\n\nLevel    Surprise    Evade    Move    DR\n  17        14+F       13+F    20+S     3\n\nStr        Int       Con       Dex      Cha\n4 (+2)    14 (+4)    5 (+2)    8 (+3)    25 (+5)\n\nDon&#39;t Rest Ye Merry Gentle Elves Spell: 14+F to hit, No damage, 30ft Burst radius\nAny hit crawler gains Disadvantage on Evade Checks against Merry Carolers&#39; attacks and a fleeting desire to tithe to a random god (tithing ends the Debuff).\nHave You Ever Seen the Rain? Spell: 14+F to hit, 3d6+5 Ice, 60ft range\nOn an Evade Major Fail or worse, the crawler gains the Stiff Legs Debuff.\nJingle Balls Spell: 14+F to hit, 3d6+5 Bludgeoning, 60ft range\nOn an Evade Major Fail or worse, the crawler gains the Hypothermia Debuff: 1d6+F Ice each round (stacks); after losing 1+ HB slots this way, an Unopposed Survival Skill Check or the crawler removes a piece of clothing each round.\nShattering High Note Spell: 14+F to hit, 2d6+4 Sonic, 5ft Burst radius\nSilent Night Spell: 14+F to hit, No damage, 50ft Burst radius\nAny hit crawler gains the Muted Debuff.\nSpace Oddity Spell: 14+F to hit, 2d6+4 Force, 40ft range, 10ft Blast radius\nAny hit crawler makes a Cha or Int Stat Check (their choice) or gains the Aerial Suspension Debuff: Held and floating 30ft up until the end of the next round, then falls.\n\nNotes: A Merry Caroler leads Merry Militia ambushes and hums the Sacred Retreat Hymn (&quot;Jingle Bells&quot;) to signal a fighting retreat below half health.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.sTpjZAnEbGhsHkZ7]{Merry Militiaman}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8]{Locations} (Ruined Snowtime, Frozen Foothills), @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.QQ26t0yevYe7KC1W]{Stat-Block-Format}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.361-362</em></p>",
+      "notes": ""
+    }
+  }
+}

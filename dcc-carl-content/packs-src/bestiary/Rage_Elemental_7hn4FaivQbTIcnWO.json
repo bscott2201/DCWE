@@ -1,0 +1,166 @@
+{
+  "_id": "7hn4FaivQbTIcnWO",
+  "_key": "!actors!7hn4FaivQbTIcnWO",
+  "name": "Rage Elemental",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Rage Elemental.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Rage Elemental",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "ZMv3IAVekYhk0z08",
+      "_key": "!actors.items!7hn4FaivQbTIcnWO.ZMv3IAVekYhk0z08",
+      "name": "Claw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+7 Slashing, 10ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.141",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "5d8+7",
+        "damageType": "slashing",
+        "range": "10ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "8mEE1yRufknH0inu",
+      "_key": "!actors.items!7hn4FaivQbTIcnWO.8mEE1yRufknH0inu",
+      "name": "Roar",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>no damage, 20ft Burst radius. Any hit crawler gains the Paralyzed Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.141",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "20ft Burst radius",
+        "effect": "Any hit crawler gains the Paralyzed Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 136,
+        "bonus": 0,
+        "modOverride": 7
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 66,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 66,
+        "bonus": 0,
+        "modOverride": 6
+      }
+    },
+    "level": 93,
+    "tier": "93",
+    "size": 7,
+    "creatureType": "Elemental",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "60+S",
+    "dr": 13,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.141",
+    "details": {
+      "biography": "<p>Not actually a Second Floor Mob -- this is what Borant plucks from the Thirteenth Floor and unleashes as punishment for breaking dungeon rules. Explicitly the threatened consequence in the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.ATVoKohw2e06bkCu]{Second Floor Announcement} for any human-born crawler who urinates or defecates outside a designated bathroom: a Rage Elemental kills the offender and their entire party &quot;before they can get their pants back up.&quot;</p>\n<h2>Stat Block</h2>\n<p><strong>Rage Elemental</strong> -- Mob; Colossal (7), Elemental</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>93</td>\n<td>11+F</td>\n<td>14+F</td>\n<td>60+S</td>\n<td>13</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>136 (+7)</td>\n<td>1 (+1)</td>\n<td>66 (+6)</td>\n<td>15 (+4)</td>\n<td>66 (+6)</td>\n</tr>\n</tbody></table>\n<p><strong>Claw:</strong> 17+F to hit, 5d8+7 Slashing, 10ft range.\n<strong>Reverse Gravity Spell:</strong> Passive, 60ft range, 20ft Blast radius (see Gravity Reversed).\n<strong>Roar:</strong> 15+F to hit, no damage, 20ft Burst radius. Any hit crawler gains the Paralyzed Debuff.</p>\n<p><strong>Notes:</strong> <em>Elemental</em> -- immune to non-magical physical damage (harmed by elemental damage, enchanted objects, spells, explosives, etc.). <em>Gravity Reversed</em> -- all creatures in the affected area fall in the wrong direction, taking 1d6 Bludgeoning per 10ft &quot;fallen&quot;; reverts to normal at the end of the round, and unsecured creatures fall again. <em>Reincarnation</em> -- claims the souls of entities it kills; each claimed soul lets it revive once at full Health when killed (takes 1 minute to reform, immune to all damage while reforming). <em>Soul Reaper</em> -- dissipates after claiming 666 souls.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.ATVoKohw2e06bkCu]{Second Floor Announcement (bathroom-violation punishment)}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.141</em></p>",
+      "notes": ""
+    }
+  }
+}

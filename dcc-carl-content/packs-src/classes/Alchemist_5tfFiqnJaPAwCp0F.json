@@ -1,0 +1,37 @@
+{
+  "_id": "5tfFiqnJaPAwCp0F",
+  "_key": "!items!5tfFiqnJaPAwCp0F",
+  "name": "Alchemist",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Alchemist.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Arcanist</p>\n<p>Crafts arcane liquids: potions for every occasion, poisons ranging from annoying to deadly, and the know-how to counteract most of them.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Constitution and Intelligence</li>\n<li>+5 Alchemy Skill</li>\n<li>+3 Infusion Skill</li>\n<li>Immunity to Poison</li>\n<li>Tier 1 Alchemy table</li>\n<li>At the end of each floor, add 1 to Skill Advancement Checks for Alchemy and Infusion</li>\n<li>Alchemy Skill can be raised to Rank 20</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.jHNTbqaFbJiXdtrS]{Boring Ol' Arcanist}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.144</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.144",
+    "classType": "Arcanist",
+    "bonuses": [
+      "+3 Constitution and Intelligence",
+      "+5 Alchemy Skill",
+      "+3 Infusion Skill",
+      "Immunity to Poison",
+      "Tier 1 Alchemy table",
+      "At the end of each floor, add 1 to Skill Advancement Checks for Alchemy and Infusion",
+      "Alchemy Skill can be raised to Rank 20"
+    ]
+  }
+}

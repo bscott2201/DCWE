@@ -1,0 +1,103 @@
+{
+  "_id": "n1X3C8C3zspeRxl0",
+  "_key": "!actors!n1X3C8C3zspeRxl0",
+  "name": "Anuren",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Anuren.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Anuren",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 38,
+    "tier": "L38",
+    "size": 4,
+    "creatureType": "NPC (Non-Combatant, Grulke)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535-536",
+    "details": {
+      "biography": "<p>Grulke, Level 38. Non-Combatant NPC. Good-natured, quick to laugh, deeply committed to watching over his community&#39;s tadpoles at Puddle Lake. Plays banjo and encourages song/storytelling in quiet moments; not the bravest Grulke but freely shares knowledge of the pond&#39;s dangers and secrets with those who help him escort the &quot;lil&#39; tads&quot; to a shallow spawning pool. If helped, mentions that the Rat King (Legion) is never of one mind about anything and can&#39;t keep his head together (a Boss clue).</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535-536</em></p>",
+      "notes": ""
+    }
+  }
+}

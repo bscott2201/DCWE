@@ -1,0 +1,54 @@
+{
+  "_id": "BtJ9OG9xHc9cjVDd",
+  "_key": "!items!BtJ9OG9xHc9cjVDd",
+  "name": "Leadership",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Leadership.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<p>Coordinating two or more separate parties in a fight against a Boss. Int-Opposed Skill Check; on Success, the parties gain Advantage on their first Attack against the Boss.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: usable during Skill challenges on a group Quest -- perform a free Call a Play Action extending to each party member&#39;s next non-combat Skill Check</li>\n<li>Rank 10: instead of Advantage, anyone in the parties may perform a free Move Action</li>\n<li>Rank 15: instead of Advantage, anyone in the parties may perform a free Evade Action</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.4cCcUJ0TyI1MKonU]{Caprid}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196-197</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196-197",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "usable during Skill challenges on a group Quest -- perform a free Call a Play Action extending to each party member's next non-combat Skill Check"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "instead of Advantage, anyone in the parties may perform a free Move Action"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "instead of Advantage, anyone in the parties may perform a free Evade Action"
+      }
+    ]
+  }
+}

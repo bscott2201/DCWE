@@ -1,0 +1,54 @@
+{
+  "_id": "xre8rZraEK20aN7W",
+  "_key": "!items!xre8rZraEK20aN7W",
+  "name": "Streetwise",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Streetwise.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<p>Use this Skill in populated areas to learn or spread rumors, avoid attracting too much attention, gain access to less-than-legal items, and the like. Make an Unopposed Skill Check.</p>\n<p>On Success, you navigate a town without attracting attention, deal with a criminal network, identify an informal power structure, or gain the information you&#39;re seeking.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You also hear an additional rumor, as determined by the GM. Or spread one!</li>\n<li>Rank 10: You also quickly find a hiding place determined by the GM.</li>\n<li>Rank 15: You also uncover information that might give you some leverage on an important person in town determined by the GM.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.xE6PmBAbHIP8zrVm]{Diplomacy}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.KTLZO5Sq8Dbi3gVB]{Negotiation}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You also hear an additional rumor, as determined by the GM. Or spread one!"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You also quickly find a hiding place determined by the GM."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "You also uncover information that might give you some leverage on an important person in town determined by the GM."
+      }
+    ]
+  }
+}

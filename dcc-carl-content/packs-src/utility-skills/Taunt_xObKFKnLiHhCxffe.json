@@ -1,0 +1,54 @@
+{
+  "_id": "xObKFKnLiHhCxffe",
+  "_key": "!items!xObKFKnLiHhCxffe",
+  "name": "Taunt",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Taunt.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma, Interrupt</p>\n<p>With a shout, some choice words, and maybe an obscene hand gesture, you attempt to draw the ire of enemies within 30 feet of you. After seeing where the Mob Attacks are headed, make an Int-Opposed Skill Check.</p>\n<p>On Success, Taunt one Attack of your choosing away from any target of your choosing and onto you. Higher degrees of Success allow you to Taunt additional Attacks onto you.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You may make a free Evade Check against each Taunted Attack (roll separately vs. each Attack as usual). Then you may still spend an Action to Evade other Attacks and reroll any Fails from your free Evades.</li>\n<li>Rank 10: You can affect Mobs within 60 feet.</li>\n<li>Rank 15: Your free Evade Checks against Taunted Attacks are made with Advantage.</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "interrupt",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You may make a free Evade Check against each Taunted Attack (roll separately vs. each Attack as usual). Then you may still spend an Action to Evade other Attacks and reroll any Fails from your free Evades."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You can affect Mobs within 60 feet."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Your free Evade Checks against Taunted Attacks are made with Advantage."
+      }
+    ]
+  }
+}

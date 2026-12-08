@@ -1,0 +1,197 @@
+{
+  "_id": "WIkeCG7lNkdUJPmC",
+  "_key": "!actors!WIkeCG7lNkdUJPmC",
+  "name": "Prosperity Prophet",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Prosperity Prophet.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Prosperity Prophet",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "QcvmPFlqs1DhBwUd",
+      "_key": "!actors.items!WIkeCG7lNkdUJPmC.QcvmPFlqs1DhBwUd",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d10+5 Necrotic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Drain Blood Debuff (1d8+F Necrotic at the end of each round; the Prophet heals 1 HB slot each round, until combat ends).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.144 (Threat Appendix: First Floor Bosses)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d10+5",
+        "damageType": "necrotic",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Drain Blood Debuff (1d8+F Necrotic at the end of each round; the Prophet heals 1 HB slot each round, until combat ends)."
+      }
+    },
+    {
+      "_id": "j80PROgX8GORKFfs",
+      "_key": "!actors.items!WIkeCG7lNkdUJPmC.j80PROgX8GORKFfs",
+      "name": "Claw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d12+5 Necrotic, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.144 (Threat Appendix: First Floor Bosses)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d12+5",
+        "damageType": "necrotic",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "qv7eCM1nzy54TTZ2",
+      "_key": "!actors.items!WIkeCG7lNkdUJPmC.qv7eCM1nzy54TTZ2",
+      "name": "Sleep Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>no damage, 50ft range, 20ft Blast radius. Each affected crawler makes a free Con Stat Check (Difficulty 16+F) or gains the Unconscious Debuff (prone, no Actions; wakes on taking damage).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.144 (Threat Appendix: First Floor Bosses)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "50ft range",
+        "area": "20ft Blast radius",
+        "effect": "Each affected crawler makes a free Con Stat Check (Difficulty 16+F) or gains the Unconscious Debuff (prone, no Actions; wakes on taking damage)."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 55,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 23,
+    "tier": "23",
+    "size": 4,
+    "creatureType": "Undead",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 21,
+      "max": 21
+    },
+    "mana": {
+      "value": 55,
+      "max": 55
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.144 (Threat Appendix: First Floor Bosses)",
+    "details": {
+      "biography": "<p><strong>Threat Appendix City Boss (First Floor).</strong> Appears human, but is actually a Seraphian Vampire -- an ancient race corrupted after the loss of their homeworld, who have forgotten their original heritage entirely. Grifters and charlatans to the core, driven by an endless lust for money, power, and blood. Promises a &quot;coven-gregation&quot; of followers wealth and power in exchange for unquestioning devotion; when the wealth fails to materialize for anyone but himself, he simply drains his followers further. Even death doesn&#39;t free his flock -- martyred followers rise as empty husks seeking new victims.</p>\n<h2>Stat Block</h2>\n<p><strong>Prosperity Prophet</strong> -- City Boss; Medium (4), Undead</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>23</td>\n<td>16+F</td>\n<td>15+F</td>\n<td>20+S</td>\n<td>1</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>20 (+5)</td>\n<td>55 (+6)</td>\n<td>20 (+5)</td>\n<td>20 (+5)</td>\n<td>25 (+5)</td>\n</tr>\n</tbody></table>\n<p><strong>Bite:</strong> 15+F to hit, 3d10+5 Necrotic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Drain Blood Debuff (1d8+F Necrotic at the end of each round; the Prophet heals 1 HB slot each round, until combat ends).\n<strong>Claw:</strong> 15+F to hit, 3d12+5 Necrotic, 5ft range.\n<strong>Sleep Spell:</strong> 16+F to hit, no damage, 50ft range, 20ft Blast radius. Each affected crawler makes a free Con Stat Check (Difficulty 16+F) or gains the Unconscious Debuff (prone, no Actions; wakes on taking damage).</p>\n<p><strong>Notes:</strong> <em>Drain Blood</em> -- a creature that dies from Drain Blood must make a Con Stat Check (Difficulty 15+F) or rise as an Undead Minion under the Prophet&#39;s control. <em>Flight</em> -- moves through the air as though on the ground, can hover. <em>Money Grubbing</em> -- throwing gold at the Prophet as an Action distracts him picking it up, costing him one Action per 100 gold thrown. <em>Undead Minions</em> -- a Moderate group is present in the Boss Chamber, sharing the @UUID[Compendium.dcc-carl-content.bestiary.Actor.v4ffSz9Y9TcnOnPi]{Pack Rat} stat block but dealing Necrotic damage instead.</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.144 (Threat Appendix: First Floor Bosses)</em></p>",
+      "notes": ""
+    }
+  }
+}

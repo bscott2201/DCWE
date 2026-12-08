@@ -1,0 +1,91 @@
+{
+  "_id": "1NkkRv4lv8wyyJ0Y",
+  "_key": "!journal!1NkkRv4lv8wyyJ0Y",
+  "name": "Magic & Abilities",
+  "pages": [
+    {
+      "_id": "WUmmeU9p1TIwocKw",
+      "_key": "!journal.pages!1NkkRv4lv8wyyJ0Y.WUmmeU9p1TIwocKw",
+      "name": "Spells / Abilities (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per Spell, <code>type: spell</code> in frontmatter, source-cited. See @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules} for the shared field glossary (Mana Cost, Range, Duration, AI Favor, Base Damage, Upgrades) and for how Spells interact with the Hotlist.</p>\n<h2>List of Spells (54 total, full List of Spells from Ch.4)</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.JYOLa4uIyJRlUpIV]{Air Buddy}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.53OI8ZxLdvJQDJz3]{Astral Paw}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.yaDSBRCtc3fTpvsp]{Bad Faith}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.HkKexwFTSzj01lmS]{Bang Bro}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.DBRYth88hGvF7swz]{Clockwork Triplicate}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.3DBusjL3hbvKJTTn]{Confusing Fog}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.0zUHcQsr8DAczoHt]{Dirt Clod}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.hmHTrZlLe8IG9bJ2]{Drain Life}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.OsYZv7o2NcadsS8g]{Earworm}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.PIhvvZNbFFEmg11l]{Fear}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.5b88MFTWuEm0xp8x]{Fire Fingers}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.HFqW5jI01HhnXq33]{Fireball}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.rPTSmpUoVRQd48yB]{Frost Scar}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.2cc5QWe7haX1feu5]{Grand Illusion}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.7By9BWr0Zb7WhsPA]{Heal}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.j2pnLpWFc7DCfpNf]{Heal Critter}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.nEx7XOKkLAleVZHb]{Heal Others}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.1wL7afE3pubuRRaR]{Heal Self}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.l8JvHP3lC2m35tiy]{Hole}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.EVDMC5RWnT2t1Dzz]{Holy Aura}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.HaQ1yOM3h9nztenZ]{Hot Stuff Aura}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.4ZnZZfFEYkxOWbdz]{Ice Blast}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.4LOHcqQieAvVnlDX]{Icicles}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.CSbIBUCBmiKU7MxH]{Intimate Touches}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.xi9LDPAhSV9gUuBe]{Lightning Bolt}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.4aj4PDsdjtpkiqEz]{Magic Missile}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.jOdPS5eWY54qahx9]{Mind Tickle}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.NoTk7lRwVD3zUI8L]{Minion Army}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.q6PyA5HsY1jt02jg]{Nature's Breath}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.gLv5zMawPbhRgxWY]{Oakhide}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.opwBFnREYbWheKuO]{Paladin's Smite}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.iAmcaSTeoecd9mht]{Panty Dropper}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.GB88AVuLpuGquOS3]{Ping}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.3SopMyxzMcAxatm7]{Protective Shell}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.co47DCNuTlnzjS46]{Puddle Jumper}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.KS73EchDFp7rgdEi]{Rise, Dead Minion!}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.m127l9XvBJnc4drq]{Rootfoot}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.yN4DyDrF6WHbC3OU]{Second Chance}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.1Wi1qeTsX9vg6aGS]{Shield}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.Mrt0wgMBppHc6zAb]{Shock Treatment}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.AtmHrUktwRlv2Bb5]{Solsplash}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.AuGyzyzYA7l6XeJs]{Soul Collector}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.ysUi6KrwsNh71n7D]{Thunderlash}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.vFGpT9ellIRZizuS]{Torch}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.k8FzdkYifgggKe9d]{Tripper}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.DKbkkGMuNLHxYKQg]{Turn Undead}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.DbtZeaSpTjsedmY0]{Twinkle Toes}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.74TQF1icbG6OwoYb]{Unnecessary Force}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.daeZBLP9xTWVuLRQ]{Vine Porn}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.KX0Ba5dDayljjOhf]{Wall of Fire}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.Heycoi7GOjxhaagv]{Water Breathing}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.X3W1mRUiOuuItkhL]{Web}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.MAW1bXXImHkwjbbK]{Wilbur's Slow-Build Fireblast}</li>\n<li>@UUID[Compendium.dcc-carl-content.spells.Item.ypdCnXKa58rfw52Y]{Wisp Armor}</li>\n</ul>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "IxfFMyURLZNhLoMQ",
+      "_key": "!journal.pages!1NkkRv4lv8wyyJ0Y.IxfFMyURLZNhLoMQ",
+      "name": "Casting / Spell Rules",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Spells are the strange, dangerous, and occasionally irresponsible way crawlers bend reality. Some Spells heal wounds or reshape the battlefield, and others exist primarily to make something stop moving — permanently. <strong>Spells cannot be attempted untrained except via a scroll.</strong></p>\n<p>Every Spell follows the same core rules for casting, targeting, and spending Mana. Spell listings use the following fields:</p>\n<ul>\n<li><strong>Name:</strong> The name of the Spell, as a headline.</li>\n<li><strong>Type:</strong> Whether the Spell is an Attack or Passive. The damage type delivered by Attack Spells is also listed here. Spells default to your Int Mod for to-hit and damage rolls; if a different Stat is listed, that Stat is used to hit and damage, but Spells always still use Intelligence for Mana. If the Spell is Favored by a particular Class, other Classes pay 1 additional Mana to cast it.</li>\n<li><strong>Mana Cost:</strong> The Mana cost to cast the Spell.</li>\n<li><strong>Range:</strong> The range of the Spell. Melee means 5ft (adjacent).</li>\n<li><strong>Duration:</strong> Some Spells are not instantaneous. When the duration is reached, the Spell effect wears off at the end of that round.</li>\n<li><strong>AI Favor:</strong> Low-damage Spells grant AI Favor to you if you use such a wimpy attack for a majority of your attacks during a combat lasting at least three rounds.</li>\n<li><strong>Limitations:</strong> Conditions, requirements, or exclusions on the Spell.</li>\n<li><strong>Cooldown:</strong> If the Spell has a cooldown, you can&#39;t cast it again until the cooldown expires.</li>\n<li><strong>Description:</strong> Notes on the general effect seen when you cast the Spell. If the Spell requires a Spell Check, that&#39;s noted here too.</li>\n<li><strong>Base Damage:</strong> The damage the Spell deals at Ranks 1-4. You add your Int to the base damage, unless stated otherwise. Damage type is listed here.</li>\n<li><strong>Upgrades:</strong> Bonuses gained at higher Ranks in the Spell. The first entry of each benefit adds a damage die of the same type to the base damage of the Spell; additional damage dice and effects are also listed here.</li>\n</ul>\n<h2>Spells in Your Hotlist</h2>\n<p>Spells need to be in your Hotlist to cast them in combat or other stressful situations. Write down the specific combat text for your Spell in the &quot;Attacks&quot; section on the front of your character sheet. When you write a Spell on your Hotlist, you need only list additional notes like the Mana cost and Range of the Spell.</p>\n<p>Attack Spells require you to make an Attack Skill Check vs. the target&#39;s Evade. Spells that don&#39;t require a Check to be made when cast (non-Attack Spells) are tagged as Passive and simply happen, but those are not marked for Skill Advancement when used — instead, their Ranks must be raised via magical means or trained at a guild.</p>\n<h2>Creating Your Own Spells</h2>\n<p>In the ways that count, Spells are just a special type of Skill. Create them in the same way you create a Skill (see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview} and @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview} for the custom-Skill-creation rules used as the model for custom Spells).</p>\n<p>See also: List of Spells, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.eYkYMJpNyaAGlhE4]{Item-Rules}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202-204</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Magic-Abilities/Casting-Rules.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 4000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

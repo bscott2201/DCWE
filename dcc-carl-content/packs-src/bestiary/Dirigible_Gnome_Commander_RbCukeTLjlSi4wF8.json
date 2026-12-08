@@ -1,0 +1,103 @@
+{
+  "_id": "RbCukeTLjlSi4wF8",
+  "_key": "!actors!RbCukeTLjlSi4wF8",
+  "name": "Dirigible Gnome Commander",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Dirigible Gnome Commander.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dirigible Gnome Commander",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 44,
+    "tier": "L44-49",
+    "size": 3,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611",
+    "details": {
+      "biography": "<p>A leadership-tier Dirigible Gnome stat block, printed at two levels for its named users: @UUID[Compendium.dcc-carl-content.bestiary.Actor.dgU7yPBtNswt4CTH]{Braen} (Level 49, Commandant of the Gnome Academy) and @UUID[Compendium.dcc-carl-content.bestiary.Actor.Z4eln8q0m8AyPFTl]{Diana} (Level 44, rogue mechanic). Both are able fighters, competent magicians, and skilled pilots -- stronger and more capable than the standard @UUID[Compendium.dcc-carl-content.bestiary.Actor.X472xM1OYGX5ZvM1]{Dirigible Gnome} Mob.</p>\n<p>No separate numeric stat table is printed beyond the Level entries for each named individual in the source text.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611</em></p>",
+      "notes": ""
+    }
+  }
+}

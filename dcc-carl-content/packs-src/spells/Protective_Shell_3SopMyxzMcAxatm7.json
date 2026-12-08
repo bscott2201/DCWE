@@ -1,0 +1,56 @@
+{
+  "_id": "3SopMyxzMcAxatm7",
+  "_key": "!items!3SopMyxzMcAxatm7",
+  "name": "Protective Shell",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Protective Shell.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Hope activated. Try not to waste it.&quot;</em></p>\n<p><strong>Type:</strong> Interrupt, Passive, Area of Effect\n<strong>Mana Cost:</strong> None\n<strong>Range:</strong> 10ft Burst radius\n<strong>Duration:</strong> 5 seconds (only long enough to push foes away and protect against a single physical attack)\n<strong>Cooldown:</strong> 30 hours\n<strong>Limitations:</strong> Spell must be imbued onto something you are wearing. The shell cannot be moved by any means.</p>\n<p>You create a 10 + Int-foot Burst radius magic shell around yourself and nearby party members. This shell pushes away all Mobs in its Area, which is the shell&#39;s radius + 5ft. Mobs cannot enter the shell (unless non-corporeal) or physically attack those inside. The shell does not protect against magic effects. Crawlers inside may attack as usual.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Duration is 10 seconds. In addition to knocking enemies away, it protects the occupants from all non-Spell attacks originating from outside the shell until the end of the current combat round.</li>\n<li>Rank 10: Duration is 20 seconds or two rounds.</li>\n<li>Rank 15: Duration is 30 seconds or three rounds.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.212</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.212",
+    "spellType": "Interrupt, Passive, Area of Effect",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 0,
+    "range": "10ft Burst radius",
+    "duration": "5 seconds (only long enough to push foes away and protect against a single physical attack)",
+    "cooldown": "30 hours",
+    "limitations": "Spell must be imbued onto something you are wearing. The shell cannot be moved by any means.",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Duration is 10 seconds. In addition to knocking enemies away, it protects the occupants from all non-Spell attacks originating from outside the shell until the end of the current combat round."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Duration is 20 seconds or two rounds."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Duration is 30 seconds or three rounds."
+      }
+    ]
+  }
+}

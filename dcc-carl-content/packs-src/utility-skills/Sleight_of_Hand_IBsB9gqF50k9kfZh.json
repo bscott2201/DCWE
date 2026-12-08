@@ -1,0 +1,54 @@
+{
+  "_id": "IBsB9gqF50k9kfZh",
+  "_key": "!items!IBsB9gqF50k9kfZh",
+  "name": "Sleight of Hand",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Sleight of Hand.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<p><strong>Limitations:</strong> Items you manipulate must be smaller than the size of your hand. You cannot access others&#39; Inventories or Hotlists.</p>\n<p>You&#39;ve learned to manipulate small objects without being spotted. Great for shoplifting. Make an Int-Opposed Skill Check. If someone&#39;s Perception is a higher Rank than your Sleight of Hand, you have Disadvantage.</p>\n<p>On Success, you maneuver the item without being noticed.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You may attempt to pick the pockets of NPCs and Mobs.</li>\n<li>Rank 10: You may attempt to plant items on someone with pockets or the equivalent.</li>\n<li>Rank 15: You may manipulate items up to half your own size (rounded down).</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.CSceEtPHvzdPwUJG]{Perception}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.200-201</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.200-201",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Items you manipulate must be smaller than the size of your hand. You cannot access others' Inventories or Hotlists.",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You may attempt to pick the pockets of NPCs and Mobs."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You may attempt to plant items on someone with pockets or the equivalent."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "You may manipulate items up to half your own size (rounded down)."
+      }
+    ]
+  }
+}

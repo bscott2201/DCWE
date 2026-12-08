@@ -1,0 +1,54 @@
+{
+  "_id": "1GI9RHWc6flZbJOr",
+  "_key": "!items!1GI9RHWc6flZbJOr",
+  "name": "Tactics",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Tactics.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p><strong>Limitations:</strong> A crawler may attempt this Skill Check only once per combat.</p>\n<p>Your tactical mind and directions can spur your allies to victory. Choose one of the following combat disciplines: Attack, Damage, or Evade, and then make an Unopposed Skill Check.</p>\n<p>On Success, you and each member of your party gain a +1 bonus to Checks for the chosen discipline. Increase the bonus by +1 for each higher degree of Success.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: If you observe the foes and battlefield for at least 5 minutes prior to combat, roll this Skill Check with Advantage.</li>\n<li>Rank 10: After using this Skill during a combat, you roll 2d10 when you Call a Play (still choose one die).</li>\n<li>Rank 15: The bonus applies to all three combat disciplines instead of just one.</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "A crawler may attempt this Skill Check only once per combat.",
+    "group": "party-support",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "If you observe the foes and battlefield for at least 5 minutes prior to combat, roll this Skill Check with Advantage."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "After using this Skill during a combat, you roll 2d10 when you Call a Play (still choose one die)."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "The bonus applies to all three combat disciplines instead of just one."
+      }
+    ]
+  }
+}

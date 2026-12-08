@@ -1,0 +1,166 @@
+{
+  "_id": "LKNGX4CJLXGaMiAe",
+  "_key": "!actors!LKNGX4CJLXGaMiAe",
+  "name": "Hobgoblin Interdictor",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Hobgoblin Interdictor.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Hobgoblin Interdictor",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "WkxleJR1R2sE7GfL",
+      "_key": "!actors.items!LKNGX4CJLXGaMiAe.WkxleJR1R2sE7GfL",
+      "name": "Spanner",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+4 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.437-438 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d8+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Staggered Debuff."
+      }
+    },
+    {
+      "_id": "qe6uvoFkj0EnxjIU",
+      "_key": "!actors.items!LKNGX4CJLXGaMiAe.qe6uvoFkj0EnxjIU",
+      "name": "Improvised Explosive",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8 Fire, 20ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.437-438 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d8",
+        "damageType": "fire",
+        "range": "20ft range",
+        "area": "10ft Blast radius",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Burned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 23,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 20,
+    "tier": "20",
+    "size": 4,
+    "creatureType": "NPC (Hobgoblin)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 23,
+      "max": 23
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.437-438 (Chapter 8: Training Day)",
+    "details": {
+      "biography": "<p>Hobgoblin NPC, Level 20, &quot;Crash Team Interdictor.&quot; Rare, highly trained Iron Tangle members of the Crash Interdiction Teams -- know the secrets of creating, maintaining, and repairing the Tangle&#39;s portal devices; among the galaxy&#39;s most creative Races with high-tech equipment and explosives (and, per the book, among its ugliest).</p>\n<pre><code>Hobgoblin. Crash Team Interdictor Level 20.\n\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n20 / 15+F / 14+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n12 (+4) / 23 (+5) / 12 (+4) / 15 (+4) / 3 (+2)\n\nSpanner: 14+F to hit, 2d8+4 Bludgeoning, 5ft range\n  Any hit crawler gains the Staggered Debuff.\nImprovised Explosive: 14+F to hit, 2d8 Fire, 20ft range, 10ft Blast radius\n  On an Evade Major Fail or worse, the crawler gains the Burned Debuff.\n\nNotes: Creative -- Hobgoblins gain Advantage on all Explosives and Repair related Checks.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n<li>Crash Interdiction Teams: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL]{Locations}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.437-438 (Chapter 8: Training Day)</em></p>",
+      "notes": ""
+    }
+  }
+}

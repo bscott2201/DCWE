@@ -1,0 +1,197 @@
+{
+  "_id": "MloFmqRL1aZEJgfv",
+  "_key": "!actors!MloFmqRL1aZEJgfv",
+  "name": "Flavisham the Tinkerer",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Flavisham the Tinkerer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Flavisham the Tinkerer",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "LkdbpmdcrQwXWzEQ",
+      "_key": "!actors.items!MloFmqRL1aZEJgfv.LkdbpmdcrQwXWzEQ",
+      "name": "Pin-Saw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.489-490",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "9ixvpEQVHOvhTUoy",
+      "_key": "!actors.items!MloFmqRL1aZEJgfv.9ixvpEQVHOvhTUoy",
+      "name": "Net",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 60ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.489-490",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "60ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    },
+    {
+      "_id": "ccjESPS1678dg8bb",
+      "_key": "!actors.items!MloFmqRL1aZEJgfv.ccjESPS1678dg8bb",
+      "name": "Sludge Spit",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6 Acid, 30ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.489-490",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6",
+        "damageType": "acid",
+        "range": "30ft range",
+        "area": "10ft Blast radius",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Burned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 29,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 32,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 37,
+    "tier": "L37 Neighborhood Boss",
+    "size": 7,
+    "creatureType": "Construct",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 29,
+      "max": 29
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.489-490",
+    "details": {
+      "biography": "<p>Level 37 Neighborhood Boss of Junkyard Jumble, &quot;Rabid Ram Operating a Spider-Bot.&quot; Once a station-prodigy engineer and model employee (built toy trains for Grease Gremlin kids, tuned signal boxes by ear) who grew frustrated with the limits of his biological body and began replacing himself with gears and cogs -- until he reached his anterior insular cortex and started taking everything apart to see what he could build from it: batteries, trains, people, all just components now. Operates the maintenance station&#39;s Harvesters/Bone Collectors/disassembly lines and holds a hidden workshop of high-level gear.</p>\n<p>Fight triggers in his workshop (found by following the highest concentration of Harvesters, or via @UUID[Compendium.dcc-carl-content.bestiary.Actor.Pr5CuwAoTrpcDCFh]{Gus}&#39;s directions): reinforced roller shutters seal the exits, conveyor belts carry everything toward a central crucible of molten metal. Flavisham (a narrow-faced, bespectacled ram-Caprid) drops from the ceiling inside a colossal spider-construct -- twin chainsaw pincers, radioactive/corrosive slurry vents, net cannons along the belly herding crawlers toward the belts and crucible. The cockpit (his actual body) is visible at the open top of the abdomen.</p>\n<p>Clues: go for the legs; being ripped from the cockpit leaves him very vulnerable.</p>\n<pre><code>Flavisham the Tinkerer\nNeighborhood Boss; Colossal (7), Construct\n\nLevel: 37    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 4\nStr: 35 (+5)   Int: 29 (+5)   Con: 30 (+5)   Dex: 32 (+5)   Cha: 10 (+4)\n\nPin-Saw: 15+F to hit, 5d8+5 Slashing, 5ft range\nNet: 15+F to hit, No damage, 60ft range\n  Any hit crawler gains the Held Debuff.\nSludge Spit: 15+F to hit, 4d6 Acid, 30ft range, 10ft Blast radius\n  On an Evade Major Fail or worse, the crawler gains the Burned Debuff.\n\nNotes:\nBio-Mechanical -- Flavisham loses all DR and takes x2 damage when removed from his cockpit. Removing him should take at least two crawlers working together for two rounds and a good plan.\nAttack the Legs -- Crawlers can declare attacks against the legs (made with Disadvantage). If Flavisham loses 2+ HB slots from such an attack, he loses a leg and also loses one Action.\n</code></pre>\n<p>If dragged/knocked from the cockpit, Flavisham feels helpless and calls for Harvesters while scrambling to get back in.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.489-490</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "_id": "Zf85CccGHGbrlh8K",
+  "_key": "!actors!Zf85CccGHGbrlh8K",
+  "name": "Haddley Luanne Montgomery",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Haddley Luanne Montgomery.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Haddley Luanne Montgomery",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "yx0EYfUhXxIYuKFL",
+      "_key": "!actors.items!Zf85CccGHGbrlh8K.yx0EYfUhXxIYuKFL",
+      "name": "Cuss",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Sonic, 15ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.505-506",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "sonic",
+        "range": "",
+        "area": "15ft Burst radius",
+        "effect": "Any hit crawler gains the Terrified Debuff."
+      }
+    },
+    {
+      "_id": "Gc2dB4xiCySCDKbz",
+      "_key": "!actors.items!Zf85CccGHGbrlh8K.Gc2dB4xiCySCDKbz",
+      "name": "Kiss",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Poison, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.505-506",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "poison",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains The Taint Debuff."
+      }
+    },
+    {
+      "_id": "ouO46XPdVMqEzURc",
+      "_key": "!actors.items!Zf85CccGHGbrlh8K.ouO46XPdVMqEzURc",
+      "name": "Stomp",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Bludgeoning, 15ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.505-506",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "15ft Burst radius",
+        "effect": "Any hit crawler gains the Take Down Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 55,
+    "tier": "L55",
+    "size": 3,
+    "creatureType": "Fairy (Clurichaun Aspirant Super Duper Star)",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 50,
+      "max": 50
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.505-506",
+    "details": {
+      "biography": "<p>&quot;Clurichaun Aspirant Super Star.&quot; A fierce, ruthless backwoods Fairy competitor in the Cerulean Star&#39;s Boost Camp, favored to win her way into upper management alongside the Pooka Goal Diggers; boarded a few stops ahead of the crawlers. Serves as a potential rival, information source, or fight depending on how the party handles her -- she ambushes crawlers during team-building exercises (or Grinding Complication #5) with a group of fellow Clurichaun Aspirants, hoping to kill or capture them to stop them spoiling her fun, though her efforts don&#39;t even slow the party down.</p>\n<pre><code>Clurichaun Aspirant Super Duper Star\nMob; Petite (3), Fairy\n\nLevel: 55    Surprise: 16+F    Evade: 16+F    Move: 20+S    DR: 4\nStr: 20 (+5)   Int: 50 (+6)   Con: 30 (+5)   Dex: 50 (+6)   Cha: 20 (+5)\n\nCuss: 16+F to hit, 3d8+5 Sonic, 15ft Burst radius\n  Any hit crawler gains the Terrified Debuff.\nKiss: 16+F to hit, 5d8+5 Poison, 5ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\nStomp: 15+F to hit, 4d6+5 Bludgeoning, 15ft Burst radius\n  Any hit crawler gains the Take Down Debuff.\n\nNotes:\nPromoter -- Sells the highly addictive &quot;Rev-Up&quot; moonshine. Any crawler who drinks it must make a Con Stat Check; on Fail, gains the Shit-Faced Debuff.\nWinner Winner Chicken Dinner -- Gains Advantage on the first Attack or Skill Check she makes in Combat.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.505-506</em></p>",
+      "notes": ""
+    }
+  }
+}

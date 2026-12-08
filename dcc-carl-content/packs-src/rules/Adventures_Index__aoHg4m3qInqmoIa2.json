@@ -1,0 +1,55 @@
+{
+  "_id": "aoHg4m3qInqmoIa2",
+  "_key": "!journal!aoHg4m3qInqmoIa2",
+  "name": "Adventures (Index)",
+  "pages": [
+    {
+      "_id": "5ObkB2AvbLaYMXjl",
+      "_key": "!journal.pages!aoHg4m3qInqmoIa2.5ObkB2AvbLaYMXjl",
+      "name": "Adventures (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Each adventure module gets its own subfolder:</p>\n<pre><code>03-Adventures/[Adventure-Name]/\n    Overview.md\n    Chapter-1/\n        Scenes.md\n        NPCs.md\n        Locations.md\n        Encounters.md\n</code></pre>\n<p>Extracted content is <strong>structural</strong>, not verbatim: NPC stat blocks, location summaries, encounter setups, plot beats. Read-aloud/boxed text gets paraphrased into GM-usable notes rather than copied — you still own the book for the exact wording when you need it at the table.</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "03-Adventures/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 7000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

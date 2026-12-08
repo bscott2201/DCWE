@@ -1,0 +1,40 @@
+{
+  "_id": "hGWivMzUzXL2KPwn",
+  "_key": "!items!hGWivMzUzXL2KPwn",
+  "name": "Changeling",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Changeling.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Shapeshifters who wear the faces of everyone they&#39;ve met -- unlike Doppelgängers, Changelings take on the Stats of whatever form they assume rather than keeping their own base Stats. Ideal for Rogue and magic-using Classes.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Large (5)</li>\n<li>+3 Charisma</li>\n<li>+2 Intelligence</li>\n<li>+2 Ambush and Deception Skills</li>\n<li>+1 Escape Artist Skill</li>\n<li>Advantage on Deception Skill Checks when no talking is needed</li>\n<li>Free access to organizations/producers by impersonating other crawlers and Syndicate celebrities (only those relevant to the currently-shifted individual)</li>\n<li><strong>Changeling Shapeshifting:</strong> touching a member of another Race builds a &quot;library&quot; of Races they can transform into; shapeshifting is an Action + Unopposed Deception Skill Check. While shifted, gains that Race&#39;s non-Stat/Skill bonuses (e.g. shifted into a Crocodilian gains its Intimidation Advantage, DR Buff, full-meal bonus, and Fatigued Charisma penalty)</li>\n<li>Shapeshifted changes are reflected in World Dungeon systems (viewer HUDs, mini-maps, etc.)</li>\n<li>Cannot touch mimic-type creatures</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.cWBXT7ygzbAbQPwD]{Doppelgänger}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.130-131</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.130-131",
+    "size": "Large (5)",
+    "bonuses": [
+      "Size: Large (5)",
+      "+3 Charisma",
+      "+2 Intelligence",
+      "+2 Ambush and Deception Skills",
+      "+1 Escape Artist Skill",
+      "Advantage on Deception Skill Checks when no talking is needed",
+      "Free access to organizations/producers by impersonating other crawlers and Syndicate celebrities (only those relevant to the currently-shifted individual)",
+      "Changeling Shapeshifting: touching a member of another Race builds a \"library\" of Races they can transform into; shapeshifting is an Action + Unopposed Deception Skill Check. While shifted, gains that Race's non-Stat/Skill bonuses (e.g. shifted into a Crocodilian gains its Intimidation Advantage, DR Buff, full-meal bonus, and Fatigued Charisma penalty)",
+      "Shapeshifted changes are reflected in World Dungeon systems (viewer HUDs, mini-maps, etc.)",
+      "Cannot touch mimic-type creatures"
+    ]
+  }
+}

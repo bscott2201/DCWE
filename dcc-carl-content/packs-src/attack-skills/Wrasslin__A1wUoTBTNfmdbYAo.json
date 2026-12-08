@@ -1,0 +1,54 @@
+{
+  "_id": "A1wUoTBTNfmdbYAo",
+  "_key": "!items!A1wUoTBTNfmdbYAo",
+  "name": "Wrasslin'",
+  "img": "icons/svg/sword.svg",
+  "folder": "V8k3NuaOMNQpfHw7",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Wrasslin'.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Attack Type:</strong> Melee, Str</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 1 (only if no Damage Effect is used)</li>\n<li><strong>Limitations:</strong> requires two hands to wield.</li>\n<li>May choose the Choke Out, Dirty Fighting, or Toss Damage Effect before rolling to hit.</li>\n<li>On Success, the target gains the Held Debuff -- held foes stay Held until spending an Action to attempt escape (Mobs may use their Move Action); preventing escape requires an Interrupt Action and a successful Wrasslin&#39; Str-Opposed Skill Check.</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: may maintain the Held Debuff at no Action cost, but the Skill Check to prevent escape is made with Disadvantage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +1d4 base damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.JTriYa6e3LYZgX4b]{Choke Out}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.XYcUzjrMnI5e831f]{Dirty Fighting}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "1d4",
+    "damageStat": "str",
+    "damageType": "bludgeoning",
+    "range": "",
+    "limitations": "requires two hands to wield.",
+    "group": "hand-to-hand",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "may maintain the Held Debuff at no Action cost, but the Skill Check to prevent escape is made with Disadvantage"
+      },
+      {
+        "rank": 10,
+        "dice": "1d4",
+        "text": "+1d4 base damage"
+      },
+      {
+        "rank": 15,
+        "dice": "1d4",
+        "text": "+1d4 base damage"
+      }
+    ]
+  }
+}

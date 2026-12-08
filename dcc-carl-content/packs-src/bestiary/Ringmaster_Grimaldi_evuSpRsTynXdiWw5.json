@@ -1,0 +1,197 @@
+{
+  "_id": "evuSpRsTynXdiWw5",
+  "_key": "!actors!evuSpRsTynXdiWw5",
+  "name": "Ringmaster Grimaldi",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Ringmaster Grimaldi.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ringmaster Grimaldi",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "NjysOjbYKjbnbpbU",
+      "_key": "!actors.items!evuSpRsTynXdiWw5.NjysOjbYKjbnbpbU",
+      "name": "Commanding the Retinue",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.424 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "50ft range",
+        "area": "",
+        "effect": "Any hit crawler has 3d6 of Grimaldi's minions (Former Circus Lemurs, Giraffes, Mold Lions, Clowns, and Ogres) appear and attack them."
+      }
+    },
+    {
+      "_id": "0J9Swr9Gd7HX8qdV",
+      "_key": "!actors.items!evuSpRsTynXdiWw5.0J9Swr9Gd7HX8qdV",
+      "name": "Mental Link",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 100ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.424 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "100ft Burst radius",
+        "effect": "Any hit crawler gains the Mental Intrusion Debuff: Grimaldi shares a collective consciousness with those infected by his parasites -- speaks into their minds, sees their memories, and can attempt a \"mental tug\" to stop their actions. Crawlers must make an Int Stat Check (On Fail: Paralyzed Debuff; can retry once per round)."
+      }
+    },
+    {
+      "_id": "3abR7XybxeIiqF5J",
+      "_key": "!actors.items!evuSpRsTynXdiWw5.3abR7XybxeIiqF5J",
+      "name": "Vinally Yours",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d10+7 Piercing, 100ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.424 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "6d10+7",
+        "damageType": "piercing",
+        "range": "100ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Vined For Good Debuff (Blood Trail + Sepsis Debuffs as vines grow from/through their body)."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 109,
+        "bonus": 0,
+        "modOverride": 7
+      },
+      "int": {
+        "value": 103,
+        "bonus": 0,
+        "modOverride": 7
+      },
+      "con": {
+        "value": 201,
+        "bonus": 0,
+        "modOverride": 9
+      },
+      "dex": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 85,
+    "tier": "85",
+    "size": 7,
+    "creatureType": "City Boss / Elite (Plant, Pestiferous Vine)",
+    "surprise": {
+      "base": 17,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "10+S",
+    "dr": 3,
+    "health": {
+      "value": 20,
+      "max": 20
+    },
+    "mana": {
+      "value": 103,
+      "max": 103
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.424 (Chapter 7: The Show Must Go On)",
+    "details": {
+      "biography": "<p><strong>The Show Must Go On City Boss / Elite</strong> (Level 85 -- a very high tier; must NOT be attacked head-on with basic combat). Redstone Grimaldi was once a Dwarf ringmaster; Scolopendra&#39;s curse transformed him into a massive rooted Pestiferous Vine planted at the center of the Big Top Tent, connected by a mycelial network to every performer in the circus. Fiercely protective of his &quot;family,&quot; repeatedly resurrecting them (more twisted each time) rather than let them go -- &quot;the show must go on.&quot; Preferentially summons Mobs and uses area spore attacks rather than fighting directly; still deeply in love with @UUID[Compendium.dcc-carl-content.bestiary.Actor.AKBBmGLICKylndQI]{Tsarina Signet}, who left the circus family.</p>\n<pre><code>Ringmaster Grimaldi.\nLevel 85 City Boss\n\nRingmaster Grimaldi\nCity Boss; Colossal (7), Plant\n\nLevel / Surprise / Evade / Move / DR\n85 / 17+F / 14+F / 10+S / 3\n\nStr / Int / Con / Dex / Cha\n109 (+7) / 103 (+7) / 201 (+9) / 15 (+4) / 22 (+5)\n\nCommanding the Retinue: 17+F to hit, No damage, 50ft range\n  Any hit crawler has 3d6 of Grimaldi&#39;s minions (@UUID[Compendium.dcc-carl-content.bestiary.Actor.p5JbYHYlFWpdekCj]{Former Circus Lemur}s, @UUID[Compendium.dcc-carl-content.bestiary.Actor.brRQ6Fe4wXaaNZkO]{Giraffe}s, @UUID[Compendium.dcc-carl-content.bestiary.Actor.eEPmln489svsG19U]{Mold Lion}s, Clowns, and Ogres) appear and attack them.\nMental Link: 17+F to hit, No damage, 100ft Burst radius\n  Any hit crawler gains the Mental Intrusion Debuff: Grimaldi shares a collective consciousness with those infected by his parasites -- speaks into their minds, sees their memories, and can attempt a &quot;mental tug&quot; to stop their actions. Crawlers must make an Int Stat Check (On Fail: Paralyzed Debuff; can retry once per round).\nVinally Yours: 17+F to hit, 6d10+7 Piercing, 100ft range\n  On an Evade Major Fail or worse, the crawler gains the Vined For Good Debuff (Blood Trail + Sepsis Debuffs as vines grow from/through their body).\n\nNotes: Elite &quot;Plot Armor&quot; -- Grimaldi remains &quot;center stage&quot; in the Big Top arena, where his performers act out a parody of their original routines while ignoring outside threats unless directly engaged.\nRounded Up -- Grimaldi takes x4 damage from Poison.\nSentimental -- Grimaldi has Disadvantage on all attacks for the round the first time @UUID[Compendium.dcc-carl-content.bestiary.Actor.AKBBmGLICKylndQI]{Tsarina Signet} is mentioned to him. If Signet is allied with the crawlers and fighting alongside them, Grimaldi&#39;s attacks per round are reduced by 2 for the first three rounds.\n</code></pre>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Poison is the safest and most effective way to hurt Grimaldi.</li>\n<li>Any mention of Signet causes him to hesitate (see Sentimental).</li>\n<li>He struggles to attack while fighting alongside Signet and her crew.</li>\n</ul>\n<p>Crawlers are expected to devise an alternate plan (poison the roots via the main stage access point, ally with Signet&#39;s Ink Marauders, or another creative approach) rather than a straight fight.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{The Show Must Go On} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.AKBBmGLICKylndQI]{Tsarina Signet}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.NH6io4mkBFOcpstT]{Apollon the Mighty}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.1fsqPkuz01hwhGBq]{Heather the Bear}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.424 (Chapter 7: The Show Must Go On)</em></p>",
+      "notes": ""
+    }
+  }
+}

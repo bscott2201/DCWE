@@ -1,0 +1,166 @@
+{
+  "_id": "JxDdQDeXQcmiWXlH",
+  "_key": "!actors!JxDdQDeXQcmiWXlH",
+  "name": "Giant Dragonfish",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Giant Dragonfish.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Giant Dragonfish",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "CNM0A8ZeImGVaFlH",
+      "_key": "!actors.items!JxDdQDeXQcmiWXlH.CNM0A8ZeImGVaFlH",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.575",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "E4ljeSXI2wDSdrpo",
+      "_key": "!actors.items!JxDdQDeXQcmiWXlH.E4ljeSXI2wDSdrpo",
+      "name": "Lure Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.575",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "50ft range",
+        "area": "",
+        "effect": "Any hit crawler must spend actions moving until adjacent to the Dragonfish."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 39,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 28,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 35,
+    "tier": "L35",
+    "size": 3,
+    "creatureType": "Beast",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "40+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 12,
+      "max": 12
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.575",
+    "details": {
+      "biography": "<p>Normally 12-24in, these specimens stretch 4+ feet: black scaleless bodies, needle-teeth jaws, a glowing chin lure, bioluminescent body lines. Found around the Kelp Farms.</p>\n<pre><code>Giant Dragonfish\nMob; Petite (3), Beast\n\nLevel: 35    Surprise: 14+F    Evade: 15+F    Move: 40+S    DR: 5\nStr: 39 (+5)   Int: 12 (+4)   Con: 28 (+5)   Dex: 21 (+5)   Cha: 10 (+4)\n\nBite: 15+F to hit, 5d8+5 Piercing, 5ft range\nLure Spell: 14+F to hit, No damage, 50ft range\n  Any hit crawler must spend actions moving until adjacent to the Dragonfish.\n\nNotes:\nGlowing Lure -- The first time each crawler would make a melee attack against the Dragonfish, if they don&#39;t say &quot;I don&#39;t look at the light,&quot; they must make an Int Stat Check; on Fail they lose that action.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.575</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "7xz3hf3nuthwIpUP",
+  "_key": "!journal!7xz3hf3nuthwIpUP",
+  "name": "Atlas Tutorial Floors",
+  "pages": [
+    {
+      "_id": "fNS2rvzhNqpZcvjJ",
+      "_key": "!journal.pages!7xz3hf3nuthwIpUP.fNS2rvzhNqpZcvjJ",
+      "name": "Overview",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>A short &quot;starter set&quot; companion booklet -- a condensed, GM-friendly overview of the Tutorial Floors (First and Second Floor) aimed at new tables. Reprints Chapter 1: Atlas of the Core Rulebook almost verbatim, plus a Second Floor overview drawn from the Game Master&#39;s Campaign Toolkit. <strong>This note only captures what is genuinely new here</strong> -- see cross-references below for everything this booklet shares with content already in the vault.</p>\n<h2>Content Warning &amp; Spoilers</h2>\n<p>The book opens with the Core Rulebook&#39;s standard content warning (gross monsters, extreme violence, foul language, foot fetish content, overtly sexualized characters, evil oppressive governments/alien races, body horror, gore) and a spoiler warning for the novel series, particularly the Locations sections.</p>\n<h2>The System AI&#39;s Opening Announcement</h2>\n<p>The booklet frames the whole Crawl with an in-character announcement from the System AI: crawlers (&quot;meatsack friends&quot;) are told the Borant Corporation has converted the planet into an 18-floor World Dungeon spectacle; the grand prize is reclaiming Earth. Roughly 13 million humans entered together. Entrances close 18 seconds after the announcement ends; once in, a crawler can&#39;t leave until finishing all 18 Floors or meeting other exit requirements. Tutorial Guilds are seeded on Floors 1-3. A Syndicate neutral observer AI (the System AI itself) supervises for rules compliance; appeals must be filed in writing to the nearest Syndicate office (&quot;good luck with that&quot;).</p>\n<h2>What&#39;s Already in the Vault (not duplicated here)</h2>\n<p>This booklet&#39;s treatment of the following topics matches existing notes almost word-for-word -- see those notes rather than this one:</p>\n<ul>\n<li><strong>The Crawler Interface / HUD</strong> (minimap, Health Menu, messaging, crawler/creature data, translation, countdown timer) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.0uN6NBCON4j6q8xd]{HUD}</li>\n<li><strong>Crawler Inventory</strong> (adding/removing items, Hotlist, quadruped exceptions, Interface Lockout) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.LtdCM5CiGEWE9HT2]{Crawler-Inventory}</li>\n<li><strong>Quests (mechanic)</strong> -- Individual vs. Group Quests -- see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.HG4XRWE8zhhMoy1q]{Quests}</li>\n<li><strong>Saferooms, Bathrooms, Stairwells, Reward Rooms, Hallways/Neighborhoods</strong> -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.khP9trmizeSslL7k]{Saferooms-and-Floor-Structure}</li>\n<li><strong>Popularity</strong> (Second Floor basics, Sponsors &amp; Benefactors) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.LF4SX7XhaX18fAdD]{Popularity} (now includes this booklet&#39;s Tutorial Floor flat-threshold variant) and @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.HINoul4HvPffgqQq]{Popularity-and-Fame}</li>\n<li><strong>Interviews Outside the Dungeon / Production Trailers</strong> -- Odette and Death Watch Extreme Dungeon Mayhem (Prince Maestro) are fully documented at @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.c31HbMuBDel0frgl]{Interview-Show-Roster}; Dungeon Crawler World: Earth&#39;s hosts (Kevin, plus Tutorial-Floor pundits Shrak and Jegbarth) are at @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.HgbciVodMknqhdKu]{Dungeon-NPCs-and-Support-Staff}</li>\n<li><strong>Achievements &amp; Loot Boxes</strong> (all box types, Boss Box tier table) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.XNhu6667GqVW6jnh]{Loot-Boxes} and @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.m5ye4zStJehWSEgm]{Achievements}</li>\n<li><strong>Loot &amp; Looting</strong> (Looting Mobs/Bosses, Neighborhood Map, Borough Field Guide, Gold, Mundane Items/Gear/Consumables/Rare Materials/Coupons) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.DQH3NdrhXjswjLgt]{Loot-and-Rewards} and @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.ZTa0KR1JEijEsiYt]{Loot}</li>\n<li><strong>Sample Loot by box tier &amp; Randomized Magic Item tables</strong> (this booklet&#39;s local Tables 2-6 are the same tables as @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.sEJA3w68WwI1bmPi]{Gear}&#39;s Tables 38-42, verbatim) -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.sEJA3w68WwI1bmPi]{Gear}, which now also includes this booklet&#39;s 15 additional sample magic items</li>\n<li><strong>Notable Crawlers</strong> (Carl, Princess Donut, Katia, Daniel Bautista, Brandon Andrews, Chris Andrews, Imani, Elle McGibbons) -- see Iconic-Crawlers; this booklet was also the source for two crawlers missing from that folder, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.7Ux5jGLSWbNttgD1]{Yolanda Martinez} and @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.V4OFbZDmv78Ck6NS]{Jack}</li>\n</ul>\n<h2>What&#39;s New Here</h2>\n<ul>\n<li><strong>Example First/Second Floor Neighborhoods</strong> (flavor-only, no new stat blocks) -- see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.hVL6EenwmlEUghXY]{Locations}</li>\n<li><strong>9 bite-size Tutorial Floor Quests</strong> (6 First Floor, 3 Second Floor) -- see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.HG4XRWE8zhhMoy1q]{Quests}</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.ATVoKohw2e06bkCu]{Game-Masters-Campaign-Toolkit} (the fuller Tutorial Floor Neighborhood-by-Neighborhood adventure this booklet is a condensed companion to)</p>\n<p class=\"dcc-source\"><em>Source: atlas-tutorial_floors_digital_hi-res_watermarked.pdf (Renegade Game Studios Starter Set companion booklet, 36pp)</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "03-Adventures/Atlas-Tutorial-Floors/Overview.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "hVL6EenwmlEUghXY",
+      "_key": "!journal.pages!7xz3hf3nuthwIpUP.hVL6EenwmlEUghXY",
+      "name": "Locations",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Flavor-only example Neighborhoods the booklet offers as illustrations of &quot;some examples of Neighborhoods&quot; a GM might place on the First or Second Floor. No new stat blocks accompany any of these -- every Mob/Boss named already has a full Bestiary entry (linked below), mostly from the Game Master&#39;s Campaign Toolkit&#39;s Threat Appendix. Use these as ready-made flavor text if you want an alternative to (or a generic filler alongside) the Campaign Toolkit&#39;s named Neighborhoods (Bogbricks, Prickly Pack Alleys, Serving Warrens, The Webbinghoods, Arcadia, Downunder Desert, Dungeon Mall, Mind Maze).</p>\n<h2>First Floor</h2>\n<h3>Goblin Neighborhood</h3>\n<p>Despite being classic First Floor training fodder, these Goblins have a functional, well-developed society -- Goblin babies included. The <strong>Goblin Workshop</strong> is where Goblin Bomb Bards, Goblin Shamankas, and Goblin Engineers hang out, commissioning Goblin Murder Dozers and Goblin Copper Choppers and crafting funpowder and Goblin Dynamite. The <strong>Goblin Boss Room</strong> is deep within, appointment-only, home to the Goblin Chieftain and a nursery of cooing Goblin younglings -- ripe for a heartless crawler&#39;s &quot;one well-timed explosion.&quot;</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.jEQ9jRpahtLdbmIu]{Goblin}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.xJJeMXzwaO3YsabH]{Goblin Engineer}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.bWMHluVYuOkTI3bM]{Goblin Shamanka}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.QBev6LSq3OyqaYk5]{Goblin Bomb Bard}</p>\n<h3>Bad Llama Neighborhood</h3>\n<p>A tight-knit trailer-park community of anthropomorphic camelids with bad attitudes -- Burger King wrappers, Full Throttle cans, quick scores, and thugs for hire to rob a 7-Eleven. Don&#39;t flaunt wealth here.</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.bDrYc2TIuEvrYTKI]{Bad Llama}</p>\n<h3>Scatterer Neighborhood</h3>\n<p>A &quot;what if the cockroaches survived nuclear war and mutated&quot; pitch made literal: mounds of garbage host colonies of dozens, hundreds, or thousands of Scatterers that will eat almost anything. Tread lightly, wear thick boots.</p>\n<p>The <strong>Hoarder Boss Room</strong> sits inside: towers of decades-old magazines, hills of unwashed clothes, and horrors concealed in fast-food containers, guarding whatever treasures survive the trash avalanche.</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.es30bgGaMrBJTm82]{Scatterer}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.PS3iOQ2UgDegFKbl]{Hissing Scatterer}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ZAL0bhg3P76UOE6d]{Scatterer Brood Guardian}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.6MqvEEMOhkUlcQCj]{The Hoarder}</p>\n<h3>Troglodyte Neighborhood</h3>\n<p>Florida-Everglades humidity and foliage paired with Florida-Everglades social graces -- quicksand, murky waters, poisonous plants; bug spray recommended. Troglodytes can regrow lost teeth, which explains a lot.</p>\n<p>The <strong>Juicer Boss Room</strong> is an Axe-Body-Spray-reeking gym packed with every kind of weight equipment (plus some that shouldn&#39;t exist), open 24 hours, with flaming plates thrown in for cardio. &quot;Today is the day you gain.&quot; Steroids not included.</p>\n<p>A <strong>Borough Boss Room</strong> for the <strong>Ball of Swine</strong> is also tucked into this Neighborhood: a maze of spiraling corridors around a central rounded courtyard where the only way out is beating the Boss.</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.aKpLlqgcSNI8cns8]{Troglodyte Pygmy}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.JPK3afpyBDdOtFnh]{Troglodyte Virtuoso}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.g397Zh6XbWWdvytQ]{Troglodyte Basher}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ZarljFHk46mGKW3J]{The Juicer}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.A7McxcjFvFPu8FBf]{Ball of Swine}</p>\n<h2>Second Floor</h2>\n<h3>Krakaren Neighborhood</h3>\n<p>Toilet-grade moonshine, a pyramid scheme, and creepy family Polaroids -- a Clurichaun community best enjoyed without touching anyone. The Krakaren Boss Room&#39;s twist: on the Second Floor, Bosses can leave their Boss rooms, so &quot;what you think is the Boss room isn&#39;t always the actual Boss room&quot; -- a screaming, bus-sized, tentacled nightmare may already be loose.</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.jh6soadKLfhqOFKf]{Krakaren Clone}</p>\n<h3>Kobold Neighborhood</h3>\n<p>Smushable Kobolds and their much larger mounts, Danger Dingoes, backed by unintelligible heavy-metal dog-growling at maximum volume. Local saferooms stock an all-time crawler favorite: Mana Toast. The Kobold Boss Room is a giant dog kennel where the Kobolds keep their Dingoes starved and pissed off for battle -- but the real danger lurking past the kennel is a certain rage-fueled Frenzied Gerbil.</p>\n<p><em>Bestiary:</em> @UUID[Compendium.dcc-carl-content.bestiary.Actor.TshHJvkpXaJ69bXl]{Kobold}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.pokfYqXQtMhbzaFt]{Kobold Rider}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.TiHxt2EfAW1QkxFe]{Danger Dingo}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.yUWntmdq0j95tLKI]{Ralph the Frenzied Gerbil}</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.fNS2rvzhNqpZcvjJ]{Overview}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.HG4XRWE8zhhMoy1q]{Quests}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Game-Masters-Campaign-Toolkit Locations}</p>\n<p class=\"dcc-source\"><em>Source: atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.12-15, 17-18</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "03-Adventures/Atlas-Tutorial-Floors/Locations.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "HG4XRWE8zhhMoy1q",
+      "_key": "!journal.pages!7xz3hf3nuthwIpUP.HG4XRWE8zhhMoy1q",
+      "name": "Quests",
+      "type": "text",
+      "sort": 3000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Core Rulebook is explicit that no &quot;official&quot; Quests exist before the Third Floor (see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.HG4XRWE8zhhMoy1q]{Quests}). This booklet offers 9 bite-size, GM-improvised exceptions -- onboarding tasks a Tutorial Floor GM can hand new players so they learn the game&#39;s verbs (fighting, casting, looting, grouping) before &quot;official&quot; Quests begin on the Third Floor. Each is resolved informally: no Quest Box tier is specified, just &quot;a reward.&quot;</p>\n<h2>First Floor Quests</h2>\n<p><strong>Find a Tutorial Guild</strong> -- Locate and enter a Tutorial Guild. Reward: Crawler Menu unlocked (a survival advantage in itself).</p>\n<p><strong>Kill a Mob</strong> -- Land the killing blow on any Mob. Reward: a loot box; a bonus if the kill is made using only your feet.</p>\n<p><strong>Cast a Spell</strong> -- Cast any Spell (every crawler gets a Mana pool and the starter Spell &quot;Heal&quot; on visiting a Tutorial Guild). Reward: a magical loot box.</p>\n<p><strong>Use a Weapon</strong> -- Deal damage with any weapon, makeshift or manufactured. Reward: a loot box.</p>\n<p><strong>Defeat a Boss</strong> -- Find your first dungeon Boss for one reward, then kill it for a bigger one (or several). Dying instead is framed as &quot;its own sort of reward&quot; (i.e. no mechanical consolation prize).</p>\n<p><strong>It&#39;s Party Time!</strong> -- Form an official party. Reward: a party-themed reward for every member. Crawlers who enter the dungeon together start pre-grouped; solo crawlers can form a party later to trigger this.</p>\n<h2>Second Floor Quests</h2>\n<p><strong>Defying Grabbity</strong> -- Escape the grasp of a Mob or Boss (a full grab isn&#39;t required -- a latch, squeeze, graze, or near-miss counts, GM&#39;s call on how close is close enough).</p>\n<p><strong>Trick a Mob</strong> -- Deceive a Mob into letting you leave a tense situation, handing over something of significant value, or betraying its own kind. Pulling this off against a Boss upgrades the reward.</p>\n<p><strong>Solo-Leveling</strong> -- Kill ten Mobs single-handedly, with no combat support, healing, or encouragement from party members. Bonus for also soloing a Boss Battle and surviving it.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.fNS2rvzhNqpZcvjJ]{Overview}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.hVL6EenwmlEUghXY]{Locations}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.7xz3hf3nuthwIpUP.JournalEntryPage.HG4XRWE8zhhMoy1q]{Quests (mechanic)}</p>\n<p class=\"dcc-source\"><em>Source: atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.15, 18-19</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "03-Adventures/Atlas-Tutorial-Floors/Quests.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

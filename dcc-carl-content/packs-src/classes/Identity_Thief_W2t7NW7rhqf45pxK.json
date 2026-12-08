@@ -1,0 +1,39 @@
+{
+  "_id": "W2t7NW7rhqf45pxK",
+  "_key": "!items!W2t7NW7rhqf45pxK",
+  "name": "Identity Thief",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Identity Thief.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Rogue</p>\n<p>Guile and deception over direct confrontation -- poses as nobles, merchants, or long-lost relatives to work into wealthy families and organizations, pilfer treasure, and vanish.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+4 Charisma</li>\n<li>+3 Dexterity</li>\n<li>+5 Deception Skill</li>\n<li>+3 Dagger Skill</li>\n<li>+2 Investigation Skill</li>\n<li>Tier 3 Makeup Table</li>\n<li>Access to the Desperado Club</li>\n<li>Cannot choose this Class with access to Club Vanquisher</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.XBCJkHpYh0SuGA5L]{Boring Ol' Rogue}, @UUID[Compendium.dcc-carl-content.classes.Item.48otVb0LheCkKUij]{High Rise Grifter}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.159-160</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.159-160",
+    "classType": "Rogue",
+    "bonuses": [
+      "+4 Charisma",
+      "+3 Dexterity",
+      "+5 Deception Skill",
+      "+3 Dagger Skill",
+      "+2 Investigation Skill",
+      "Tier 3 Makeup Table",
+      "Access to the Desperado Club",
+      "Cannot choose this Class with access to Club Vanquisher",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

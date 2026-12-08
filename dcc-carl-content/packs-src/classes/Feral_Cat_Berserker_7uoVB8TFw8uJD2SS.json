@@ -1,0 +1,38 @@
+{
+  "_id": "7uoVB8TFw8uJD2SS",
+  "_key": "!items!7uoVB8TFw8uJD2SS",
+  "name": "Feral Cat Berserker",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Feral Cat Berserker.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Barbarian</p>\n<p>Survival on hard mode, cat-style -- living off cockroaches and rodents until things get a little out of paw.</p>\n<p><strong>Prerequisites:</strong> Limited to cat-based Races (Cat, Cat Girl, Tigran, etc.).</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Dexterity, Strength, and Charisma</li>\n<li>+3 Slice Attack and Unarmed Combat Skills</li>\n<li>+2 Dodge Skill</li>\n<li>+1 Ambush Skill</li>\n<li><strong>Rage (Benefit):</strong> melee attacks deal +1 damage for each Health Bar slot lost</li>\n<li>+1 DR Buff</li>\n<li>Can see in total darkness</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.bWBOrbQjX79oxmWR]{Boring Ol' Barbarian}, @UUID[Compendium.dcc-carl-content.races.Item.kLuornCxbQRMYefc]{Cat}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146",
+    "classType": "Barbarian",
+    "bonuses": [
+      "+2 Dexterity, Strength, and Charisma",
+      "+3 Slice Attack and Unarmed Combat Skills",
+      "+2 Dodge Skill",
+      "+1 Ambush Skill",
+      "Rage (Benefit): melee attacks deal +1 damage for each Health Bar slot lost",
+      "+1 DR Buff",
+      "Can see in total darkness",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

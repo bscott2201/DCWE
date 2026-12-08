@@ -1,0 +1,54 @@
+{
+  "_id": "7p76MNEFbPz0UejB",
+  "_key": "!items!7p76MNEFbPz0UejB",
+  "name": "Persuasion",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Persuasion.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<p>Needs ~10 minutes of schmoozing in a safe environment (Disadvantage if the request is risky/inconvenient/untoward). Int-Opposed Skill Check; on Success, the target follows the suggestion if it isn&#39;t too costly, dangerous, or against their nature.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: target follows even if costly</li>\n<li>Rank 10: target follows even if dangerous</li>\n<li>Rank 15: target follows even if against their nature</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.6yb3XVQSysJHjacl]{Frost Maiden}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.198</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.198",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "target follows even if costly"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "target follows even if dangerous"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "target follows even if against their nature"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "_id": "w8bKgrS7IO6BHdvB",
+  "_key": "!journal!w8bKgrS7IO6BHdvB",
+  "name": "Character Creation",
+  "pages": [
+    {
+      "_id": "BoJv6777mGoZHPcj",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.BoJv6777mGoZHPcj",
+      "name": "Classes (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per class, ingested from the core rulebook. Duplicate a class note as a starting point for homebrew classes you add later.</p>\n<p>Each note in this folder should use <code>type: class</code> in its frontmatter and cite <code>source:</code> (PDF + page).</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Classes/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "FGBTqu0rRKOlP5a5",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.FGBTqu0rRKOlP5a5",
+      "name": "Feats / Talents (Index)",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per feat or talent.</p>\n<p>Each note in this folder should use <code>type: feat</code> in its frontmatter and cite <code>source:</code> (PDF + page).</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Feats-Talents/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "6kqpbelLyblSZHmN",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.6kqpbelLyblSZHmN",
+      "name": "Species / Ancestries (Index)",
+      "type": "text",
+      "sort": 3000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per playable species/ancestry.</p>\n<p>Each note in this folder should use <code>type: species</code> in its frontmatter and cite <code>source:</code> (PDF + page).</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "xSXKOmhCCjxkDT1s",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.xSXKOmhCCjxkDT1s",
+      "name": "Backgrounds (Character Creation Step 1)",
+      "type": "text",
+      "sort": 4000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Every new crawler starts as Human by default (species/gender/pronouns are the player&#39;s choice; a GM may allow a tamed/domesticated Earth animal instead, at the cost of the crawler&#39;s initial AI Favor -- see Step 8, and Animal Crawler Backgrounds below).</p>\n<h2>Background Skill Selection</h2>\n<p>A crawler starts with <strong>ten Skills at Rank 1+</strong> representing their pre-dungeon life, drawn two at a time from four life stages:</p>\n<ul>\n<li>2 Skills from childhood</li>\n<li>2 Skills from adolescence</li>\n<li>2 Skills from career</li>\n<li>2 Skills from hobbies</li>\n</ul>\n<p>That&#39;s 8 -- the remaining 2 are combat Skills: all Human/bipedal crawlers start with Unarmed Combat, animal crawlers start with a Slice Attack, and the second combat Skill is determined by whatever weapon the crawler brings into the dungeon. A background Skill can double as a combat Skill if the life story supports it, but no Skill can be picked from more than one category (no stacking Ranks from double-dipping).</p>\n<p>Skills are recorded with their governing Stat (Str/Int/Con/Dex/Cha, abbreviated in parens next to the Skill name below) and starting Rank, which varies by the life stage it came from. For each table, choose one of the 12 descriptive categories (or roll 1d12) and take 2 of its 3 listed Skills.</p>\n<h2>Table 1: Childhood Backgrounds (both Skills chosen start at Rank 1)</h2>\n<ol>\n<li>Latchkey Kid -- Streetwise (Cha), Perception (Int), Stealth (Dex)</li>\n<li>Crafty Kid -- Fabricate (Int), Repair (Int), Salvage (Int)</li>\n<li>Excitable Kid -- Escape Artist (Dex), Endurance (Con), Running (Dex)</li>\n<li>Gymnast -- Endurance (Con), Jumping (Str), Performance (Cha)</li>\n<li>Military Brat -- Deception (Cha), Streetwise (Cha), Tactics (Int)</li>\n<li>MMO Kid -- Fabricate (Int), Engineering (Int), Tactics (Int)</li>\n<li>Only Child -- Good First Impression (Cha), Investigation (Int), Negotiation (Cha)</li>\n<li>Outdoor Kid -- Animal Handling (Cha), Climbing (Str), Swimming (Str)</li>\n<li>Problem Child -- Intimidate (Str), Deception (Cha), Pugilism (Dex)</li>\n<li>Scamp -- Hide in Shadows (Dex), Jumping (Str), Throwing (Str)</li>\n<li>Teacher&#39;s Pet -- Catcher (None), Perception (Int), Good First Impression (Cha)</li>\n<li>Wild Child -- Stealth (Dex), Survival (Con), Running (Dex)</li>\n</ol>\n<h2>Table 2: Adolescence Backgrounds (both Skills chosen start at Rank 1)</h2>\n<ol>\n<li>Family Farm -- Animal Handling (Cha), Fabricate (Int), Tracking (Int)</li>\n<li>Drama Nerd -- Fabricate (Int), Deception (Cha), Performance (Cha)</li>\n<li>Drop-Out -- Chopper Pilot (Dex), Streetwise (Cha), Survival (Con)</li>\n<li>Greek Life -- Negotiation (Cha), Intimidate (Str), Taunt (Cha)</li>\n<li>Influencer -- Negotiation (Cha), Persuasion (Cha), Performance (Cha)</li>\n<li>Jock -- Endurance (Con), Jumping (Str), Throwing (Str)</li>\n<li>McJob -- Determine Value (None), Negotiation (Cha), Repair (Int)</li>\n<li>Popular -- Good First Impression (Cha), Perception (Int), Persuasion (Cha)</li>\n<li>Religious -- Catcher (None), First Aid (Int), Persuasion (Cha)</li>\n<li>Student Government -- Deception (Cha), Persuasion (Cha), Investigation (Int)</li>\n<li>Nerd -- Investigation (Int), Repair (Int), Fabricate (Int)</li>\n<li>Weirdo -- Streetwise (Cha), Intimidate (Str), Fabricate (Int)</li>\n</ol>\n<h2>Table 3: Career Backgrounds (both Skills chosen start at Rank 3)</h2>\n<ol>\n<li>Criminal -- Deception (Cha), Stealth (Dex), Streetwise (Cha)</li>\n<li>Service Industry -- Dagger (Dex), Endurance (Con), Sleight of Hand (Dex)</li>\n<li>Small Business Owner -- Determine Value (None), Negotiation (Cha), Perception (Int)</li>\n<li>Medical -- Sleight of Hand (Dex), Detect Lies (Int), First Aid (Int)</li>\n<li>Law Enforcement -- Detect Lies (Int), Handgun (Dex), Investigation (Int)</li>\n<li>Gig Worker -- Driving (Dex), Escape Artist (Str), Negotiation (Cha)</li>\n<li>Teacher -- Detect Lies (Int), Perception (Int), Performance (Int)</li>\n<li>Office Drone -- Dumpster Diving (Int), Endurance (Con), Investigation (Int)</li>\n<li>Entertainer -- Deception (Cha), Good First Impression (Cha), Performance (Cha)</li>\n<li>Unhoused -- Dumpster Diving (Int), Streetwise (Cha), Survival (Con)</li>\n<li>Middle Manager -- Deception (Cha), Intimidate (Str), Negotiation (Cha)</li>\n<li>Military -- Handgun (Dex), Survival (Con), Tactics (Int)</li>\n</ol>\n<h2>Table 4: Hobby Backgrounds (both Skills chosen start at Rank 2)</h2>\n<ol>\n<li>Collector -- Fabricate (Int), Determine Value (None), Investigation (Int)</li>\n<li>Cosplay -- Fabricate (Int), Performance (Cha), Salvage (Int)</li>\n<li>Drinker -- Deception (Cha), Intimidate (Str), Streetwise (Cha)</li>\n<li>Gamer -- Aiming (Dex), Perception (Int), Tactics (Int)</li>\n<li>Gym Rat -- Running (Dex), Endurance (Con), Swimming (Str)</li>\n<li>Hunting -- Tracking (Int), Shotgun (Dex), Stealth (Dex)</li>\n<li>Music -- Perception (Int), Performance (Cha), Sleight of Hand (Dex)</li>\n<li>Motorsports -- Driving (Dex), Repair (Int), Salvage (Int)</li>\n<li>Climber -- Climbing (Str), Jumping (Str), Endurance (Con)</li>\n<li>Pop Culture -- Determine Value (None), Investigation (Int), Perception (Int)</li>\n<li>Tinkering -- Engineering (Int), Repair (Int), Salvage (Int)</li>\n<li>Travel -- Endurance (Con), Negotiation (Cha), Streetwise (Cha)</li>\n</ol>\n<h2>Animal Crawler Backgrounds</h2>\n<p>If the GM allows it and the player gives up their starting AI Favor (Step 8) to play a tamed/domesticated Earth animal instead of Human, skip the four tables above. Instead, choose (or roll 1d6 per table) one background from each of Tables 5-8 below and take 2 of its 3 listed Skills.</p>\n<h3>Table 5: Animal Youth Skills (both Rank 1)</h3>\n<ol>\n<li>Abandoned -- Hide in Shadows (Dex), Endurance (Con), Survival (Con)</li>\n<li>Farmed -- Escape Artist (Dex), Climbing (Str), Light on Your Feet (Dex)</li>\n<li>Litter-Raised -- Animal Handling (Cha), Detect Lies (Int), Back Claw (Str)</li>\n<li>Pampered -- Negotiation (Cha), Good First Impression (Cha), Persuasion (Cha)</li>\n<li>Runt -- Hide in Shadows (Dex), Escape Artist (Dex), Stealth (Dex)</li>\n<li>Stray -- Back Claw (Str), Streetwise (Cha), Survival (Con)</li>\n</ol>\n<h3>Table 6: Animal Training Skills (both Rank 1)</h3>\n<ol>\n<li>Clever -- Investigation (Int), Detect Lies (Int), Dodge (None)</li>\n<li>Free Range -- Escape Artist (Dex), Survival (Con), Tracking (Int)</li>\n<li>Pack Mentality -- Animal Handling (Cha), Persuasion (Cha), Tactics (Int)</li>\n<li>Mischievous -- Deception (Cha), Persuasion (Cha), Sleight of Hand (Dex)</li>\n<li>Watcher -- Ambush (Int), Investigation (Int), Perception (Int)</li>\n<li>Well-Trained -- Light on Your Feet (Dex), Catcher (None), Performance (Cha)</li>\n</ol>\n<h3>Table 7: Animal Adult Skills (both Rank 3)</h3>\n<ol>\n<li>Guard -- Catcher (None), Perception (Int), Taunt (Cha)</li>\n<li>Pile of Floof -- Escape Artist (Dex), Deception (Cha), Persuasion (Cha)</li>\n<li>Scrapper -- Light on Your Feet (Dex), Streetwise (Cha), Survival (Con)</li>\n<li>Show Animal -- Good First Impression (Cha), Light on Your Feet (Dex), Performance (Cha)</li>\n<li>Support Animal -- Determine Value (None), First Aid (Int), Perception (Int)</li>\n<li>Working -- Animal Handling (Cha), Endurance (Con), Perception (Int)</li>\n</ol>\n<h3>Table 8: Animal Quirk Skills (both Rank 2)</h3>\n<ol>\n<li>Chow Hound -- Dumpster Diving (Int), Investigation (Int), Intimidate (Str)</li>\n<li>Cuddly -- Good First Impression (Cha), Persuasion (Cha), Negotiation (Cha)</li>\n<li>Curious -- Climbing (Str), Perception (Int), Swimming (Str)</li>\n<li>Hunter -- Hide in Shadows (Dex), Stealth (Dex), Tracking (Int)</li>\n<li>Playful -- Persuasion (Cha), Dodge (None), Intimidate (Str)</li>\n<li>Social -- Animal Handling (Cha), Taunt (Cha), Perception (Int)</li>\n</ol>\n<h2>Table 10: Animal Crawler Size</h2>\n<table>\n<thead>\n<tr>\n<th>Size</th>\n<th>Size Name</th>\n<th>Creature Example</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Tiny</td>\n<td>Scatterer, Rat</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Small</td>\n<td>Cat, Raccoon</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Petite</td>\n<td>Dog, Boar</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Medium</td>\n<td>Chimpanzee, Wolf</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Large</td>\n<td>Horse, Mantaur</td>\n</tr>\n</tbody></table>\n<p>An animal crawler who gains the ability to speak shortly after entering the World Dungeon does so thanks to an Enhanced Pet Biscuit distributed to one of the party&#39;s human crawlers by the GM.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.yUhsAJustqjhATPX]{Skills-Overview}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.jhLMABz1yIoY52T0]{Crawler-Advancement}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.h0Ntu9w2Rvo4cyp5]{Character-Creation-Process}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.oK3slQMCwIPpZTA9]{Past-Traumas-Loose-Ends-Regrets}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.102-114; crawlers_digital_hi-res_watermarked.pdf p.7-16</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Backgrounds.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "h0Ntu9w2Rvo4cyp5",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.h0Ntu9w2Rvo4cyp5",
+      "name": "Character Creation Process",
+      "type": "text",
+      "sort": 5000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The book presents two entry points: creating a fresh First Floor crawler (full step-by-step), or generating a Third Floor+ crawler directly (a compressed alternate method below).</p>\n<p>A crawler is by default Human (species/gender/pronouns are the player&#39;s choice); a GM may allow one crawler per group to instead be a tamed/domesticated Earth animal, at the cost of giving up their starting AI Favor -- see Step 8 and @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}. Every crawler is issued a <strong>crawler name</strong> (typically the player&#39;s own first name, prefixed &quot;Crawler&quot;), possibly a partial last name if it collides with an existing crawler, and a first-come-first-served <strong>crawler number</strong> -- when building an original crawler not tied to the novels, pick any number between 500,000 and 12,900,000. Crawlers who enter the dungeon together automatically form a <strong>Party</strong>, sharing Experience and minimap visibility; party members (and any crawler linked via a fist-bump) can message each other privately or as a group over the HUD at any time, silently.</p>\n<h2>First Floor Crawler -- Step Overview</h2>\n<ol>\n<li><strong>Establish Your Background (p.5-16)</strong> -- pick 10 starting Skills (2 each from childhood/adolescence/career/hobbies, or the animal equivalents) plus 2 combat Skills; see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}.<ul>\n<li><em>(Custom Skills/Spells, if desired, use the rules on p.174 / @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}.)</em></li>\n</ul>\n</li>\n<li><strong>Choose Your Weapon (p.12-13)</strong> -- pick a weapon (sets the second combat Skill at Rank 3) or a low-Mana Attack Spell (Dirt Clod, Fire Fingers, Frost Scar, Shock Treatment, or Soul Collector -- requires Int 4+; also grants 5 Standard Mana Potions in one Hotlist slot). Going in unarmed (&quot;Fists of Fury&quot;) is allowed: grants a New Achievement, a Bronze Weapon Box, and an unarmed Attack Skill + Damage Effect chosen from the Hand-to-Hand Skills list (Pugilism/Iron Punch, Foot Soldier/Smush, Noggin Nocker/Skullcracker, Wrasslin&#39;/Toss). All crawlers additionally start with Unarmed Combat (Human) or Slice Attack (animal) at Rank 3 regardless of weapon choice.</li>\n<li><strong>Determine Stats (p.13-14)</strong> -- two methods: <strong>Standard Array</strong> (assign 2, 3, 4, 5, and 6 once each across the five Stats as desired), or <strong>Leaving it to Chance</strong> (roll 1d6 per Stat in Str/Int/Con/Dex/Cha order, rerolling any 1s, no swapping). Write the same value as both Enhanced and Unenhanced for now, then look up each Stat Mod on @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.YtZ3yODGbafDgGMx]{Table 2: Stat Mods}.</li>\n<li><strong>Determine Your Evade (p.14)</strong> -- Evade isn&#39;t a Skill (no Rank); write your Dex Mod as the Evade total. Evade is an Interrupt Action usable even off your own turn.</li>\n<li><strong>Set Up Your Health Bar (p.14-15)</strong> -- total Health = Con score x10, tracked as 10 Health Bar slots each worth your Con Mod; see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.TzM68KkUMO5idCmv]{Health-Bar-and-Damage}.</li>\n<li><strong>Record Mana &amp; Starting Spells (p.15-16)</strong> -- Max Mana = Enhanced Intelligence score (not the Mod). Every crawler starts with the Heal Spell (Rank 1 max, Mana cost 2, Interrupt, heals 2 Health Bar slots, self only). See also the 10-slot @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.LtdCM5CiGEWE9HT2]{Hotlist}.</li>\n<li><strong>Record Your Move &amp; Step (p.16)</strong> -- Move 20ft (a full Move Action), plus a 10ft Step usable alongside any Action in combat (so a Move Action covers up to 30ft, or attack-and-Step for 10ft on a single Action).</li>\n<li><strong>Record Your AI Favor &amp; Size (p.16)</strong> -- Human crawlers start with 1 AI Favor (animal crawlers spend theirs to enter play as an animal -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}); size is Medium (4) for Humans, or by @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Table 10: Animal Crawler Size} (2-5) for animals. Starting Popularity is 0 (tracked from the Second Floor on -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.LF4SX7XhaX18fAdD]{Popularity}).</li>\n<li><strong>Choose Past Traumas, Loose Ends, and Regrets (p.16-18)</strong> -- one of each, described freely or rolled/chosen from the tables in @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.oK3slQMCwIPpZTA9]{Past-Traumas-Loose-Ends-Regrets}; shown to the GM as story hooks (and a chance to flag off-limits topics).</li>\n<li><strong>Determine Starting Stuff (p.18-19)</strong> -- clothing, one weapon (or none, for unarmed builds), one interesting/useful item, and one &quot;weird stuff&quot; flavor item. Sample kits from the Starter Set:<ul>\n<li><strong>Athlete</strong> -- Jogging attire; Barbell (Club); Headphones/music player; 3-pack of condoms.</li>\n<li><strong>Gaming Geek</strong> -- T-shirt, hoodie, jeans; Boffer sword (Longsword, but d4 base damage dice); Game book or novel; a pack of 12 googly eyes and a single Lego minifig.</li>\n<li><strong>Militant</strong> -- Military fatigues; Handgun; 2 snack bars; a morale patch reading &quot;No Plan Survives First Contact.&quot;</li>\n<li><strong>Outdoorsy</strong> -- Climate-appropriate apparel + orange safety jacket; Bow and arrow; Lighter; a duck call on a leather cord.</li>\n<li>(The Core Rulebook&#39;s fuller kit-archetype list is on p.116-117 and has not yet been catalogued row-by-row in this vault pass.)</li>\n</ul>\n</li>\n</ol>\n<p>Then, still per the Core Rulebook:</p>\n<ol start=\"11\">\n<li><strong>Choose Race and Class</strong> -- see Species-Ancestries and Classes, or build custom via the @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.O0aEVSgs2BBoZgb4]{Race-and-Class-Build-System}.</li>\n<li>Apply Race/Class Stat and Skill bonuses (Skill Rank cap of 10 during this process -- see Skill Rank Limits, p.129).</li>\n</ol>\n<h2>Third Floor &amp; Beyond (Quick-Start Alternate)</h2>\n<p>For a crawler who &quot;skipped&quot; the Tutorial Floors narratively -- follow the First Floor steps above, then:</p>\n<ul>\n<li>Set Level to 10.</li>\n<li>Add 2d4 to the primary Weapon or Spell attack Skill Rank (max 10).</li>\n<li>Add 1d4 to each of the remaining 9 starting Skill Ranks (max 10 each).</li>\n<li>Roll or choose six Tutorial Floor Experiences (p.118) for defining events/history/new Skills.</li>\n<li>Roll Acquired Loot on Table 25 (before choosing Race/Class): a weapon, armor piece, utility item, and consumable -- Spells can be taken instead of the weapon, armor, or utility item.</li>\n<li>Distribute 27 points across the 5 Stats (added to Unenhanced Stats; Enhanced Stats rise accordingly).</li>\n<li>Roll 1d2 for starting AI Favor; add another 1d2 if the main Weapon/Spell has an AI Favor rating of 1, or 2d2 if it has a rating of 2.</li>\n<li>Starting Popularity = Cha Mod x2.</li>\n<li>Choose a Race and Class.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.oK3slQMCwIPpZTA9]{Past-Traumas-Loose-Ends-Regrets}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.yUhsAJustqjhATPX]{Skills-Overview}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.YtZ3yODGbafDgGMx]{Five-Core-Stats}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.TzM68KkUMO5idCmv]{Health-Bar-and-Damage}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.0uN6NBCON4j6q8xd]{HUD}, Classes, Species-Ancestries</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.101-124; crawlers_digital_hi-res_watermarked.pdf p.7-19</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Character-Creation-Process.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "oK3slQMCwIPpZTA9",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.oK3slQMCwIPpZTA9",
+      "name": "Past Traumas, Loose Ends & Regrets (Character Creation Step 9)",
+      "type": "text",
+      "sort": 6000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>During character creation, every crawler describes a Past Trauma, a Loose End, and a Regret from their pre-dungeon life -- one from each category below -- and shows them to the GM. These aren&#39;t just flavor: they&#39;re meant to become recurring GM hooks and obstacles over the course of play, and a player can also use this step to flag topics they don&#39;t want coming up at the table. A player who doesn&#39;t want to invent their own can pick or roll 1d12 on each table instead.</p>\n<h2>Table 11: Past Traumas</h2>\n<ol>\n<li>I was abused by someone I trusted.</li>\n<li>I was in a terrible accident.</li>\n<li>I witnessed a death.</li>\n<li>I was betrayed by a family member, friend, or lover.</li>\n<li>I was abandoned by one or more parents.</li>\n<li>I have a fear of open spaces.</li>\n<li>I have a fear of the dark or being alone.</li>\n<li>My home burned down.</li>\n<li>I was falsely accused of a betrayal or crime.</li>\n<li>I was deeply humiliated by a family member, friend, or lover.</li>\n<li>I let someone take the blame for something terrible that I did.</li>\n<li>I have a fear of heights.</li>\n</ol>\n<h2>Table 12: Loose Ends</h2>\n<ol>\n<li>I never finished high school or my college degree.</li>\n<li>I was about to open a restaurant or other business.</li>\n<li>I didn&#39;t finish writing my novel.</li>\n<li>A family member, friend, or lover recently died, but I couldn&#39;t say my goodbyes.</li>\n<li>I was on the verge of inventing or discovering something.</li>\n<li>I made a promise that I might no longer be able to fulfill.</li>\n<li>My collection was almost complete.</li>\n<li>I was about to perform for the first time when the collapse happened.</li>\n<li>I wanted to dump my partner, but...</li>\n<li>I was just about to buy or finish renovating my home.</li>\n<li>I never sent that letter to a family member, friend, or loved one.</li>\n<li>I never got to travel to my dream destination.</li>\n</ol>\n<h2>Table 13: Regrets</h2>\n<ol>\n<li>I didn&#39;t ask them to marry me.</li>\n<li>I turned down the perfect job.</li>\n<li>I stayed quiet when I shouldn&#39;t have.</li>\n<li>I chose my own safety when I should have leapt into action.</li>\n<li>I never said goodbye.</li>\n<li>I spent way too much time on something pointless.</li>\n<li>I did something illegal, immoral, and probably both.</li>\n<li>I lied to avoid an event important to those close to me.</li>\n<li>I kept a secret that hurt someone badly.</li>\n<li>I didn&#39;t apologize for something terrible that I did.</li>\n<li>I abandoned someone when they needed me the most.</li>\n<li>I trusted the wrong people.</li>\n</ol>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.h0Ntu9w2Rvo4cyp5]{Character-Creation-Process}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}</p>\n<p class=\"dcc-source\"><em>Source: crawlers_digital_hi-res_watermarked.pdf p.20-22</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Past-Traumas-Loose-Ends-Regrets.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "A3j1tRcN0ybltfqb",
+      "_key": "!journal.pages!w8bKgrS7IO6BHdvB.A3j1tRcN0ybltfqb",
+      "name": "Skills (Character Creation Pointer)",
+      "type": "text",
+      "sort": 7000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>The Skill mechanic itself (categories, Rank range, how Checks work) lives in @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.yUhsAJustqjhATPX]{Skills-Overview}; how Skills advance in play lives in @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.jhLMABz1yIoY52T0]{Crawler-Advancement}. This note is specifically about picking starting Skills at character creation -- see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds} for the 10-Skill background selection process (2 each from childhood/adolescence/career/hobbies, plus 2 combat Skills), which now includes the full per-life-stage option tables (Tables 1-8) courtesy of the Starter Set&#39;s <em>Crawlers &amp; Customization</em> booklet.</p>\n<p>The complete individual Attack/Spell/Utility/Passive Skill catalog (each Skill&#39;s own mechanical entry) lives in Attack Skills, Utility Skills, and Spells &amp; Abilities.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.yUhsAJustqjhATPX]{Skills-Overview}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.xSXKOmhCCjxkDT1s]{Backgrounds}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.jhLMABz1yIoY52T0]{Crawler-Advancement}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.w8bKgrS7IO6BHdvB.JournalEntryPage.oK3slQMCwIPpZTA9]{Past-Traumas-Loose-Ends-Regrets}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.57,102-114,171; crawlers_digital_hi-res_watermarked.pdf p.7-16</em></p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Character-Creation/Skills.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 3000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

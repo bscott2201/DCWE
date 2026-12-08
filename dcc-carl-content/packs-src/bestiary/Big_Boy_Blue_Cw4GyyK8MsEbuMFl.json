@@ -1,0 +1,135 @@
+{
+  "_id": "Cw4GyyK8MsEbuMFl",
+  "_key": "!actors!Cw4GyyK8MsEbuMFl",
+  "name": "Big Boy Blue",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Big Boy Blue.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Big Boy Blue",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "KpoX5sV1GMecjETf",
+      "_key": "!actors.items!Cw4GyyK8MsEbuMFl.KpoX5sV1GMecjETf",
+      "name": "Sting",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Piercing, 30ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.572-573",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "piercing",
+        "range": "",
+        "area": "30ft Line",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 43,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 40,
+    "tier": "L40",
+    "size": 6,
+    "creatureType": "Beast",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.572-573",
+    "details": {
+      "biography": "<p>Enormous glowing blue jellyfish, roughly 15ft across, trailing long lazily-drifting tentacles. Drift with no obvious sense of direction, bumping into one another. Harmless unless touched -- their stingers hurt badly.</p>\n<pre><code>Big Boy Blue\nMob; Huge (6), Beast\n\nLevel: 40    Surprise: 13+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 43 (+5)   Int: 6 (+3)   Con: 35 (+5)   Dex: 25 (+5)   Cha: 16 (+4)\n\nSting: 15+F to hit, 5d8+5 Piercing, 30ft Line\n  On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.572-573</em></p>",
+      "notes": ""
+    }
+  }
+}

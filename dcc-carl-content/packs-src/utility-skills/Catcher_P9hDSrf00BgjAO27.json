@@ -1,0 +1,54 @@
+{
+  "_id": "P9hDSrf00BgjAO27",
+  "_key": "!items!P9hDSrf00BgjAO27",
+  "name": "Catcher",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Catcher.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Passive, Interrupt</strong></p>\n<p>When a Successful direct (non-Area) Attack is about to damage an ally, leap in and take the damage instead. Must be adjacent to that ally, but may take a 10ft Step before using this Skill to get into position. The Catcher takes the damage and cannot use Evade, Shield Block, or other Skills/Spells to negate it.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +5 DR when using this Skill</li>\n<li>Rank 10: +5 DR when using this Skill (stacks with Rank 5&#39;s)</li>\n<li>Rank 15: +5 DR when using this Skill, and ignore any Debuffs attached to the redirected damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.uSSgoylTIXvV26Hz]{Boring Ol' Fighter}, @UUID[Compendium.dcc-carl-content.classes.Item.FiW0xvJdlqaQjGoe]{Cavalier}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "+5 DR when using this Skill"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "+5 DR when using this Skill (stacks with Rank 5's)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+5 DR when using this Skill, and ignore any Debuffs attached to the redirected damage"
+      }
+    ]
+  }
+}

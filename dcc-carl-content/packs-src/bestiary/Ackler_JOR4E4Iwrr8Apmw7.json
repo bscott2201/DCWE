@@ -1,0 +1,103 @@
+{
+  "_id": "JOR4E4Iwrr8Apmw7",
+  "_key": "!actors!JOR4E4Iwrr8Apmw7",
+  "name": "Ackler",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Ackler.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ackler",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 45,
+    "tier": "L45",
+    "size": 4,
+    "creatureType": "NPC (Skyfowl Huntmaster)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611",
+    "details": {
+      "biography": "<p>Skyfowl Huntmaster, Level 45. Elder leader of the Skyfowl at Cloud Home, tired and grumpy, once called the Demon of the Skies and considered himself an apex hunter -- until the @UUID[Compendium.dcc-carl-content.bestiary.Actor.uJnIpgjfoIW6gEyR]{Snow Shifter} began devouring his people faster than he can protect them. Has no patience for landwalkers until they prove their worth; demands the head of @UUID[Compendium.dcc-carl-content.bestiary.Actor.1cpkuJEt8iBbEomV]{Griselda} or @UUID[Compendium.dcc-carl-content.bestiary.Actor.dgU7yPBtNswt4CTH]{Braen}, or the return of a captured Skyfowl, before helping. Softens toward crawlers who find him alone on a bench (see Table 104) or who bribe/charm him -- then offers a map to the Snow Shifter&#39;s cave lair.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611</em></p>",
+      "notes": ""
+    }
+  }
+}

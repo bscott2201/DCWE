@@ -1,0 +1,29 @@
+{
+  "_id": "NmUHThFXyBf9NnQA",
+  "_key": "!items!NmUHThFXyBf9NnQA",
+  "name": "Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Legs. Self-adjusting slip-on knee braces with retractable needle-like spikes.</p>\n<ul>\n<li>Damage Reflection 8:1 (losing 8+ HB slots in a single blow reflects 1 HB slot to the attacker)</li>\n<li>Immunity to momentum-based Attacks (Rush, Trample, Ramming)</li>\n<li>The Avalanche Benefit: Move Action immediately followed by an Unarmed Combat Attack; on Success, deal x2 total damage (GM may add more for an unnaturally dense attacker). A Monster Truck Driver applies this multiplier to their Area Line Attack instead.</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "legs",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

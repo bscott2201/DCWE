@@ -1,0 +1,166 @@
+{
+  "_id": "AVO3ufQn2c0gLEHe",
+  "_key": "!actors!AVO3ufQn2c0gLEHe",
+  "name": "Ursine Edge Member",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Ursine Edge Member.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Ursine Edge Member",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "0OcgQMrkg0gdoWJp",
+      "_key": "!actors.items!AVO3ufQn2c0gLEHe.0OcgQMrkg0gdoWJp",
+      "name": "Club",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.627",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "y4idjnd1RrZedKLv",
+      "_key": "!actors.items!AVO3ufQn2c0gLEHe.y4idjnd1RrZedKLv",
+      "name": "Spreading Scent",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+4 Acid, 20ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.627",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "4d6+4",
+        "damageType": "acid",
+        "range": "",
+        "area": "20ft Cone",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Tagged Debuff: another Ursine Edge Member shows up seeking to mate with them."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 29,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 14,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 29,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 14,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 32,
+    "tier": "L32",
+    "size": 4,
+    "creatureType": "Beastly",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 14,
+      "max": 14
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.627",
+    "details": {
+      "biography": "<p>A rank-and-file member of The Bleak, an emo Ursine collective (bear-like humanoids, unlike their theocratic Ursine Cleric cousins) formed to resist Whisper&#39;s forced-cheer campaign -- torn jeans, dyed black hair, aggressively maintained angst, and more enthusiasm than competence.</p>\n<pre><code>Ursine Edge Member\nNPC; Medium (4), Beastly\n\nLevel: 32    Surprise: 14+F    Evade: 14+F    Move: 20+S    DR: 5\nStr: 29 (+5)   Int: 14 (+4)   Con: 29 (+5)   Dex: 15 (+4)   Cha: 14 (+4)\n\nClub: 15+F to hit, 5d8+5 Bludgeoning, 5ft range\nSpreading Scent: 14+F to hit, 4d6+4 Acid, 20ft Cone\n  On an Evade Major Fail or worse, the crawler gains the Tagged Debuff: another Ursine Edge Member shows up seeking to mate with them.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.627</em></p>",
+      "notes": ""
+    }
+  }
+}

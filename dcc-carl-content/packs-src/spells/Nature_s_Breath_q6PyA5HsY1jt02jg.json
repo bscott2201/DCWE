@@ -1,0 +1,56 @@
+{
+  "_id": "q6PyA5HsY1jt02jg",
+  "_key": "!items!q6PyA5HsY1jt02jg",
+  "name": "Nature's Breath",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Nature's Breath.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;This recycled dungeon air is bad for my complexion.&quot;</em></p>\n<p><strong>Type:</strong> Heal, Interrupt, Passive\n<strong>Favored:</strong> Druid\n<strong>Mana Cost:</strong> 6\n<strong>Range:</strong> 5 feet</p>\n<p>You blow cool, fresh air over the target&#39;s wounds (could be yourself), healing them. Roll a Nature&#39;s Breath Rank damage die. That is how many Health Bar slots the target heals. May also target pets and minions.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Add 1 to your die roll.</li>\n<li>Rank 10: Add 1 to your die roll, and remove a Minor Injury Debuff.</li>\n<li>Rank 15: Add 1 to your die roll, and remove a Major Injury Debuff.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211",
+    "spellType": "Heal, Interrupt, Passive",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 6,
+    "range": "5 feet",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Add 1 to your die roll."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Add 1 to your die roll, and remove a Minor Injury Debuff."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Add 1 to your die roll, and remove a Major Injury Debuff."
+      }
+    ]
+  }
+}

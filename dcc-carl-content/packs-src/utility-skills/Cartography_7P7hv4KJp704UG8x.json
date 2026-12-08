@@ -1,0 +1,54 @@
+{
+  "_id": "7P7hv4KJp704UG8x",
+  "_key": "!items!7P7hv4KJp704UG8x",
+  "name": "Cartography",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Cartography.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Mapping the dungeon. Unopposed Skill Check; on Success, figure out position relative to other things.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can always quickly return the way they came, assuming the dungeon hasn&#39;t shifted</li>\n<li>Rank 10: provides an Advantage die to party members (including self) making Tracking Skill Checks or Checks relying on spatial relations</li>\n<li>Rank 15: can navigate from point A to point B via the most direct path from just a finger-point or &quot;thatta-way&quot;</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can always quickly return the way they came, assuming the dungeon hasn't shifted"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "provides an Advantage die to party members (including self) making Tracking Skill Checks or Checks relying on spatial relations"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "can navigate from point A to point B via the most direct path from just a finger-point or \"thatta-way\""
+      }
+    ]
+  }
+}

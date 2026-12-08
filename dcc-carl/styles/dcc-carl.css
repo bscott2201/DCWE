@@ -1,0 +1,79 @@
+:root { --dcc-accent: #c8102e; --dcc-accent2: #f2b705; --dcc-ink: #191919; --dcc-panel: rgba(0,0,0,0.05); }
+.dcc-carl.sheet .window-content { padding: 0.5rem; }
+.dcc-carl .dcc-sheet { display: flex; flex-direction: column; gap: 0.5rem; height: 100%; }
+.dcc-carl .dcc-header { display: flex; gap: 0.75rem; align-items: flex-start; }
+.dcc-carl .dcc-portrait { width: 96px; height: 96px; object-fit: cover; border: 2px solid var(--dcc-accent); border-radius: 4px; cursor: pointer; }
+.dcc-carl .dcc-portrait.small { width: 64px; height: 64px; }
+.dcc-carl .dcc-header-main { flex: 1; display: flex; flex-direction: column; gap: 0.3rem; }
+.dcc-carl .dcc-name { font-size: 1.6em; font-weight: bold; height: auto; border: none; border-bottom: 2px solid var(--dcc-accent); background: transparent; }
+.dcc-carl .dcc-header-row { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.dcc-carl .dcc-header-row label { display: flex; gap: 0.25rem; align-items: center; flex: 1; white-space: nowrap; font-size: 0.85em; font-weight: bold; }
+.dcc-carl .dcc-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; }
+.dcc-carl .dcc-stat { background: var(--dcc-panel); border: 1px solid #999; border-radius: 4px; padding: 0.3rem; text-align: center; display: flex; flex-direction: column; gap: 0.15rem; }
+.dcc-carl .dcc-stat-label { font-weight: bold; color: var(--dcc-accent); text-transform: uppercase; cursor: pointer; }
+.dcc-carl .dcc-stat input { text-align: center; }
+.dcc-carl .dcc-stat-mod { font-size: 1.4em; font-weight: bold; }
+.dcc-carl .dcc-stat-bonus { font-size: 0.75em; display: flex; gap: 0.2rem; align-items: center; }
+.dcc-carl .dcc-derived { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.dcc-carl .dcc-box { flex: 1; min-width: 70px; background: var(--dcc-panel); border: 1px solid #999; border-radius: 4px; padding: 0.3rem; text-align: center; display: flex; flex-direction: column; gap: 0.15rem; }
+.dcc-carl .dcc-box > label, .dcc-carl .dcc-box > a { font-weight: bold; font-size: 0.85em; text-transform: uppercase; }
+.dcc-carl .dcc-box > a { color: var(--dcc-accent); cursor: pointer; }
+.dcc-carl .big { font-size: 1.5em; font-weight: bold; }
+.dcc-carl .small { font-size: 0.75em; }
+.dcc-carl .dcc-box input[type=number], .dcc-carl .hb-nums input { width: 3.2em; text-align: center; }
+.dcc-carl .dcc-hb { flex: 3; min-width: 220px; background: var(--dcc-panel); border: 1px solid #999; border-radius: 4px; padding: 0.3rem; }
+.dcc-carl .dcc-hb > label { font-weight: bold; font-size: 0.85em; text-transform: uppercase; }
+.dcc-carl .hb-slots { display: flex; gap: 2px; margin: 0.2rem 0; flex-wrap: wrap; }
+.dcc-carl .hb-slot { width: 16px; height: 18px; border: 1px solid #333; background: #ddd; cursor: pointer; border-radius: 2px; }
+.dcc-carl .hb-slot.filled { background: linear-gradient(#e33, #a00); }
+.dcc-carl .dcc-dying { background: #600; color: #fff; padding: 0.3rem; border-radius: 4px; font-weight: bold; display: flex; gap: 0.5rem; align-items: center; }
+.dcc-carl .dcc-dying input[type=number] { width: 3em; }
+.dcc-carl .dcc-rest { display: flex; gap: 0.4rem; }
+.dcc-carl nav.dcc-tabs { display: flex; gap: 0.2rem; border-bottom: 2px solid var(--dcc-accent); }
+.dcc-carl nav.dcc-tabs a { padding: 0.25rem 0.6rem; font-weight: bold; border-radius: 4px 4px 0 0; }
+.dcc-carl nav.dcc-tabs a.active { background: var(--dcc-accent); color: #fff; }
+.dcc-carl .dcc-body { flex: 1; overflow-y: auto; padding-right: 0.25rem; }
+.dcc-carl .dcc-list { margin-bottom: 0.6rem; }
+.dcc-carl .dcc-list-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #999; }
+.dcc-carl .dcc-list-header h3 { margin: 0.2rem 0; border: none; }
+.dcc-carl ol.dcc-items { list-style: none; margin: 0; padding: 0; }
+.dcc-carl .dcc-item { display: flex; align-items: center; gap: 0.4rem; padding: 0.15rem 0; border-bottom: 1px dotted #bbb; }
+.dcc-carl .dcc-item-img { width: 28px; height: 28px; border: none; cursor: pointer; }
+.dcc-carl .dcc-item-name { flex: 2; font-weight: bold; cursor: pointer; }
+.dcc-carl .dcc-item-col { flex: 1; font-size: 0.85em; }
+.dcc-carl .dcc-rank { width: 3em; text-align: center; }
+.dcc-carl .dcc-ctls { display: flex; gap: 0.3rem; }
+.dcc-carl .dcc-ctl { cursor: pointer; opacity: 0.7; }
+.dcc-carl .dcc-ctl:hover, .dcc-carl .dcc-ctl.active { opacity: 1; color: var(--dcc-accent); }
+.dcc-carl .dcc-empty { font-style: italic; opacity: 0.6; }
+.dcc-carl .dcc-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 0.75rem; }
+.dcc-carl .dcc-fields label { display: flex; gap: 0.3rem; align-items: center; font-weight: bold; font-size: 0.85em; }
+.dcc-carl .dcc-fields label input[type=text], .dcc-carl .dcc-fields label select { flex: 1; }
+.dcc-carl .dcc-fields .wide { grid-column: 1 / -1; }
+.dcc-carl .dcc-upgrade { display: flex; gap: 0.3rem; align-items: center; padding: 0.15rem 0; }
+.dcc-carl .dcc-upgrade input[type=number] { width: 3em; }
+.dcc-carl .dcc-upgrade input[type=text] { width: 5em; }
+.dcc-carl .dcc-upgrade input.grow { flex: 1; width: auto; }
+.dcc-carl .dcc-source { font-size: 0.8em; font-style: italic; opacity: 0.7; }
+.dcc-carl prose-mirror { min-height: 120px; }
+
+/* Chat cards */
+.dcc-card { display: flex; flex-direction: column; gap: 0.2rem; }
+.dcc-card-title { font-weight: bold; font-size: 1.1em; border-bottom: 2px solid var(--dcc-accent); }
+.dcc-card-meta, .dcc-card-target { font-size: 0.85em; opacity: 0.85; }
+.dcc-card-dc { font-weight: bold; }
+.dcc-card-effect { font-style: italic; font-size: 0.9em; }
+.dcc-card-buttons { display: flex; flex-wrap: wrap; gap: 0.2rem; }
+.dcc-card-buttons button { flex: 1 1 45%; font-size: 0.85em; line-height: 1.6; }
+.dcc-degree { text-align: center; font-weight: bold; text-transform: uppercase; padding: 0.15rem; border-radius: 3px; color: #fff; }
+.dcc-degree.crit-success { background: linear-gradient(90deg, #b8860b, #f2b705); }
+.dcc-degree.amazing { background: #1b7f3b; }
+.dcc-degree.success { background: #2e8b57; }
+.dcc-degree.near-miss { background: #c68a00; }
+.dcc-degree.fail { background: #8b2e2e; }
+.dcc-degree.major-fail { background: #5a0f0f; }
+.dcc-degree.crit-fail { background: #000; }
+.dcc-roll-dialog .form-group { margin-bottom: 0.4rem; }
+
+/* Imported journal content */
+.journal-entry-page .dcc-statblock, .dcc-carl pre { white-space: pre-wrap; }

@@ -1,0 +1,322 @@
+{
+  "_id": "Hg6VUyITedf4eAGN",
+  "_key": "!actors!Hg6VUyITedf4eAGN",
+  "name": "Over City Elle (L2)",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Elle McGibbons.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Over City Elle (L2)",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "GcqpsgOn0TsL0U2g",
+      "_key": "!actors.items!Hg6VUyITedf4eAGN.GcqpsgOn0TsL0U2g",
+      "name": "Aiming",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.beHyf6fZbvABzPyU"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> used only alongside Ranged Attacks; only mark for Advancement when applied to such an Attack.</li>\n</ul>\n<p>Skilled at targeting vital body parts. When making a Ranged Attack, may add this Skill&#39;s Ranks to the Attack Skill Check if the Check is made with Disadvantage. On Success, add 1d4 to the damage.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 damage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +1d4 base damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186",
+        "category": "passive",
+        "stat": "int",
+        "rank": 5,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "used only alongside Ranged Attacks; only mark for Advancement when applied to such an Attack.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "CbNFhZMev5jmtBpm",
+      "_key": "!actors.items!Hg6VUyITedf4eAGN.CbNFhZMev5jmtBpm",
+      "name": "Dodge",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.kaq3Kx4RbNxI3FhB"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.</li>\n</ul>\n<p>Grants a +1 Evade Buff.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action</li>\n<li>Rank 10: +2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks</li>\n<li>Rank 15: +2 Evade Buff; may perform the Evade Action without spending an Action in combat</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.Bc3rpB4Pc7eemPD4]{Artist Alley Mogul}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192",
+        "category": "passive",
+        "stat": "int",
+        "rank": 3,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "+1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "+2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "+2 Evade Buff; may perform the Evade Action without spending an Action in combat"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "tnjFJCvFkQdP0xhW",
+      "_key": "!actors.items!Hg6VUyITedf4eAGN.tnjFJCvFkQdP0xhW",
+      "name": "Double Tap",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10002,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.diHHev4tM4h3UcBd"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> must declare a Double Tap at the start of the combat round, before Mob Actions are determined; all Actions that round must Attack a single target with the same weapon/Spell. Mark for Advancement on any Amazing Success+ while using it.</li>\n</ul>\n<p>If the first Attack is an Amazing Success+, the second Attack (if it hits) upgrades to a Critical Hit.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: roll the first Attack with Advantage</li>\n<li>Rank 10: if the first Attack is a Standard Success+, the second Attack (if it hits) upgrades to a Critical Hit</li>\n<li>Rank 15: roll the second Attack with Advantage; if the second Attack is (or upgrades to) a Critical Hit, deal x3 damage instead of x2</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192",
+        "category": "passive",
+        "stat": "int",
+        "rank": 2,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "must declare a Double Tap at the start of the combat round, before Mob Actions are determined; all Actions that round must Attack a single target with the same weapon/Spell. Mark for Advancement on any Amazing Success+ while using it.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "roll the first Attack with Advantage"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "if the first Attack is a Standard Success+, the second Attack (if it hits) upgrades to a Critical Hit"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "roll the second Attack with Advantage; if the second Attack is (or upgrades to) a Critical Hit, deal x3 damage instead of x2"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "o9hNX8yASFSVaf5k",
+      "_key": "!actors.items!Hg6VUyITedf4eAGN.o9hNX8yASFSVaf5k",
+      "name": "Shield",
+      "img": "icons/svg/daze.svg",
+      "folder": null,
+      "sort": 10003,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.spells.Item.1Wi1qeTsX9vg6aGS"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "spell",
+      "system": {
+        "description": "<p><em>&quot;Enjoy the illusion of safety.&quot;</em></p>\n<p><strong>Type:</strong> Interrupt, Passive\n<strong>Mana Cost:</strong> 8\n<strong>Range:</strong> Self\n<strong>Duration:</strong> 5 minutes</p>\n<p>You are surrounded by a translucent force field that moves with you and reduces non-magic damage you take. The Shield has 2 Health Bar slots, each with your Con Mod. When you take damage, reduce these Health Bar slots first. The Spell ends early if the shield loses all its Health Bar slots. You can&#39;t heal a Shield.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: The Shield has 5 Health Bar slots.</li>\n<li>Rank 10: The Shield has 10 Health Bar slots.</li>\n<li>Rank 15: The Shield has 15 Health Bar slots.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.6lgsghLFnlr1LBhJ]{Shield Block}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.213</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.213",
+        "spellType": "Interrupt, Passive",
+        "stat": "int",
+        "rank": 5,
+        "manaCost": 8,
+        "range": "Self",
+        "duration": "5 minutes",
+        "cooldown": "",
+        "limitations": "",
+        "isAttack": false,
+        "damage": "",
+        "damageType": "",
+        "area": "",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "The Shield has 5 Health Bar slots."
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "The Shield has 10 Health Bar slots."
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "The Shield has 15 Health Bar slots."
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 2,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 12,
+      "max": 12
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Aiming 5, Dodge 3, Double Tap 2, Frost Scar Spell 10, Ice Blast Spell 7, Shield 5",
+    "keyItems": "+1 DR Corset, Gold Standard Healing Potion",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.51",
+    "details": {
+      "biography": "<p>A Meadow Lark resident; a foul-mouthed firecracker with no filter, which only got more pronounced after her Third Floor Race/Class transformation. Hard-drinking, fiercely loyal, routinely partners with Carl and Donut. Quote: &quot;Whose dick do I gotta suck to get another drink?&quot;</p>\n<h2>Stat Blocks (Appendix 2, p.644)</h2>\n<p>Race: Frost Maiden. Class: Blizzardmancer.</p>\n<h3>Over City Elle (Level 2)</h3>\n<p>Surprise 14+F, Evade 13+F, Move 20+S, DR 1\nStr 2 (+1), Int 12 (+4), Con 3 (+2), Dex 9 (+3), Cha 8 (+3)\nKey Skills: Aiming 5, Dodge 3, Double Tap 2, Frost Scar Spell 10, Ice Blast Spell 7, Shield 5\nKey Items: +1 DR Corset, Gold Standard Healing Potion</p>\n<h3>Iron Tangle Elle (Level 13)</h3>\n<p>Surprise 15+F, Evade 13+F, Move 20+S, DR 2\nStr 5 (+2), Int 22 (+5), Con 6 (+3), Dex 13 (+4), Cha 12 (+4)\nKey Skills: Aiming 5, Dodge 5, Double Tap 2, Frost Scar Spell 10, Ice Blast Spell 10, Shield 8\nKey Items: +1 DR Corset, +1 DR Ballet Slippers, Gold Standard Healing Potion</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.51</em></p>",
+      "notes": "<p><strong>Key Items:</strong> +1 DR Corset, Gold Standard Healing Potion</p>"
+    }
+  }
+}

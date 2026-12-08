@@ -1,0 +1,38 @@
+{
+  "_id": "fE1lcwvvsBCN6Pqd",
+  "_key": "!items!fE1lcwvvsBCN6Pqd",
+  "name": "Pterolykos",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Pterolykos.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>A humanoid wolf with resplendent multi-hued feathery wings, venerated as an icon of strength, versatility, and beauty. Poor eyesight but an extraordinary sense of smell for tracking prey across miles. Incapable of hiding emotion, which makes deception nearly impossible. Ideal for any Bard-based or magic-using Class.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+4 Charisma</li>\n<li>+2 Dexterity</li>\n<li>+3 Bite, Performance, and Tracking Skills</li>\n<li>+1 Diplomacy Skill</li>\n<li>Wings capable of flight for up to 50 seconds per scene</li>\n<li>Disadvantage on all Checks to conceal emotion or presence (such as Deception and Stealth)</li>\n<li>+1 Popularity on a Critical Hit on a Charisma Skill Check</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.j18WbOVjL1bpEC1H]{Skyfowl}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.142-143</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.142-143",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+4 Charisma",
+      "+2 Dexterity",
+      "+3 Bite, Performance, and Tracking Skills",
+      "+1 Diplomacy Skill",
+      "Wings capable of flight for up to 50 seconds per scene",
+      "Disadvantage on all Checks to conceal emotion or presence (such as Deception and Stealth)",
+      "+1 Popularity on a Critical Hit on a Charisma Skill Check"
+    ]
+  }
+}

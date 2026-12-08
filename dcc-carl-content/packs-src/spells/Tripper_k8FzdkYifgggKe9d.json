@@ -1,0 +1,56 @@
+{
+  "_id": "k8FzdkYifgggKe9d",
+  "_key": "!items!k8FzdkYifgggKe9d",
+  "name": "Tripper",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Tripper.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Let&#39;s see if they know we&#39;re coming.&quot;</em></p>\n<p><strong>Type:</strong> Passive, Area of Effect\n<strong>Mana Cost:</strong> None\n<strong>Range:</strong> 30ft Burst radius\n<strong>Limitations:</strong> Does not detonate traps with very specific triggers. Must be imbued onto something you are wearing.\n<strong>Cooldown:</strong> 5 hours</p>\n<p>With a snap of your fingers, every movement, heat, and weight-triggered trap in the area &quot;goes off.&quot; Blades swing, bombs blow, and creatures are released.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +Intelligence Burst radius.</li>\n<li>Rank 10: +Intelligence Burst radius.</li>\n<li>Rank 15: +Intelligence Burst radius, and all damage taken is considered Splash (half damage).</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.njxJCQ8dgMCwpXV4]{Find Trap}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.yIyRLX4p7EfUoVz8]{Trap Engineer}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215",
+    "spellType": "Passive, Area of Effect",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 0,
+    "range": "30ft Burst radius",
+    "duration": "",
+    "cooldown": "5 hours",
+    "limitations": "Does not detonate traps with very specific triggers. Must be imbued onto something you are wearing.",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "+Intelligence Burst radius."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "+Intelligence Burst radius."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+Intelligence Burst radius, and all damage taken is considered Splash (half damage)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "0yTMUtn6XRCyIcvo",
+  "_key": "!items!0yTMUtn6XRCyIcvo",
+  "name": "Performance",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Performance.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<p>Acting, dancing, playing an instrument, singing, slam poetry -- electrifying an audience. Choose a starting performance specialty (comedy, guitar, screamo, poetry, etc.). Unopposed Skill Check (add a rival performer&#39;s Cha to the Difficulty if competing); on Success, the audience is entertained.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: choose an additional performance specialty</li>\n<li>Rank 10: choose an additional specialty; after 1+ hour coaching someone in a specialty, they can attempt an unskilled Performance Check without Disadvantage</li>\n<li>Rank 15: choose an additional specialty; can mimic someone else&#39;s performance after experiencing it once</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.I2MNOexxmMK2IElq]{Boring Ol' Bard}, @UUID[Compendium.dcc-carl-content.classes.Item.ZGgVseKiOX5QuYGd]{Prizefighter}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.198</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.198",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "choose an additional performance specialty"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "choose an additional specialty; after 1+ hour coaching someone in a specialty, they can attempt an unskilled Performance Check without Disadvantage"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "choose an additional specialty; can mimic someone else's performance after experiencing it once"
+      }
+    ]
+  }
+}

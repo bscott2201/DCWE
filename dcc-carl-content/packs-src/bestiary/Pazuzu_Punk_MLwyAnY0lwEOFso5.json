@@ -1,0 +1,197 @@
+{
+  "_id": "MLwyAnY0lwEOFso5",
+  "_key": "!actors!MLwyAnY0lwEOFso5",
+  "name": "Pazuzu Punk",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Pazuzu Punk.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Pazuzu Punk",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "cs4y3qviD1SRQhf5",
+      "_key": "!actors.items!MLwyAnY0lwEOFso5.cs4y3qviD1SRQhf5",
+      "name": "Guitar Smash",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.542",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "LRP7f5yxCEvXYQB9",
+      "_key": "!actors.items!MLwyAnY0lwEOFso5.LRP7f5yxCEvXYQB9",
+      "name": "Molotov Cocktail",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6 Fire, 25ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.542",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6",
+        "damageType": "fire",
+        "range": "25ft range",
+        "area": "10ft Blast radius",
+        "effect": "Any hit crawler gains the Burned Debuff."
+      }
+    },
+    {
+      "_id": "XMZt5n6q6bpXewyd",
+      "_key": "!actors.items!MLwyAnY0lwEOFso5.XMZt5n6q6bpXewyd",
+      "name": "Tail Strike",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.542",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 52,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 40,
+    "tier": "L40",
+    "size": 5,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 8,
+      "max": 8
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.542",
+    "details": {
+      "biography": "<p>Half-Human, half-scorpion &quot;scorpitaur&quot; beings created by Tiamat as foot soldiers -- pony-sized scorpion bodies with a Human upper torso, head, and arms. Former rule-following Tiamat loyalists who discovered punk rock (Black Flag, Dead Kennedys, Crass) and now spend their time publishing anti-authoritarian zines, piercing themselves, and rebelling against Girtablullu&#39;s regime, led publicly by @UUID[Compendium.dcc-carl-content.bestiary.Actor.0lcVq2usUKX3pWhs]{Riot}. Technically all NPCs, not automatically hostile, though many become hostile.</p>\n<pre><code>Pazuzu Punk\nNPC; Large (5), Humanoid\n\nLevel: 40    Surprise: 13+F    Evade: 15+F    Move: 30+S    DR: 5\nStr: 35 (+5)   Int: 8 (+3)   Con: 52 (+6)   Dex: 22 (+5)   Cha: 8 (+3)\n\nGuitar Smash: 15+F to hit, 5d8+5 Bludgeoning, 5ft range\nMolotov Cocktail: 14+F to hit, 3d6 Fire, 25ft range, 10ft Blast radius\n  Any hit crawler gains the Burned Debuff.\nTail Strike: 15+F to hit, 4d6+5 Piercing, 10ft range\n  Any hit crawler gains the Poisoned Debuff.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.542</em></p>",
+      "notes": ""
+    }
+  }
+}

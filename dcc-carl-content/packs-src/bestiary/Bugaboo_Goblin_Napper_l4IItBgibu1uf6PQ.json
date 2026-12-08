@@ -1,0 +1,166 @@
+{
+  "_id": "l4IItBgibu1uf6PQ",
+  "_key": "!actors!l4IItBgibu1uf6PQ",
+  "name": "Bugaboo Goblin-Napper",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Bugaboo Goblin-Napper.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bugaboo Goblin-Napper",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "LGzScci7I9iMi2ri",
+      "_key": "!actors.items!l4IItBgibu1uf6PQ.LGzScci7I9iMi2ri",
+      "name": "Cudgel",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+3 Bludgeoning, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d6+3",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "AoWMiDwKewRigVx8",
+      "_key": "!actors.items!l4IItBgibu1uf6PQ.AoWMiDwKewRigVx8",
+      "name": "Net",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d8+3 Bludgeoning, 20ft range, 10ft Blast radius. Any hit crawler gains the Held Debuff until the end of the round.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "1d8+3",
+        "damageType": "bludgeoning",
+        "range": "20ft range",
+        "area": "10ft Blast radius",
+        "effect": "Any hit crawler gains the Held Debuff until the end of the round."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 6,
+    "tier": "6",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 2,
+    "health": {
+      "value": 6,
+      "max": 6
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128",
+    "details": {
+      "biography": "<p>The lowest-ranking members of @UUID[Compendium.dcc-carl-content.bestiary.Actor.5hjSwRpHTmZIidTy]{Stiggy}&#39;s organ-harvesting operation (see the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.xqZpHa2jpgCP0TzZ#passive-aggressive-perception]{Quest: Passive (Aggressive) Perception}). Work in pairs, roaming with oversized nets, man-catchers, and cudgels to entangle and stun Goblins before hauling them to the harvesting pens. Avoid fair fights entirely -- stalk for hours, strike only with overwhelming advantage, and scatter at the first sign of a losing fight.</p>\n<h2>Stat Block</h2>\n<p><strong>Bugaboo Goblin-Napper</strong> -- Mob; Medium (4), Humanoid</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>6</td>\n<td>12+F</td>\n<td>13+F</td>\n<td>30+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>6 (+3)</td>\n<td>3 (+2)</td>\n<td>7 (+3)</td>\n<td>6 (+3)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Cudgel:</strong> 13+F to hit, 2d6+3 Bludgeoning, 5ft range.\n<strong>Net:</strong> 14+F to hit, 1d8+3 Bludgeoning, 20ft range, 10ft Blast radius. Any hit crawler gains the Held Debuff until the end of the round.</p>\n<p><strong>Notes:</strong> <em>Cautious</em> -- travels in pairs and won&#39;t engage crawlers directly; retreats to find reinforcements if Surprised or if a member is killed.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.vaTzX3OIcehvCSwm]{Bugaboo Socket-Picker}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.UfZwcRBkVv1M1QUX]{Screye Drone}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.n10U2UQSm9sESf3s]{Blind Goblin Survivor}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.bvgrQnbdlTNBqXfZ]{Melon Baller Marvin}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.5hjSwRpHTmZIidTy]{Stiggy}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.128</em></p>",
+      "notes": ""
+    }
+  }
+}

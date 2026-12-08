@@ -1,0 +1,38 @@
+{
+  "_id": "4I1MTnex8pUMOQTh",
+  "_key": "!items!4I1MTnex8pUMOQTh",
+  "name": "Harii",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Harii.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Barbarian, Rogue</p>\n<p>A lean, all-black-clad killing machine who leans into stealth to terrorize enemies at night, cultivating a ghostly, demonic-spirit reputation.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+1 Strength, Dexterity, and Intelligence</li>\n<li>+4 Ambush and Stealth Skills</li>\n<li>+2 in one Weapon Skill of choice</li>\n<li><strong>Rage (Benefit):</strong> melee attacks deal +1 damage for each Health Bar slot lost</li>\n<li>+1 DR Buff</li>\n<li>Can see in total darkness</li>\n<li>Access to the Desperado Club</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.bWBOrbQjX79oxmWR]{Boring Ol' Barbarian}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146-147</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146-147",
+    "classType": "Barbarian, Rogue",
+    "bonuses": [
+      "+1 Strength, Dexterity, and Intelligence",
+      "+4 Ambush and Stealth Skills",
+      "+2 in one Weapon Skill of choice",
+      "Rage (Benefit): melee attacks deal +1 damage for each Health Bar slot lost",
+      "+1 DR Buff",
+      "Can see in total darkness",
+      "Access to the Desperado Club",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

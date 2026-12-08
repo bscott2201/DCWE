@@ -1,0 +1,103 @@
+{
+  "_id": "c0FFG8jY7d3vpkY0",
+  "_key": "!actors!c0FFG8jY7d3vpkY0",
+  "name": "Trash Prophet",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Trash Prophet.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Trash Prophet",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 40,
+    "tier": "L40",
+    "size": 4,
+    "creatureType": "NPC (Non-Combatant, City Elf)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.516-518",
+    "details": {
+      "biography": "<p>&quot;City Elf Herald of Change.&quot; Level 40. Non-Combatant NPC. A City Elf wrapped in tattered rags and newsprint, blinded by the nuke blast he believes destroyed New York; the epiphany reshaped him into the self-proclaimed true prophet of the Atomic Grail, seeking to lead the masses out of the subways. Wears a ghillie suit of rags/newspaper to hide from Mobs. Occasionally stutters nonsense or screams in existential terror before resetting to his preaching role. Captured by either the @UUID[Compendium.dcc-carl-content.bestiary.Actor.jvrRcGw3ArVXCRFm]{Lobes} or @UUID[Compendium.dcc-carl-content.bestiary.Actor.moOQIK3qnrwFFJt0]{Gristle Gang} at the start of the Quest; explains the Quest chain (find the Atomic Grail, find the Prez, make the Prez drink from it) and directs crawlers toward the Blessed Cassette Tape and Fever Station/Chapel Perilous.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.516-518</em></p>",
+      "notes": ""
+    }
+  }
+}

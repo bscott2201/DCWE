@@ -1,0 +1,197 @@
+{
+  "_id": "kGarqCLGmcnQzbjz",
+  "_key": "!actors!kGarqCLGmcnQzbjz",
+  "name": "Aurion",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Aurion.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Aurion",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "NjJsNUxb2iIJIzwQ",
+      "_key": "!actors.items!kGarqCLGmcnQzbjz.NjJsNUxb2iIJIzwQ",
+      "name": "Mind Dirge Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 20ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.633-634",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "",
+        "area": "20ft Burst radius",
+        "effect": "Any hit crawler gains the Angry Debuff: must save at least one action to attack their nearest ally this round; after doing so, gains the Insight Buff: +2 to hit against Aurion (stackable)."
+      }
+    },
+    {
+      "_id": "FhHc9h8XwBukYNhu",
+      "_key": "!actors.items!kGarqCLGmcnQzbjz.FhHc9h8XwBukYNhu",
+      "name": "Ride the Lightning Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d8+6 Electric, 200ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.633-634",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d8+6",
+        "damageType": "electric",
+        "range": "",
+        "area": "200ft Line",
+        "effect": "Aurion can Move 200ft along with this attack; never uses it more than once per round."
+      }
+    },
+    {
+      "_id": "PFwKH4Uxr4dDzHa2",
+      "_key": "!actors.items!kGarqCLGmcnQzbjz.PFwKH4Uxr4dDzHa2",
+      "name": "Talon",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>7d10+6 Slashing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.633-634",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "7d10+6",
+        "damageType": "slashing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      }
+    },
+    "level": 75,
+    "tier": "L75 Neighborhood Boss",
+    "size": 7,
+    "creatureType": "Beast",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "40+S",
+    "dr": 8,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 50,
+      "max": 50
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.633-634",
+    "details": {
+      "biography": "<p>&quot;Quarrel Hawk Sovereign.&quot; Level 75 Neighborhood Boss of the Toxic Positivity Protocol Quest, hidden atop the tallest tower of Whisper&#39;s castle behind an absurd illusion (a shallow sea of rubber ducks, floating balloons, and an untouched party cake beneath a &quot;CONGRATULATIONS!!!&quot; banner -- until the ducks turn and announce &quot;We can fix you&quot; in unison). The true root of the conflict between Whisper and The Bleak: a psionic manipulator who has been stoking tensions between the factions for the chaos, growing stronger with every escalation. Blue-and-yellow plumage streaked red with the blood of his own talons; dives at 100+ mph.</p>\n<p>Feeds on conflict -- his Mind Dirge forces a crawler to attack their nearest ally, though the forced attacker gains a stacking +2 Insight Buff against Aurion afterward. Destroying the illusory rubber ducks (Evade 16, 0 DR) with Area of Effect Spells strips his DR (1 point per 25 damage dealt to the ducks) and marks the crawlers responsible for extra attacks next round.</p>\n<p>Clues: mobility and ranged weapons help against a flying Boss; being forced to attack an ally isn&#39;t all bad (see the Insight Buff); destroying enough rubber ducks helps.</p>\n<pre><code>Aurion\nNeighborhood Boss; Colossal (7), Beast\n\nLevel: 75    Surprise: 16+F    Evade: 16+F    Move: 40+S    DR: 8\nStr: 50 (+6)   Int: 50 (+6)   Con: 50 (+6)   Dex: 50 (+6)   Cha: 50 (+6)\n\nMind Dirge Spell: 16+F to hit, No damage, 20ft Burst radius\n  Any hit crawler gains the Angry Debuff: must save at least one action to attack their nearest ally this round; after doing so, gains the Insight Buff: +2 to hit against Aurion (stackable).\nRide the Lightning Spell: 16+F to hit, 6d8+6 Electric, 200ft Line\n  Aurion can Move 200ft along with this attack; never uses it more than once per round.\nTalon: 16+F to hit, 7d10+6 Slashing, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\n\nNotes:\nFlight -- Can move through the air as though on the ground.\nDucky Destruction -- Every point of AoE Spell damage dealt to the sea of rubber ducks (Evade 16, 0 DR) destroys one duck. For every 25 damage dealt this way, Aurion loses 1 DR for the rest of the fight and targets the responsible crawlers with at least 2 attacks the following round.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.633-634</em></p>",
+      "notes": ""
+    }
+  }
+}

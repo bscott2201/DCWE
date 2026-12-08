@@ -1,0 +1,228 @@
+{
+  "_id": "uJnIpgjfoIW6gEyR",
+  "_key": "!actors!uJnIpgjfoIW6gEyR",
+  "name": "Snow Shifter",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Snow Shifter.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Snow Shifter",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "qcfGVNL53QJpmDgL",
+      "_key": "!actors.items!uJnIpgjfoIW6gEyR.qcfGVNL53QJpmDgL",
+      "name": "Snake Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>7d10+6 Ice, 10ft range (snake form only)</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "7d10+6",
+        "damageType": "ice",
+        "range": "10ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "rJIVI9vE4f9UdWDf",
+      "_key": "!actors.items!uJnIpgjfoIW6gEyR.rJIVI9vE4f9UdWDf",
+      "name": "Snowman Crush",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d8+6 Ice, 10ft range (snowman form only)</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d8+6",
+        "damageType": "ice",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Take Down Debuff."
+      }
+    },
+    {
+      "_id": "kPNLKF0mXOhtSsvI",
+      "_key": "!actors.items!uJnIpgjfoIW6gEyR.kPNLKF0mXOhtSsvI",
+      "name": "Snowburst",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+6 Ice, 30ft Burst (avalanche form only)</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d6+6",
+        "damageType": "ice",
+        "range": "",
+        "area": "30ft Burst (avalanche form only)",
+        "effect": "For every 2 HB slots lost, the crawler gains a stack of the Freezing to Death Debuff (stackable): 1d6+F Ice at the end of each round of combat."
+      }
+    },
+    {
+      "_id": "CfNQpRJuyzQjvRp1",
+      "_key": "!actors.items!uJnIpgjfoIW6gEyR.CfNQpRJuyzQjvRp1",
+      "name": "Blizzard Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+6 Ice, 30ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+6",
+        "damageType": "ice",
+        "range": "30ft range",
+        "area": "10ft Blast radius",
+        "effect": "Any crawler who loses 3+ HB slots to this attack gains the Paralyzed Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 80,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 60,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 80,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 85,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 62,
+    "tier": "L62 Neighborhood Boss",
+    "size": 6,
+    "creatureType": "Shapeshifter",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 60,
+      "max": 60
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612",
+    "details": {
+      "biography": "<p>&quot;Shape-Changing Terror of the Tundra.&quot; Level 62 Neighborhood Boss of Tundra Rumble, found in the hold of a buried old icebreaker ship in the Snow Fields (locatable only with two of: Ackler&#39;s map, Griselda&#39;s rumor, or Braen&#39;s coordinates). Sentient snow that turned on the region&#39;s three factions (Dirigible Gnomes, Skyfowl, Frost Maidens) long ago, forcing them into an uneasy truce against it. Fights in three forms: snake (opening), snowman (at 50% HB, gains +5 DR), and living avalanche (at 20% HB, Resistance to all damage types but 0 DR). Immune to all Spell/magic damage (including fire magic) at every stage, but weak to Piercing weapons and non-Spell Fire.</p>\n<p>Clues: fully immune to Spell damage; easier to hit right as it shifts into a solid form (-2 Evade that round); Piercing and non-Spell Fire deal double damage.</p>\n<pre><code>Snow Shifter\nNeighborhood Boss; Huge (6), Shapeshifter\n\nLevel: 62    Surprise: 16+F    Evade: 16+F    Move: 30+S    DR: 5\nStr: 80 (+6)   Int: 60 (+6)   Con: 80 (+6)   Dex: 85 (+6)   Cha: 30 (+5)\n\nSnake Bite: 16+F to hit, 7d10+6 Ice, 10ft range (snake form only)\nSnowman Crush: 16+F to hit, 6d8+6 Ice, 10ft range (snowman form only)\n  On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.\nSnowburst: 16+F to hit, 5d6+6 Ice, 30ft Burst (avalanche form only)\n  For every 2 HB slots lost, the crawler gains a stack of the Freezing to Death Debuff (stackable): 1d6+F Ice at the end of each round of combat.\nBlizzard Spell: 15+F to hit, 5d6+6 Ice, 30ft range, 10ft Blast radius\n  Any crawler who loses 3+ HB slots to this attack gains the Paralyzed Debuff.\n\nNotes:\nHot Poker Vulnerability -- Piercing and non-Spell Fire attacks deal x2 damage.\nNot So Shifty -- Takes a -2 Evade penalty the round it changes form.\nSnowman Form -- At 50% HB, becomes a snowman with a hard shell, gaining +5 DR.\nAvalanche Form -- At 20% HB, becomes a living avalanche: Resistance to ALL damage types, 0 DR (still Immune to Spell damage).\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611-612</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "ZmMbJYtGpbddXtXc",
+  "_key": "!items!ZmMbJYtGpbddXtXc",
+  "name": "Spellbinder",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Spellbinder.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Bard</p>\n<p>A master weaver of fantastical tales whose storytelling demands the rapt attention of everyone present -- even mid-battle.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Charisma and Intelligence</li>\n<li>+2 Good First Impression, Lore, and Performance Skills</li>\n<li>+2 in Hot Stuff Aura and Panty Dropper Spells</li>\n<li>Adds Cha Mod a second time on a Charisma Skill Check made during a potentially hostile situation</li>\n<li>Access to the Spellbook of the Floor club (&quot;Favored: Bard&quot; Spells only)</li>\n<li>Once per day, may draw the attention of everyone on the battlefield for a round, preventing them from attacking (party members, Mobs, and minions included, but not Bosses)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.I2MNOexxmMK2IElq]{Boring Ol' Bard}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.149</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.149",
+    "classType": "Bard",
+    "bonuses": [
+      "+2 Charisma and Intelligence",
+      "+2 Good First Impression, Lore, and Performance Skills",
+      "+2 in Hot Stuff Aura and Panty Dropper Spells",
+      "Adds Cha Mod a second time on a Charisma Skill Check made during a potentially hostile situation",
+      "Access to the Spellbook of the Floor club (\"Favored: Bard\" Spells only)",
+      "Once per day, may draw the attention of everyone on the battlefield for a round, preventing them from attacking (party members, Mobs, and minions included, but not Bosses)"
+    ]
+  }
+}

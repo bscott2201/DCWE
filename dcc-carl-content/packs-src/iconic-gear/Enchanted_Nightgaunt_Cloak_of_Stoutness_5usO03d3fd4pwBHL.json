@@ -1,0 +1,29 @@
+{
+  "_id": "5usO03d3fd4pwBHL",
+  "_key": "!items!5usO03d3fd4pwBHL",
+  "name": "Enchanted Nightgaunt Cloak of Stoutness",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Accessory or Torso. A black hooded cloak resembling a demon&#39;s leathery bat wing with finger-bone ribs; hood has ears when up.</p>\n<ul>\n<li>+4 Constitution</li>\n<li>Resistance to Poison and Ice damage</li>\n<li>Adds Anti-Piercing to all worn armor</li>\n<li>Warning: a Nightgaunt won&#39;t be happy to see you wearing this.</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "torso",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

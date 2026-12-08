@@ -1,0 +1,38 @@
+{
+  "_id": "hNfqh2drYwmo2G8v",
+  "_key": "!items!hNfqh2drYwmo2G8v",
+  "name": "Rat Hooligan",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Rat Hooligan.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Rat-Kin survivors who&#39;ve surged out of their warrens to resist wholesale slaughter of their species -- one of the more common early-floor Mob species, now also a playable Race. Every Rat Hooligan crawler is one of hundreds of siblings across the dungeon&#39;s floors. Ideal Rogues and capable magic-users.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Petite (3)</li>\n<li>+2 Dexterity</li>\n<li>+1 Constitution</li>\n<li>+2 Escape Plan and Stealth Skills</li>\n<li>+1 Bite and Survival Skills</li>\n<li>Advantage on Checks to resist hunger and thirst</li>\n<li>Can converse with common house rats to gather minimal information while in buildings</li>\n<li>May add Dex Mod to Bite damage instead of Str</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.2oMuo28h2ErxP07E]{Sasquatch}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.139</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.139",
+    "size": "Petite (3)",
+    "bonuses": [
+      "Size: Petite (3)",
+      "+2 Dexterity",
+      "+1 Constitution",
+      "+2 Escape Plan and Stealth Skills",
+      "+1 Bite and Survival Skills",
+      "Advantage on Checks to resist hunger and thirst",
+      "Can converse with common house rats to gather minimal information while in buildings",
+      "May add Dex Mod to Bite damage instead of Str"
+    ]
+  }
+}

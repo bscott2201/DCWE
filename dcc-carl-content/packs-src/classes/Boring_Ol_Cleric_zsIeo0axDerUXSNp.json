@@ -1,0 +1,39 @@
+{
+  "_id": "zsIeo0axDerUXSNp",
+  "_key": "!items!zsIeo0axDerUXSNp",
+  "name": "Boring Ol' Cleric",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Boring Ol' Cleric.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Cleric</p>\n<p>Serves a god and leads its followers, whether out of loyalty, fear, or hope of reward. Can leave a crawler dirt-poor or flush with a private jet, depending how the god feels that week.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+4 Charisma</li>\n<li>+3 Intelligence</li>\n<li>+2 in a Weapon Skill of choice</li>\n<li>+3 Religion Skill</li>\n<li>+2 Heal Others, Shield, and Turn Undead Spells</li>\n<li>Access to the Spell Book of the Level club (&quot;Favored: Cleric&quot; Spells only)</li>\n<li>Access to Club Vanquisher</li>\n<li>Must worship a deity (see @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.iEhJcr3vHVSFHfU4]{Deities & Worship})</li>\n<li>Cannot choose a Cleric-type Class with access to the Desperado Club</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.O4f4Bb8PO0SnirGs]{Santero}, @UUID[Compendium.dcc-carl-content.classes.Item.weeN5h2l1xPji17I]{Boring Ol' Paladin}, Classes</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150",
+    "classType": "Cleric",
+    "bonuses": [
+      "+4 Charisma",
+      "+3 Intelligence",
+      "+2 in a Weapon Skill of choice",
+      "+3 Religion Skill",
+      "+2 Heal Others, Shield, and Turn Undead Spells",
+      "Access to the Spell Book of the Level club (\"Favored: Cleric\" Spells only)",
+      "Access to Club Vanquisher",
+      "Must worship a deity (see Deities & Worship)",
+      "Cannot choose a Cleric-type Class with access to the Desperado Club"
+    ]
+  }
+}

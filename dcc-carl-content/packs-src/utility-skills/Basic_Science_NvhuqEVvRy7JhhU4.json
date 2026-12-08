@@ -1,0 +1,54 @@
+{
+  "_id": "NvhuqEVvRy7JhhU4",
+  "_key": "!items!NvhuqEVvRy7JhhU4",
+  "name": "Basic Science",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Basic Science.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Understanding of basic scientific principles and natural laws. Experiments take 2 hours. Unopposed Skill Check; on Success, learn or confirm something.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: experiments take 1 hour</li>\n<li>Rank 10: choose a specialty (physics, biology, chemistry, Earth science, etc.); Advantage when dealing with that specialty</li>\n<li>Rank 15: experiments take 30 minutes</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "experiments take 1 hour"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "choose a specialty (physics, biology, chemistry, Earth science, etc.); Advantage when dealing with that specialty"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "experiments take 30 minutes"
+      }
+    ]
+  }
+}

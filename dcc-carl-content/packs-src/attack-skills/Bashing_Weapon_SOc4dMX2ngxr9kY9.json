@@ -1,0 +1,17 @@
+{
+  "_id": "SOc4dMX2ngxr9kY9",
+  "_key": "!folders!SOc4dMX2ngxr9kY9",
+  "name": "Bashing Weapon",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

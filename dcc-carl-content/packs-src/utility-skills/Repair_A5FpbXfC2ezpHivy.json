@@ -1,0 +1,54 @@
+{
+  "_id": "A5FpbXfC2ezpHivy",
+  "_key": "!items!A5FpbXfC2ezpHivy",
+  "name": "Repair",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Repair.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p><strong>Limitations:</strong> For basic repairs to items with no moving parts, magical or not.</p>\n<p>After spending 2 hours, you can repair most simple items that are broken or damaged but not destroyed. Make an Unopposed Skill Check.</p>\n<p>On Success, you repair the item.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You can make repairs to things with moving parts.</li>\n<li>Rank 10: You can make repairs in 1 hour.</li>\n<li>Rank 15: You can rebuild a destroyed item.</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.199</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.199",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "For basic repairs to items with no moving parts, magical or not.",
+    "group": "crafting",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You can make repairs to things with moving parts."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You can make repairs in 1 hour."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "You can rebuild a destroyed item."
+      }
+    ]
+  }
+}

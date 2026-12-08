@@ -1,0 +1,91 @@
+{
+  "_id": "tVhIDYYeHkYmT888",
+  "_key": "!journal!tVhIDYYeHkYmT888",
+  "name": "Bestiary (Index)",
+  "pages": [
+    {
+      "_id": "WWlqn6wXBqyyjNCI",
+      "_key": "!journal.pages!tVhIDYYeHkYmT888.WWlqn6wXBqyyjNCI",
+      "name": "Monsters (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>One note per monster, duplicated from <code>Templates/Monster-Template.md</code>. <code>type: monster</code> in frontmatter, <code>tier:</code> set to your system&#39;s CR-equivalent, <code>source:</code> cites the book and page.</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "02-Bestiary/Monsters/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    },
+    {
+      "_id": "P4CJrpOtFogDO0Jx",
+      "_key": "!journal.pages!tVhIDYYeHkYmT888.P4CJrpOtFogDO0Jx",
+      "name": "Monster Templates by Tier",
+      "type": "text",
+      "sort": 2000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Reusable stat-block scaffolding by tier/CR band, so new monsters can be built fast and stay balanced against the existing bestiary.</p>\n<blockquote>\n<p>Auto-populated by <code>ttrpg-content-ingestor</code> once enough monsters exist to derive the pattern.</p>\n</blockquote>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "02-Bestiary/Monster-Templates.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 6000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

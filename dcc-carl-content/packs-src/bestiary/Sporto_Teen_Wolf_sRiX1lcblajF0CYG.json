@@ -1,0 +1,197 @@
+{
+  "_id": "sRiX1lcblajF0CYG",
+  "_key": "!actors!sRiX1lcblajF0CYG",
+  "name": "Sporto Teen Wolf",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Sporto Teen Wolf.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Sporto Teen Wolf",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "U5A4nF9ZfpL1F0N6",
+      "_key": "!actors.items!sRiX1lcblajF0CYG.U5A4nF9ZfpL1F0N6",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d4+4 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.385 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d4+4",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "(Secret!) On an Evade Major Fail or worse, the crawler gains the Lycanthropy Debuff: The crawler turns into a Sporto Teen Wolf the following night. The Debuff is removed if the crawler has the Dying Debuff."
+      }
+    },
+    {
+      "_id": "MZdxivapXFzqD0kT",
+      "_key": "!actors.items!sRiX1lcblajF0CYG.MZdxivapXFzqD0kT",
+      "name": "Stick",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.385 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+4",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Take Down Debuff."
+      }
+    },
+    {
+      "_id": "bygh1AmRirL6luvk",
+      "_key": "!actors.items!sRiX1lcblajF0CYG.bygh1AmRirL6luvk",
+      "name": "Wedgie",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.385 (Chapter 7: Hate High)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+4",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains The Taint Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 19,
+    "tier": "19",
+    "size": 4,
+    "creatureType": "Mob (Beastly, Lycanthrope)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 11,
+      "max": 11
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.385 (Chapter 7: Hate High)",
+    "details": {
+      "biography": "<p>Beastly Mob, Level 19. Three-time state champion lacrosse-playing werewolves in varsity jackets -- seven feet tall, &quot;always Friday night&quot; energy, deliver wedgies and locker-stuffings alongside claw/bite attacks. Silver-vulnerable.</p>\n<pre><code>Sporto Teen Wolf. Level 19.\n\nMob; Medium (4), Beastly\n\nLevel / Surprise / Evade / Move / DR\n19 / 14+F / 15+F / 25+S / 3\n\nStr / Int / Con / Dex / Cha\n10 (+4) / 11 (+4) / 10 (+4) / 20 (+5) / 11 (+4)\n\nBite: 14+F to hit, 3d4+4 Piercing, 5ft range\n  (Secret!) On an Evade Major Fail or worse, the crawler gains the Lycanthropy Debuff: The crawler turns into a Sporto Teen Wolf the following night. The Debuff is removed if the crawler has the Dying Debuff.\nStick: 14+F to hit, 3d6+4 Bludgeoning, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.\nWedgie: 14+F to hit, 3d6+4 Slashing, 5ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\n\nNotes: Silver Weakness -- Silver weapons do x2 damage to Sporto Teen Wolves, bypass DR, and apply The Taint Debuff.\n</code></pre>\n<p><strong>GM note:</strong> The Lycanthropy Debuff on Bite is marked &quot;(Secret!)&quot; in the source -- don&#39;t reveal the infection mechanic to players until it manifests.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#hate-high-neighborhood]{Hate High} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#hate-high]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.N3a4beweP7h1kTvM]{Yakov the Yeti} -- coaches and directs Sporto Teen Wolves in the Boss fight</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.385 (Chapter 7: Hate High)</em></p>",
+      "notes": ""
+    }
+  }
+}

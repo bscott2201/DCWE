@@ -1,0 +1,5 @@
+<div class="dcc-hb">
+  <label>Health Bar <span class="small">({{system.health.slotValue}} dmg/slot)</span></label>
+  <div class="hb-slots">{{#each healthSlots}}<span class="hb-slot {{#if filled}}filled{{/if}}"></span>{{/each}}</div>
+  <div class="hb-nums"><input type="number" name="system.health.value" value="{{system.health.value}}"/> / <input type="number" name="system.health.max" value="{{system.health.max}}"/></div>
+</div>

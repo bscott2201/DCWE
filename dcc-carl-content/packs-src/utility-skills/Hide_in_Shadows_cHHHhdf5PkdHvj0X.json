@@ -1,0 +1,54 @@
+{
+  "_id": "cHHHhdf5PkdHvj0X",
+  "_key": "!items!cHHHhdf5PkdHvj0X",
+  "name": "Hide in Shadows",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Hide in Shadows.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<ul>\n<li><strong>Limitations:</strong> for moving while avoiding detection, see @UUID[Compendium.dcc-carl-content.utility-skills.Item.DU1ucGnPKBaruuco]{Stealth} instead.</li>\n</ul>\n<p>While in heavy shadow or out of sight, stays still and tries to avoid being spotted. Int-Opposed Skill Check (Advantage if hiding behind an object larger than the user); on Success, becomes invisible to Mobs and other crawlers&#39; HUDs (still affected by environmental/Area Attacks). Becomes visible again on taking an Action that affects another creature, or on leaving cover.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: usable in dim light without an object to hide behind</li>\n<li>Rank 10: other party members rolling this Skill untrained roll normally (not with Disadvantage)</li>\n<li>Rank 15: usable in a lightly shaded area, and may Step without revealing position</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.hCe7OmzYwehY4vx3]{Elf, Night}, @UUID[Compendium.dcc-carl-content.classes.Item.G26yz0lBuRJKsCFG]{Compensated Anarchist}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.DU1ucGnPKBaruuco]{Stealth}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.195",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "for moving while avoiding detection, see Stealth instead.",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "usable in dim light without an object to hide behind"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "other party members rolling this Skill untrained roll normally (not with Disadvantage)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "usable in a lightly shaded area, and may Step without revealing position"
+      }
+    ]
+  }
+}

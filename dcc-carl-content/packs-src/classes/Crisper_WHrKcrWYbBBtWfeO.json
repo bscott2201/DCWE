@@ -1,0 +1,38 @@
+{
+  "_id": "WHrKcrWYbBBtWfeO",
+  "_key": "!items!WHrKcrWYbBBtWfeO",
+  "name": "Crisper",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Crisper.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Mage</p>\n<p>A fire-modulator who can do anything from cooking a meal to roasting an enemy -- can burn, sear, or scorch, and can even channel healing through their flames (with a few blisters along the way). Struggles in humid or wet environments.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Intelligence</li>\n<li>+2 Dexterity</li>\n<li>-2 Constitution</li>\n<li>+3 Wall of Fire and Fire Fingers Spells</li>\n<li>+2 Fireball and Wilbur&#39;s Slow-Build Fireblast Spells</li>\n<li>+2 Lore Skill</li>\n<li>Resistance to Fire damage</li>\n<li>No DR against Ice or water-based damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.8NXguN5yk1KfdyNt]{Blizzardmancer}, @UUID[Compendium.dcc-carl-content.classes.Item.dzSrkjfPDrP0V2JI]{Fire Spiritualist}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.155</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.155",
+    "classType": "Mage",
+    "bonuses": [
+      "+3 Intelligence",
+      "+2 Dexterity",
+      "-2 Constitution",
+      "+3 Wall of Fire and Fire Fingers Spells",
+      "+2 Fireball and Wilbur's Slow-Build Fireblast Spells",
+      "+2 Lore Skill",
+      "Resistance to Fire damage",
+      "No DR against Ice or water-based damage"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dcc-carl-world",
+  "title": "Dungeon Crawler Carl",
+  "description": "<p>Dungeon Crawler Carl RPG world. On first load as GM you'll be offered a one-click import of all rules, adventures, character options and creatures from the Vault Content module.</p>",
+  "system": "dcc-carl",
+  "coreVersion": "14",
+  "systemVersion": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dcc-carl-content",
+        "type": "module"
+      }
+    ]
+  },
+  "url": "https://github.com/bscott2201/DCWE",
+  "manifest": "https://github.com/bscott2201/DCWE/releases/latest/download/world.json",
+  "download": "https://github.com/bscott2201/DCWE/releases/latest/download/dcc-carl-world.zip"
+}

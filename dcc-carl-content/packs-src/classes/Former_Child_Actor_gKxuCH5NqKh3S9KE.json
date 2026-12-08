@@ -1,0 +1,37 @@
+{
+  "_id": "gKxuCH5NqKh3S9KE",
+  "_key": "!items!gKxuCH5NqKh3S9KE",
+  "name": "Former Child Actor",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Former Child Actor.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Bard</p>\n<p>A rare Bard/Rogue Jack-of-All-Trades-derived subclass built around a Rank 3 Character Actor Skill that only advances on descent to the next floor. Once a spoiled, drug-addicted superstar, now clawing back toward a comeback -- Charisma-and-Chance-based, and it could go either way (a balance patch has tilted the odds slightly toward &quot;dead in a ditch&quot;).</p>\n<p><strong>Prerequisites:</strong> Popularity 3+ and the &quot;Cut!&quot; achievement.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+10 Charisma</li>\n<li>+3 Character Actor Skill</li>\n<li>+2 Cockroach Skill</li>\n<li>Add 1 to Skill Advancement Checks for Charisma-based Skills</li>\n<li>Immunity to Poison and all diseases</li>\n<li>The Manager Benefit</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.I2MNOexxmMK2IElq]{Boring Ol' Bard}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.147-148</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.147-148",
+    "classType": "Bard",
+    "bonuses": [
+      "+10 Charisma",
+      "+3 Character Actor Skill",
+      "+2 Cockroach Skill",
+      "Add 1 to Skill Advancement Checks for Charisma-based Skills",
+      "Immunity to Poison and all diseases",
+      "The Manager Benefit",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "m7r5sXdi6DarrwH6",
+  "_key": "!actors!m7r5sXdi6DarrwH6",
+  "name": "Mayor Mordhau",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Mayor Mordhau.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Mayor Mordhau",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 18,
+    "tier": "18",
+    "size": 4,
+    "creatureType": "NPC (Skyfowl), Non-Combatant",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)",
+    "details": {
+      "biography": "<p>Slender, erudite Skyfowl scholar-official of the settlement of Hangman -- three pairs of spectacles, always scribbling notes, obsessed with reversing the effects of Scolopendra&#39;s attack (in practice, mostly just likes digging in the dirt). Absent-minded without his City Elf valet Dorian -- secretly the shapeshifting @UUID[Compendium.dcc-carl-content.bestiary.Actor.lsml6AXGh42hZxog]{Fowl Player} in disguise.</p>\n<pre><code>Mayor Mordhau. Skyfowl Official.\n\nLevel 18.\nThis is a non-combatant NPC.\n</code></pre>\n<p>Gives the party his Archaeological Ledger (details a buried temple to Apito, and that the murdered Sagacious Steve was a member of his dig team who grew paranoid about a &quot;shapeshifter&quot; before his death) if treated politely.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#most-fowl-murder-quest-locations-over-city]{Most Fowl Murder} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#most-fowl-murder]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.lsml6AXGh42hZxog]{Fowl Player} -- Dorian is one of his shapeshifted forms</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.396 (Chapter 7: Most Fowl Murder)</em></p>",
+      "notes": ""
+    }
+  }
+}

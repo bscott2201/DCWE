@@ -1,0 +1,54 @@
+{
+  "_id": "4bSbhQ4Vb6wDUYd2",
+  "_key": "!items!4bSbhQ4Vb6wDUYd2",
+  "name": "Infusion",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Infusion.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<ul>\n<li><strong>Limitations:</strong> requires an Infusion Station attachment on an Alchemy Table or Tier 3 Sapper&#39;s Table.</li>\n</ul>\n<p>Infuses potion bonuses onto consumable items (one potion infuses one item) -- needs either the Alchemy Skill to craft potions, or found potions to transfer. Example: infusing a Hobgoblin Smoke Curtain with an Invisibility potion creates a Hobgoblin Disco Ball (see Crafting, p.221). On Success, the consumable does more.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: one potion can infuse 2 items at once</li>\n<li>Rank 10: one potion can infuse 5 items at once</li>\n<li>Rank 15: one potion can infuse 10 items at once</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.5tfFiqnJaPAwCp0F]{Alchemist}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.gcq6HVwZqVmHHYXC]{Alchemy}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.cXQDHs16cjDeWcE9]{Explosives-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "requires an Infusion Station attachment on an Alchemy Table or Tier 3 Sapper's Table.",
+    "group": "crafting",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "one potion can infuse 2 items at once"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "one potion can infuse 5 items at once"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "one potion can infuse 10 items at once"
+      }
+    ]
+  }
+}

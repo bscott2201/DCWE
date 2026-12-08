@@ -1,0 +1,166 @@
+{
+  "_id": "HVaQHzWebFzD5fRJ",
+  "_key": "!actors!HVaQHzWebFzD5fRJ",
+  "name": "Bubble Beluga",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Bubble Beluga.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bubble Beluga",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "daxkB1cHUsRY4LNx",
+      "_key": "!actors.items!HVaQHzWebFzD5fRJ.daxkB1cHUsRY4LNx",
+      "name": "Air Bubble",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+5 Force, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.585",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+5",
+        "damageType": "force",
+        "range": "30ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Staggered Debuff."
+      }
+    },
+    {
+      "_id": "xqOKiKWYgrTljXZB",
+      "_key": "!actors.items!HVaQHzWebFzD5fRJ.xqOKiKWYgrTljXZB",
+      "name": "Headbutt",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.585",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Must move 20ft in a straight line toward the target to use. Any hit crawler is pushed 10ft; if the target is a ship, all aboard must make an Unopposed Balance Check or slide 5ft toward the nearest water space."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 31,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 38,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 29,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 46,
+    "tier": "L46",
+    "size": 4,
+    "creatureType": "Whale",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 38,
+      "max": 38
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.585",
+    "details": {
+      "biography": "<p>Travel the Screaming Sea in pods, hunting and destroying ships for sport (not food -- they&#39;re pescatarian). Easily mistaken for dolphins at a distance; generate and fire dense spheres of pressurized air that breach hulls and tear off limbs. Work together to slam vessels, knock crew overboard, and use survivors as stress toys.</p>\n<pre><code>Bubble Beluga\nMob; Medium (4), Whale\n\nLevel: 46    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 31 (+5)   Int: 38 (+5)   Con: 29 (+5)   Dex: 35 (+5)   Cha: 10 (+4)\n\nAir Bubble: 15+F to hit, 5d6+5 Force, 30ft range\n  On an Evade Major Fail or worse, the crawler gains the Staggered Debuff.\nHeadbutt: 15+F to hit, 4d6+5 Piercing, 5ft range\n  Must move 20ft in a straight line toward the target to use. Any hit crawler is pushed 10ft; if the target is a ship, all aboard must make an Unopposed Balance Check or slide 5ft toward the nearest water space.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.585</em></p>",
+      "notes": ""
+    }
+  }
+}

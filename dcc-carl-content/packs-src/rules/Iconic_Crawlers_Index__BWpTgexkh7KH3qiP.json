@@ -1,0 +1,55 @@
+{
+  "_id": "BWpTgexkh7KH3qiP",
+  "_key": "!journal!BWpTgexkh7KH3qiP",
+  "name": "Iconic Crawlers (Index)",
+  "pages": [
+    {
+      "_id": "vyhDvXLby0gtJu1P",
+      "_key": "!journal.pages!BWpTgexkh7KH3qiP.vyhDvXLby0gtJu1P",
+      "name": "Iconic Crawlers (Index)",
+      "type": "text",
+      "sort": 1000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Named recurring characters from the Dungeon Crawler Carl novels (Carl, Princess Donut, and the wider crawler cast) who appear throughout the rulebook&#39;s examples and setting text. Not the user&#39;s own campaign NPCs -- those live in 04-Campaign.</p>\n<p>Brief bios were ingested from Chapter 1: Atlas (p.49-53). Full stat blocks for at least Carl and Donut are expected from Appendix 2, &quot;The Royal Court of Princess Donut and Others&quot; (p.638) -- these notes will be filled in further at that point.</p>\n<p>The standalone companion booklet atlas-tutorial_floors_digital_hi-res_watermarked.pdf reprints this same Notable Crawlers roster nearly verbatim (its own p.28-32) -- cross-checked against every existing entry here with no discrepancies found, and used as the source for two crawlers missing from this folder: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.7Ux5jGLSWbNttgD1]{Yolanda Martinez} and @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.V4OFbZDmv78Ck6NS]{Jack}.</p>\n<p>Each note in this folder should use <code>type: iconic-crawler</code> in its frontmatter and cite <code>source:</code> (PDF + page).</p>\n",
+        "format": 1,
+        "markdown": ""
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "dcc-carl-content": {
+          "sourceNote": "01-Rules-Reference/Iconic-Crawlers/_index.md"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 5000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "categories": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

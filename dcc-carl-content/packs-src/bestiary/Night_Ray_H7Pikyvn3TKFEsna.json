@@ -1,0 +1,166 @@
+{
+  "_id": "H7Pikyvn3TKFEsna",
+  "_key": "!actors!H7Pikyvn3TKFEsna",
+  "name": "Night Ray",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Night Ray.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Night Ray",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "yrW87K7GhJYJ4i6t",
+      "_key": "!actors.items!H7Pikyvn3TKFEsna.yrW87K7GhJYJ4i6t",
+      "name": "Barbed Spines",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d4+4 Piercing, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.405-406 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d4+4",
+        "damageType": "piercing",
+        "range": "30ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned and Blood Trail Debuffs."
+      }
+    },
+    {
+      "_id": "mBPBXYqxyGp11IRq",
+      "_key": "!actors.items!H7Pikyvn3TKFEsna.mBPBXYqxyGp11IRq",
+      "name": "Sting",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.405-406 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+4",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Stunned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 13,
+    "tier": "13",
+    "size": 6,
+    "creatureType": "Mob (Animal)",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.405-406 (Chapter 7: A Shelf on an Elf)",
+    "details": {
+      "biography": "<p>Animal Mob, Level 13. Manta ray-like aquatic creatures with ~10ft wingspans. Pearlescent white and docile by day (calm unless provoked, glide above and below water); mottled gray-black and predatory after dark (barbed venomous spine launchers, aggressive hunters).</p>\n<pre><code>Night Ray. Level 13.\n\nMob; Huge (6), Animal\n\nLevel / Surprise / Evade / Move / DR\n13 / 12+F / 14+F / 30+S / 3\n\nStr / Int / Con / Dex / Cha\n13 (+4) / 3 (+2) / 12 (+4) / 13 (+4) / 3 (+2)\n\nBarbed Spines: 14+F to hit, 3d4+4 Piercing, 30ft range\n  On an Evade Major Fail or worse, the crawler gains the Poisoned and Blood Trail Debuffs.\nSting: 14+F to hit, 3d6+4 Piercing, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Stunned Debuff.\n\nNotes: Glimmering Hide -- Night Rays have Resistance to all Spell damage as their glimmering hide partially reflects them.\nGills -- Night Rays can breathe underwater.\nGlide -- Night Rays can soar in the air up to half their move each round.\nSwim -- Night Rays can move through the water as though on the ground.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#a-shelf-on-an-elf-quest-locations-over-city-ruins]{A Shelf on an Elf} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#a-shelf-on-an-elf]{Quests}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.405-406 (Chapter 7: A Shelf on an Elf)</em></p>",
+      "notes": ""
+    }
+  }
+}

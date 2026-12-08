@@ -1,0 +1,93 @@
+<div class="dcc-sheet">
+  <header class="dcc-header">
+    <img class="dcc-portrait small" src="{{item.img}}" data-edit="img" data-action="editImage" alt=""/>
+    <div class="dcc-header-main">
+      <input class="dcc-name" type="text" name="name" value="{{item.name}}"/>
+      <div class="dcc-header-row small">{{localize (concat "TYPES.Item." item.type)}}{{#if canUse}} <button type="button" data-action="use">Use</button>{{/if}}</div>
+    </div>
+  </header>
+  <div class="dcc-body">
+  <section class="dcc-fields">
+    {{#if isType.skill}}
+      <label>Category <select name="system.category">{{selectOptions config.skillCategories selected=system.category}}</select></label>
+      <label>Stat <select name="system.stat">{{selectOptions statChoices selected=system.stat}}</select></label>
+      <label>Rank <input type="number" name="system.rank" value="{{system.rank}}" min="0" max="20"/></label>
+      <label>Attack Type <select name="system.attackType">{{selectOptions config.attackTypes selected=system.attackType}}</select></label>
+      <label>Base Damage <input type="text" name="system.damage" value="{{system.damage}}" placeholder="1d8"/></label>
+      <label>Damage Stat <select name="system.damageStat">{{selectOptions damageStatChoices selected=system.damageStat}}</select></label>
+      <label>Damage Type <input type="text" name="system.damageType" value="{{system.damageType}}"/></label>
+      <label>Range <input type="text" name="system.range" value="{{system.range}}"/></label>
+      <label>Group <input type="text" name="system.group" value="{{system.group}}"/></label>
+      <label class="wide">Limitations <input type="text" name="system.limitations" value="{{system.limitations}}"/></label>
+      {{#if system.currentDamage}}<p class="wide">Damage at Rank {{system.rank}}: <b>{{system.currentDamage}}</b></p>{{/if}}
+    {{else if isType.spell}}
+      <label>Type <input type="text" name="system.spellType" value="{{system.spellType}}"/></label>
+      <label>Rank <input type="number" name="system.rank" value="{{system.rank}}" min="0" max="20"/></label>
+      <label>Mana Cost <input type="number" name="system.manaCost" value="{{system.manaCost}}"/></label>
+      <label>Range <input type="text" name="system.range" value="{{system.range}}"/></label>
+      <label>Duration <input type="text" name="system.duration" value="{{system.duration}}"/></label>
+      <label>Cooldown <input type="text" name="system.cooldown" value="{{system.cooldown}}"/></label>
+      <label>Attack Spell <input type="checkbox" name="system.isAttack" {{checked system.isAttack}}/></label>
+      <label>Base Damage <input type="text" name="system.damage" value="{{system.damage}}"/></label>
+      <label>Damage Type <input type="text" name="system.damageType" value="{{system.damageType}}"/></label>
+      <label>Area <input type="text" name="system.area" value="{{system.area}}"/></label>
+      <label class="wide">Limitations <input type="text" name="system.limitations" value="{{system.limitations}}"/></label>
+      {{#if system.currentDamage}}<p class="wide">Damage at Rank {{system.rank}}: <b>{{system.currentDamage}} + Int</b></p>{{/if}}
+    {{else if isType.attack}}
+      <label>To Hit <input type="number" name="system.toHit.base" value="{{system.toHit.base}}"/></label>
+      <label>+F <input type="checkbox" name="system.toHit.plusF" {{checked system.toHit.plusF}}/></label>
+      <label>Damage <input type="text" name="system.damage" value="{{system.damage}}"/></label>
+      <label>Damage Type <input type="text" name="system.damageType" value="{{system.damageType}}"/></label>
+      <label>Range <input type="text" name="system.range" value="{{system.range}}"/></label>
+      <label>Area <input type="text" name="system.area" value="{{system.area}}"/></label>
+      <label class="wide">Effect <input type="text" name="system.effect" value="{{system.effect}}"/></label>
+    {{else if isType.gear}}
+      <label>Slot <select name="system.slot">{{selectOptions config.gearSlots selected=system.slot}}</select></label>
+      <label>Equipped <input type="checkbox" name="system.equipped" {{checked system.equipped}}/></label>
+      <label>Quantity <input type="number" name="system.quantity" value="{{system.quantity}}"/></label>
+      <label>DR <input type="number" name="system.dr" value="{{system.dr}}"/></label>
+      <label>Tier <select name="system.tier">{{selectOptions config.lootTiers selected=system.tier}}</select></label>
+      <label>Value (gold) <input type="number" name="system.value" value="{{system.value}}"/></label>
+    {{else if isType.class}}
+      <label class="wide">Class Type <input type="text" name="system.classType" value="{{system.classType}}"/></label>
+    {{else if isType.race}}
+      <label class="wide">Size <input type="text" name="system.size" value="{{system.size}}"/></label>
+    {{else if isType.achievement}}
+      <label class="wide">Reward <input type="text" name="system.reward" value="{{system.reward}}"/></label>
+      <label>Loot Box <select name="system.lootBox">{{selectOptions config.lootTiers selected=system.lootBox}}</select></label>
+    {{else if isType.feature}}
+      <label class="wide">Feature Type <input type="text" name="system.featureType" value="{{system.featureType}}"/></label>
+    {{/if}}
+  </section>
+
+  {{#if hasUpgrades}}
+  <section class="dcc-list">
+    <header class="dcc-list-header"><h3>Upgrades</h3>{{#if editable}}<a class="dcc-ctl" data-action="addUpgrade"><i class="fa-solid fa-plus"></i></a>{{/if}}</header>
+    <ol class="dcc-items">
+    {{#each system.upgrades as |u i|}}
+      <li class="dcc-upgrade">
+        Rank <input type="number" name="system.upgrades.{{i}}.rank" value="{{u.rank}}"/>
+        dice <input type="text" name="system.upgrades.{{i}}.dice" value="{{u.dice}}" placeholder="1d8"/>
+        <input class="grow" type="text" name="system.upgrades.{{i}}.text" value="{{u.text}}"/>
+        {{#if @root.editable}}<a class="dcc-ctl" data-action="deleteUpgrade" data-index="{{i}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+    {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{#if hasBonuses}}
+  <section class="dcc-list">
+    <header class="dcc-list-header"><h3>Bonuses</h3>{{#if editable}}<a class="dcc-ctl" data-action="addBonus"><i class="fa-solid fa-plus"></i></a>{{/if}}</header>
+    <ol class="dcc-items">
+    {{#each system.bonuses as |b i|}}
+      <li class="dcc-upgrade"><input class="grow" type="text" name="system.bonuses.{{i}}" value="{{b}}"/>{{#if @root.editable}}<a class="dcc-ctl" data-action="deleteBonus" data-index="{{i}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</li>
+    {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+
+  <h3>Description</h3>
+  {{formInput systemFields.description name="system.description" value=system.description enriched=enrichedDescription toggled=true}}
+  {{#if system.source}}<p class="dcc-source">Source: {{system.source}}</p>{{/if}}
+  </div>
+</div>

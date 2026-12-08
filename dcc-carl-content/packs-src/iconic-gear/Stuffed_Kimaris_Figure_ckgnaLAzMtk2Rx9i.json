@@ -1,0 +1,29 @@
+{
+  "_id": "ckgnaLAzMtk2Rx9i",
+  "_key": "!items!ckgnaLAzMtk2Rx9i",
+  "name": "Stuffed Kimaris Figure",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>A unique bean-bag-style plushie made by Jaxbrin Amusements, Ltd. (Earth&#39;s-Beanie-Babies-analog), varying from 1-of-1 unique to common. Pulling the smiley-star tag acts like a grenade: the toy summons its corresponding creature as a minion, usually fighting for the user unprompted (use the Mob vs. Mob rules, p.83, matching the figure to the user&#39;s own level). Duration scales with rarity: common lasts 1d2+1 rounds; legendary/rare (e.g. the 1-of-5 Sage Sprite Lecturer) lasts several hours. If the summoned creature survives until timeout, the toy reverts to collectible form (tag detached) and cannot be re-triggered. The Kimaris toy depicts an armored man scowling astride a black horse -- its inspiration is otherwise unknown.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "none",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "JEhAx9Rt8YKaaVeb",
+  "_key": "!actors!JEhAx9Rt8YKaaVeb",
+  "name": "Gelatinous Boob",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Gelatinous Boob.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Gelatinous Boob",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "kqDo9TCgDMbbhjgm",
+      "_key": "!actors.items!JEhAx9Rt8YKaaVeb.kqDo9TCgDMbbhjgm",
+      "name": "Engulf",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Acid, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.515-516",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "acid",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Swallowed Debuff: swallowed whole, cannot be attacked, takes 1d8+F Acid at the end of each round, attacks with Disadvantage vs. 0 DR. Removed from all crawlers when an attack against the Boob scores an Amazing Success or better (or it dies)."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 40,
+    "tier": "L40",
+    "size": 6,
+    "creatureType": "Aberration",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 15,
+      "max": 15
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.515-516",
+    "details": {
+      "biography": "<p>Radioactive, translucent green Vaseline-like blobs shaped like giant breasts, oozing through the Fuschia Line. Consume other Mobs and crawlers whole despite having no mouths -- swallowed prey&#39;s atomic structure breaks down, cells burst, organs turn to mulch.</p>\n<pre><code>Gelatinous Boob\nMob; Huge (6), Aberration\n\nLevel: 40    Surprise: 14+F    Evade: 15+F    Move: 20+S    DR: 4\nStr: 20 (+5)   Int: 15 (+4)   Con: 50 (+6)   Dex: 20 (+5)   Cha: 20 (+5)\n\nEngulf: 15+F to hit, 4d6+5 Acid, 5ft range\n  Any hit crawler gains the Swallowed Debuff: swallowed whole, cannot be attacked, takes 1d8+F Acid at the end of each round, attacks with Disadvantage vs. 0 DR. Removed from all crawlers when an attack against the Boob scores an Amazing Success or better (or it dies).\n\nNotes:\nOozy -- Can squeeze through size Small (2) and larger openings.\nPermeable -- Immune to Piercing and Slashing damage.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.515-516</em></p>",
+      "notes": ""
+    }
+  }
+}

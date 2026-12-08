@@ -1,0 +1,166 @@
+{
+  "_id": "ShrCOgM6xM3osha3",
+  "_key": "!actors!ShrCOgM6xM3osha3",
+  "name": "Drake Stud",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Drake Stud.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Drake Stud",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "ZPTahhgyscA4GIny",
+      "_key": "!actors.items!ShrCOgM6xM3osha3.ZPTahhgyscA4GIny",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+4 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.494",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d8+4",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "eelmbSrbdmbFXJaZ",
+      "_key": "!actors.items!ShrCOgM6xM3osha3.eelmbSrbdmbFXJaZ",
+      "name": "Sperm Stream",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Force, 30ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.494",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "force",
+        "range": "",
+        "area": "30ft Line",
+        "effect": "On an Evade Fail or worse, a crawler with the Ovulated Debuff gains the Gravid Debuff: a baby Drake grows inside them, draining 1 HB/day (unhealable until the Debuff is removed, same methods as Ovulated). At 0% HB the crawler dies and a baby Drake is born, adoptable as a pet."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 22,
+    "tier": "L22",
+    "size": 4,
+    "creatureType": "Reptile",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.494",
+    "details": {
+      "biography": "<p>Larger, more colorful counterpart to the @UUID[Compendium.dcc-carl-content.bestiary.Actor.bIioZM6CcGZEJnw9]{Drake Bitch} -- bright green, blue, or yellow scales depending on the individual. Sprays streams of sperm over ground previously marked by Drake Bitch egg clouds, completing the species&#39; remote mating cycle.</p>\n<pre><code>Drake Stud\nMob; Medium (4), Reptile\n\nLevel: 22    Surprise: 12+F    Evade: 14+F    Move: 20+S    DR: 4\nStr: 12 (+4)   Int: 3 (+2)   Con: 35 (+5)   Dex: 12 (+4)   Cha: 9 (+3)\n\nBite: 14+F to hit, 3d8+4 Piercing, 5ft range\nSperm Stream: 14+F to hit, 2d6+4 Force, 30ft Line\n  On an Evade Fail or worse, a crawler with the Ovulated Debuff gains the Gravid Debuff: a baby Drake grows inside them, draining 1 HB/day (unhealable until the Debuff is removed, same methods as Ovulated). At 0% HB the crawler dies and a baby Drake is born, adoptable as a pet.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.494</em></p>",
+      "notes": ""
+    }
+  }
+}

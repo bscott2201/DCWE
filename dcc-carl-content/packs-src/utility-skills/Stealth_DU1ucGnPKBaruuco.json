@@ -1,0 +1,54 @@
+{
+  "_id": "DU1ucGnPKBaruuco",
+  "_key": "!items!DU1ucGnPKBaruuco",
+  "name": "Stealth",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Stealth.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<p><strong>Limitations:</strong> You must be out of sight of all foes to begin this Check.</p>\n<p>Use this Skill if you want to move undetected or surprise a Mob. Make an Int-Opposed Skill Check.</p>\n<p>On Success before combat starts, you are unnoticed and gain 1 non-Attack Action. Don&#39;t forget to take your 10ft Step!</p>\n<p>On Success in a non-combat situation, you remain unnoticed and can perform a Move Action with a 10ft Step as part of this Check.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Your surprise Action can be an Attack with Advantage.</li>\n<li>Rank 10: When other crawlers in your party roll this Skill untrained, they roll as normal (not with Disadvantage).</li>\n<li>Rank 15: On a successful Surprise Check, you may also take a full Move and Step. If you Attack with your Surprise Action, deal x2 the base damage dice.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.5uvd4u4sTxjbnhep]{Ambush}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.cHHHhdf5PkdHvj0X]{Hide in Shadows}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "You must be out of sight of all foes to begin this Check.",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Your surprise Action can be an Attack with Advantage."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "When other crawlers in your party roll this Skill untrained, they roll as normal (not with Disadvantage)."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "On a successful Surprise Check, you may also take a full Move and Step. If you Attack with your Surprise Action, deal x2 the base damage dice."
+      }
+    ]
+  }
+}

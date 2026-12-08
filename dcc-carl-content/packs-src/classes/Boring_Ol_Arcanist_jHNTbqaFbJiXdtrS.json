@@ -1,0 +1,38 @@
+{
+  "_id": "jHNTbqaFbJiXdtrS",
+  "_key": "!items!jHNTbqaFbJiXdtrS",
+  "name": "Boring Ol' Arcanist",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Boring Ol' Arcanist.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Arcanist</p>\n<p>A generalist crafter of magical items -- decent across the board, no particular specialty, but reliably useful when someone needs an arcane item and there&#39;s no one else around who can make one.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Intelligence</li>\n<li>+2 Dexterity</li>\n<li>+5 Arcane Skill</li>\n<li>+3 Salvage Skill</li>\n<li>+2 in a crafting Skill of choice</li>\n<li>+1 in a crafting Skill of choice</li>\n<li>Tier 1 Arcanist table</li>\n<li>Arcane and one crafting Skill can be raised to Rank 20</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.5tfFiqnJaPAwCp0F]{Alchemist}, Classes</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.144</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.144",
+    "classType": "Arcanist",
+    "bonuses": [
+      "+3 Intelligence",
+      "+2 Dexterity",
+      "+5 Arcane Skill",
+      "+3 Salvage Skill",
+      "+2 in a crafting Skill of choice",
+      "+1 in a crafting Skill of choice",
+      "Tier 1 Arcanist table",
+      "Arcane and one crafting Skill can be raised to Rank 20"
+    ]
+  }
+}

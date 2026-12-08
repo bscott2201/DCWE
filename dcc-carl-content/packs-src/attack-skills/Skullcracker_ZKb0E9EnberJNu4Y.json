@@ -1,0 +1,54 @@
+{
+  "_id": "ZKb0E9EnberJNu4Y",
+  "_key": "!items!ZKb0E9EnberJNu4Y",
+  "name": "Skullcracker",
+  "img": "icons/svg/sword.svg",
+  "folder": "kdUz1JDVA6L4ckW8",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Skullcracker.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Noggin Nocker Damage Effect, Passive.</strong></p>\n<p>If the target is the same size as the attacker, gain +1d4 base damage.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage if the target is the same size</li>\n<li>Rank 10: if the target is the same size, add 1 Rank damage die and the target gains the Stunned Debuff</li>\n<li>Rank 15: if the target is the same size, add 1 Rank damage die and the target gains the Blood Trail Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.JT9WYvUQamdIkgFi]{Noggin Nocker}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "hand-to-hand-damage-effect",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d4",
+        "text": "+1d4 base damage if the target is the same size"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "if the target is the same size, add 1 Rank damage die and the target gains the Stunned Debuff"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "if the target is the same size, add 1 Rank damage die and the target gains the Blood Trail Debuff"
+      }
+    ]
+  }
+}

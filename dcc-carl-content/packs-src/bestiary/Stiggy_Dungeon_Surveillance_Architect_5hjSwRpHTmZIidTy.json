@@ -1,0 +1,135 @@
+{
+  "_id": "5hjSwRpHTmZIidTy",
+  "_key": "!actors!5hjSwRpHTmZIidTy",
+  "name": "Stiggy, Dungeon Surveillance Architect",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Stiggy.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Stiggy, Dungeon Surveillance Architect",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "JkaZytMQUgzm7h4J",
+      "_key": "!actors.items!5hjSwRpHTmZIidTy.JkaZytMQUgzm7h4J",
+      "name": "Camera Flash",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d4+3 Electric, 30ft range. Crawlers Evade with Disadvantage (cameras everywhere). Any hit crawler gains the Blinded Debuff (Disadvantage on all attacks until taking new damage).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.127, 134-135",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d4+3",
+        "damageType": "electric",
+        "range": "30ft range",
+        "area": "",
+        "effect": "Crawlers Evade with Disadvantage (cameras everywhere). Any hit crawler gains the Blinded Debuff (Disadvantage on all attacks until taking new damage)."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 14,
+    "tier": "14",
+    "size": 3,
+    "creatureType": "Cybernetic Humanoid",
+    "surprise": {
+      "base": 22,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "10+S",
+    "dr": 3,
+    "health": {
+      "value": 17,
+      "max": 17
+    },
+    "mana": {
+      "value": 50,
+      "max": 50
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.127, 134-135",
+    "details": {
+      "biography": "<p><strong>Passive (Aggressive) Perception Quest Boss (Borough Boss).</strong> A Goblin who once installed simple cameras to protect his people (and peek at the Goblin Chieftain&#39;s wives) until a Dungeon Admin discovered and exploited his talent, turning him into a cybernetic surveillance architect running an eyeball-harvesting operation via @UUID[Compendium.dcc-carl-content.bestiary.Actor.l4IItBgibu1uf6PQ]{Bugaboo Goblin-Nappers} and @UUID[Compendium.dcc-carl-content.bestiary.Actor.vaTzX3OIcehvCSwm]{Socket-Pickers}. Genuinely believes his surveillance is noble, not cruel. Fights from a security hub rebuilt from a high-school football stadium, walls and bleachers studded with hundreds of @UUID[Compendium.dcc-carl-content.bestiary.Actor.UfZwcRBkVv1M1QUX]{Screye Drones} and monitors, suspended by a heavily armored mechanical arm; a high-tech visor and circuits cover his face. Never charges head-on -- prefers blinding lights, movement broadcasts, and letting his Bugaboos do the smashing.</p>\n<h2>Stat Block</h2>\n<p><strong>Stiggy, Dungeon Surveillance Architect</strong> -- Borough Boss; Petite (3), Cybernetic Humanoid</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>14</td>\n<td>22+F</td>\n<td>14+F</td>\n<td>10+S</td>\n<td>3</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7 (+3)</td>\n<td>50 (+6)</td>\n<td>7 (+3)</td>\n<td>10 (+4)</td>\n<td>7 (+3)</td>\n</tr>\n</tbody></table>\n<p><strong>Probe:</strong> 13+F, 3d6+6 Psychic, 10ft range. Crawlers make a free Cha Stat Check to avoid (no Evade possible) or relive one of their Past Traumas, Loose Ends, or Regrets on the chamber&#39;s screens.\n<strong>Camera Flash:</strong> 13+F to hit, 2d4+3 Electric, 30ft range. Crawlers Evade with Disadvantage (cameras everywhere). Any hit crawler gains the Blinded Debuff (Disadvantage on all attacks until taking new damage).</p>\n<p><strong>Notes:</strong> <em>Hands Off</em> -- Stiggy makes only one attack per round (the rest spent opening trapdoors and rotating floor sections); once a crawler has been successfully Probed, he won&#39;t Probe them again -- once all crawlers have been Probed, he uses only Camera Flash. <em>Trapdoors</em> -- hidden spike traps (1d6+F Piercing); crawlers on the ground must make Dex Stat Checks at the end of each round to avoid them. <em>Rotating Floors</em> -- every crawler not off the ground gains the Fatigued Debuff at the end of each round. <em>Hydraulic Arm</em> -- the armored arm suspending Stiggy has DR 5 and 8 HB slots filled with 3s; destroying it causes it to flail, smashing Stiggy against the monitors and eventually killing him. <em>Electrified Arm</em> -- the arm reflects damage 1:1 -- for every HB slot it loses, the attacking crawler loses 1 HB slot. <em>Screens &amp; Cameras Everywhere</em> -- very hard to Surprise. <em>Guards</em> -- a new Screye Drone and Bugaboo arrive each round to do most of the actual fighting; an attack that would cost Stiggy 4+ HB slots hits a Screye Drone instead.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.l4IItBgibu1uf6PQ]{Bugaboo Goblin-Napper}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.vaTzX3OIcehvCSwm]{Bugaboo Socket-Picker}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.UfZwcRBkVv1M1QUX]{Screye Drone}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.n10U2UQSm9sESf3s]{Blind Goblin Survivor}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.bvgrQnbdlTNBqXfZ]{Melon Baller Marvin}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.tVd1ya4C4Wy7fdby]{Spit}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.H5I1hN4ZMalGexZf]{Spat}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.127, 134-135</em></p>",
+      "notes": ""
+    }
+  }
+}

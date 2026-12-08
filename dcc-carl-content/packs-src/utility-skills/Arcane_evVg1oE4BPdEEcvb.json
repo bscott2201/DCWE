@@ -1,0 +1,54 @@
+{
+  "_id": "evVg1oE4BPdEEcvb",
+  "_key": "!items!evVg1oE4BPdEEcvb",
+  "name": "Arcane",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Arcane.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>General knowledge of magic; can determine whether an item is magical. Unopposed Skill Check; on Success, identify the item as magical or not.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can determine details such as specific Rank and bonus levels of magical items</li>\n<li>Rank 10: can imbue items with inherent spells using an Arcanist Table (see Crafting, p.221)</li>\n<li>Rank 15: the default cooldown of imbued spells is 3 hours</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.jHNTbqaFbJiXdtrS]{Boring Ol' Arcanist}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186-187</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186-187",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "crafting",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can determine details such as specific Rank and bonus levels of magical items"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "can imbue items with inherent spells using an Arcanist Table (see Crafting, p.221)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "the default cooldown of imbued spells is 3 hours"
+      }
+    ]
+  }
+}

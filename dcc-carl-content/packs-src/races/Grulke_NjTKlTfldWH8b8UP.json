@@ -1,0 +1,41 @@
+{
+  "_id": "NjTKlTfldWH8b8UP",
+  "_key": "!items!NjTKlTfldWH8b8UP",
+  "name": "Grulke",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Grulke.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Five-foot-tall toad-person warriors from a once-militaristic Race that has lost most of its organization, now scattered as mercenaries. Do not call them frogs.</p>\n<p><strong>Prerequisites:</strong> Rank 5+ in Jumping or Light on Your Feet.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+3 Dexterity</li>\n<li>+2 Strength</li>\n<li>-2 Charisma</li>\n<li>+3 in either Jumping or Light on Your Feet Skill</li>\n<li>+2 Zone of Control and a Reach Weapon Skill of choice</li>\n<li><strong>Tongue Lashing:</strong> ranged attack; to-hit = [Rank = Floor Number] + Dex; 1d8 + Str Bludgeoning, 30ft range; +1d8 at Rank 5, 10, and 15 (Rank always equals Floor Number and cannot be raised otherwise)</li>\n<li>Gains a +2 DR breastplate (Torso) bearing their Grulke Battalion crest</li>\n<li>Troll-type enemies have Advantage on Wrasslin&#39; Checks against them, and lick them on success</li>\n<li>+1 Popularity when licked by a troll-type enemy, or on an Amazing Success+ Attack against a troll-type enemy</li>\n<li>+1 Popularity on a Critical Hit against a larger foe</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.4cCcUJ0TyI1MKonU]{Caprid}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.141</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.141",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+3 Dexterity",
+      "+2 Strength",
+      "-2 Charisma",
+      "+3 in either Jumping or Light on Your Feet Skill",
+      "+2 Zone of Control and a Reach Weapon Skill of choice",
+      "Tongue Lashing: ranged attack; to-hit = [Rank = Floor Number] + Dex; 1d8 + Str Bludgeoning, 30ft range; +1d8 at Rank 5, 10, and 15 (Rank always equals Floor Number and cannot be raised otherwise)",
+      "Gains a +2 DR breastplate (Torso) bearing their Grulke Battalion crest",
+      "Troll-type enemies have Advantage on Wrasslin' Checks against them, and lick them on success",
+      "+1 Popularity when licked by a troll-type enemy, or on an Amazing Success+ Attack against a troll-type enemy",
+      "+1 Popularity on a Critical Hit against a larger foe"
+    ]
+  }
+}

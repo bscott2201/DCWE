@@ -1,0 +1,197 @@
+{
+  "_id": "eEPmln489svsG19U",
+  "_key": "!actors!eEPmln489svsG19U",
+  "name": "Mold Lion",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Mold Lion.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Mold Lion",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "wnrBe4YeKFnQWjjW",
+      "_key": "!actors.items!eEPmln489svsG19U.wnrBe4YeKFnQWjjW",
+      "name": "Claw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.417 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    },
+    {
+      "_id": "RDITpVuxrD8POXW8",
+      "_key": "!actors.items!eEPmln489svsG19U.RDITpVuxrD8POXW8",
+      "name": "Pounce",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+5 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.417 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d6+5",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Take Down Debuff."
+      }
+    },
+    {
+      "_id": "ivQ9KshgbLuGBovp",
+      "_key": "!actors.items!eEPmln489svsG19U.ivQ9KshgbLuGBovp",
+      "name": "Roar",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+3 Sonic, 30ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.417 (Chapter 7: The Show Must Go On)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d6+3",
+        "damageType": "sonic",
+        "range": "",
+        "area": "30ft Cone",
+        "effect": "Any hit crawler gains the Terrified Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 15,
+    "tier": "15",
+    "size": 5,
+    "creatureType": "Mob (Animal)",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.417 (Chapter 7: The Show Must Go On)",
+    "details": {
+      "biography": "<p>Animal Mob, Level 15. Formerly Madame Kiki&#39;s Dancing Lions -- among the first infected by Scolopendra&#39;s fungal spores; matted worm-tendriled manes, still flexible/strong/fast despite lost grace, hunt out of an aching internal void as much as hunger.</p>\n<pre><code>Mold Lion. Level 15.\n\nMob; Large (5), Animal\n\nLevel / Surprise / Evade / Move / DR\n15 / 13+F / 14+F / 25+S / 3\n\nStr / Int / Con / Dex / Cha\n20 (+5) / 6 (+3) / 11 (+4) / 10 (+4) / 3 (+2)\n\nClaw: 15+F to hit, 3d8+5 Slashing, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\nPounce: 15+F to hit, 3d6+5 Bludgeoning, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.\nRoar: 13+F to hit, 2d6+3 Sonic, 30ft Cone\n  Any hit crawler gains the Terrified Debuff.\n\nNotes: Pride Power -- Mold Lions gain Advantage on attacks when two or more are adjacent to the same target.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{The Show Must Go On} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#the-show-must-go-on]{Quests}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.417 (Chapter 7: The Show Must Go On)</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "_id": "38TRaoJqTTazqiOw",
+  "_key": "!actors!38TRaoJqTTazqiOw",
+  "name": "Lusca",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Lusca.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Lusca",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 5,
+    "height": 5
+  },
+  "items": [
+    {
+      "_id": "8W7TF7i6uodSaWhR",
+      "_key": "!actors.items!38TRaoJqTTazqiOw.8W7TF7i6uodSaWhR",
+      "name": "Rush",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d8+8 Bludgeoning, 50ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.581-582",
+        "toHit": {
+          "base": 18,
+          "plusF": true
+        },
+        "damage": "6d8+8",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "50ft Line",
+        "effect": "Crawlers adjacent to Lusca can spend an Action as an Interrupt to make a Str Stat Check when she Rushes; on Success they move with her and gain Advantage on their next attack, on Fail they don't move with her (and may be in the Line path)."
+      }
+    },
+    {
+      "_id": "vvste5wBGNkqXwQZ",
+      "_key": "!actors.items!38TRaoJqTTazqiOw.vvste5wBGNkqXwQZ",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d10+8 Piercing, 15ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.581-582",
+        "toHit": {
+          "base": 18,
+          "plusF": true
+        },
+        "damage": "5d10+8",
+        "damageType": "piercing",
+        "range": "15ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Fish Food Debuff: 1d12+F Piercing at the end of each round (interior attacks vs. 0 DR)."
+      }
+    },
+    {
+      "_id": "dNdiFUhoLHywpJsP",
+      "_key": "!actors.items!38TRaoJqTTazqiOw.dNdiFUhoLHywpJsP",
+      "name": "Flipper",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d10+8 Bludgeoning, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.581-582",
+        "toHit": {
+          "base": 18,
+          "plusF": true
+        },
+        "damage": "6d10+8",
+        "damageType": "bludgeoning",
+        "range": "30ft range",
+        "area": "",
+        "effect": "Any hit crawler slides 5ft for each HB slot lost."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 177,
+        "bonus": 0,
+        "modOverride": 8
+      },
+      "int": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 158,
+        "bonus": 0,
+        "modOverride": 8
+      },
+      "dex": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 82,
+    "tier": "L82 City Boss",
+    "size": 8,
+    "creatureType": "Octo-Shark",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "50+S",
+    "dr": 5,
+    "health": {
+      "value": 20,
+      "max": 20
+    },
+    "mana": {
+      "value": 24,
+      "max": 24
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.581-582",
+    "details": {
+      "biography": "<p>&quot;Octo-Shark Brood Mother Queen.&quot; Level 82 City Boss, roaming encounter anywhere in Ocean Explosion&#39;s deep water (steers clear of @UUID[Compendium.dcc-carl-content.bestiary.Actor.MjIIoGtiiJgEehak]{Unbound Will}&#39;s lair, not from fear but because navigating the minefield isn&#39;t worth it for a snack). Broodmother to the region&#39;s @UUID[Compendium.dcc-carl-content.bestiary.Actor.7kun3GrH4gA8BYqs]{Juvenile Octo-Shark}s, who live and are nurtured inside her mouth. Encounter is flagged as a &quot;Special Event Boss Battle&quot; with in-fiction commentator narration (Kevin and Magnificent Troy). Prefers swallowing prey whole to feed her thousands of hungry juveniles.</p>\n<p>Clues: staying close and &quot;hitching a ride&quot; during her Rush avoids worse outcomes; the juvenile sharks in her mouth target soft/bloody tissue.</p>\n<pre><code>Lusca, Octo-Shark Brood Mother Queen\nCity Boss; Gargantuan (8), Octo-Shark\n\nLevel: 82    Surprise: 15+F    Evade: 16+F    Move: 50+S    DR: 5\nStr: 177 (+8)   Int: 24 (+5)   Con: 158 (+8)   Dex: 50 (+6)   Cha: 25 (+5)\n\nRush: 18+F to hit, 6d8+8 Bludgeoning, 50ft Line\n  Crawlers adjacent to Lusca can spend an Action as an Interrupt to make a Str Stat Check when she Rushes; on Success they move with her and gain Advantage on their next attack, on Fail they don&#39;t move with her (and may be in the Line path).\nBite: 18+F to hit, 5d10+8 Piercing, 15ft range\n  Any hit crawler gains the Fish Food Debuff: 1d12+F Piercing at the end of each round (interior attacks vs. 0 DR).\nFlipper: 18+F to hit, 6d10+8 Bludgeoning, 30ft range\n  Any hit crawler slides 5ft for each HB slot lost.\n\nNotes:\nMouth Sores -- If a crawler deals 3+ HB slots of damage to Lusca in one shot, the juvenile sharks cause her to lose 1 HB slot at the end of each round, and the Fish Food Debuff is removed.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.581-582</em></p>",
+      "notes": ""
+    }
+  }
+}

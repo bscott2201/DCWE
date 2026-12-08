@@ -1,0 +1,56 @@
+{
+  "_id": "1wL7afE3pubuRRaR",
+  "_key": "!items!1wL7afE3pubuRRaR",
+  "name": "Heal Self",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Heal Self.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Way easier than manually shoving your guts back in!&quot;</em></p>\n<p><strong>Type:</strong> Heal, Interrupt, Passive\n<strong>Mana Cost:</strong> 1\n<strong>Range:</strong> Self only\n<strong>Limitations:</strong> You can only cast this Spell on yourself.</p>\n<p>You center yourself, using magic to make yourself whole. You heal 1d4 Health Bar slots.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You heal 1d6 Health Bar slots and mend a Minor Injury, Poison, or Disease Debuff.</li>\n<li>Rank 10: You heal 2d6 Health Bar slots and mend a Major Injury or other Debuff.</li>\n<li>Rank 15: You heal to full and gain the benefits of a short rest.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.spells.Item.nEx7XOKkLAleVZHb]{Heal Others}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.208</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.208",
+    "spellType": "Heal, Interrupt, Passive",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 1,
+    "range": "Self only",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "You can only cast this Spell on yourself.",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You heal 1d6 Health Bar slots and mend a Minor Injury, Poison, or Disease Debuff."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You heal 2d6 Health Bar slots and mend a Major Injury or other Debuff."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "You heal to full and gain the benefits of a short rest."
+      }
+    ]
+  }
+}

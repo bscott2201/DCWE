@@ -1,0 +1,54 @@
+{
+  "_id": "t6uNIdIiaVd3UONC",
+  "_key": "!items!t6uNIdIiaVd3UONC",
+  "name": "Balance",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Balance.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<p>Traverses tricky surfaces with ease. Unopposed Skill Check (GM may add Difficulty for especially wild surfaces); on Success, keeps balance on tricky/shifting surfaces.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: may perform Move Actions in difficult terrain without penalty</li>\n<li>Rank 10: may use this Skill as a free Interrupt Action to avoid Take Down or involuntary Move effects</li>\n<li>Rank 15: may perform a Step on vertical surfaces, but must end it on a flat(ish) surface</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "may perform Move Actions in difficult terrain without penalty"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "may use this Skill as a free Interrupt Action to avoid Take Down or involuntary Move effects"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "may perform a Step on vertical surfaces, but must end it on a flat(ish) surface"
+      }
+    ]
+  }
+}

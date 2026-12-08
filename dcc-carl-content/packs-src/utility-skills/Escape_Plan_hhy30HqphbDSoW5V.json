@@ -1,0 +1,54 @@
+{
+  "_id": "hhy30HqphbDSoW5V",
+  "_key": "!items!hhy30HqphbDSoW5V",
+  "name": "Escape Plan",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Escape Plan.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> Ranks only advance by magical means.</li>\n</ul>\n<p>Reveals hidden doors/passages on the HUD, unless crafted by someone with more Fabricate or Engineering Ranks than this Skill&#39;s Rank, or the passage is entirely natural.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: access to system-concealed displays and the Dungeon Locator; holographic HUD signage (zoo-sign-style insider info, including arrows toward City and stronger Bosses)</li>\n<li>Rank 10: can read hidden sigils (glowing blue circles) showrunners use to direct Mob movement</li>\n<li>Rank 15: can read hidden messages and redactions in dungeon documents</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.hNfqh2drYwmo2G8v]{Rat Hooligan}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Ranks only advance by magical means.",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "access to system-concealed displays and the Dungeon Locator; holographic HUD signage (zoo-sign-style insider info, including arrows toward City and stronger Bosses)"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "can read hidden sigils (glowing blue circles) showrunners use to direct Mob movement"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "can read hidden messages and redactions in dungeon documents"
+      }
+    ]
+  }
+}

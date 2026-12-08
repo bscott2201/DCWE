@@ -1,0 +1,41 @@
+{
+  "_id": "I2MNOexxmMK2IElq",
+  "_key": "!items!I2MNOexxmMK2IElq",
+  "name": "Boring Ol' Bard",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Boring Ol' Bard.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Bard</p>\n<p>The party-all-night, look-refreshed-by-morning baseline Bard, keeping the oral tradition alive one drink at a time.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Charisma</li>\n<li>+3 Performance Skill</li>\n<li>+1 in a Weapon Skill of choice</li>\n<li>+2 in a Spell of choice</li>\n<li>+2 Diplomacy Skill</li>\n<li>+1 Good First Impression and Lore Skills</li>\n<li>Access to all membership-based clubs, regardless of current memberships</li>\n<li>Membership in the Dungeon Book of the Floor Club (all Spells)</li>\n<li>Free room at all saferooms</li>\n<li>May gain access to a Patron</li>\n<li>Pays +1 Mana to cast Spells that are not &quot;Favored: Bard&quot;</li>\n</ul>\n<p>See also: Classes</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.147</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.147",
+    "classType": "Bard",
+    "bonuses": [
+      "+3 Charisma",
+      "+3 Performance Skill",
+      "+1 in a Weapon Skill of choice",
+      "+2 in a Spell of choice",
+      "+2 Diplomacy Skill",
+      "+1 Good First Impression and Lore Skills",
+      "Access to all membership-based clubs, regardless of current memberships",
+      "Membership in the Dungeon Book of the Floor Club (all Spells)",
+      "Free room at all saferooms",
+      "May gain access to a Patron",
+      "Pays +1 Mana to cast Spells that are not \"Favored: Bard\""
+    ]
+  }
+}

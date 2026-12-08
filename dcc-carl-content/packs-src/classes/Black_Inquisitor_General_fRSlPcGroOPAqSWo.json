@@ -1,0 +1,41 @@
+{
+  "_id": "fRSlPcGroOPAqSWo",
+  "_key": "!items!fRSlPcGroOPAqSWo",
+  "name": "Black Inquisitor General",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Black Inquisitor General.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Types:</strong> Cleric, Mage, Paladin</p>\n<p>A true believer who hunts and kills the faith&#39;s betrayers -- and enjoys it more than a psychopath probably should, using their deity as convenient cover.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Strength and Intelligence</li>\n<li>+1 Charisma</li>\n<li>-2 Constitution</li>\n<li>+3 Find Trap Skill</li>\n<li>+3 in a Weapon Skill of choice</li>\n<li>+2 Trap Engineer Skill</li>\n<li>+2 in a Spell of choice</li>\n<li>+1 Religion Skill</li>\n<li>Can see in total darkness</li>\n<li>Must worship a deity</li>\n<li>Access to all membership-based clubs, regardless of current memberships</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.zsIeo0axDerUXSNp]{Boring Ol' Cleric}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150",
+    "classType": "",
+    "bonuses": [
+      "+3 Strength and Intelligence",
+      "+1 Charisma",
+      "-2 Constitution",
+      "+3 Find Trap Skill",
+      "+3 in a Weapon Skill of choice",
+      "+2 Trap Engineer Skill",
+      "+2 in a Spell of choice",
+      "+1 Religion Skill",
+      "Can see in total darkness",
+      "Must worship a deity",
+      "Access to all membership-based clubs, regardless of current memberships"
+    ]
+  }
+}

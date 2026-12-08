@@ -1,0 +1,54 @@
+{
+  "_id": "EFDKTMeyZH90C3Y5",
+  "_key": "!items!EFDKTMeyZH90C3Y5",
+  "name": "Explosives Handling",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Explosives Handling.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Makes Attack Skill Checks with standard explosives (see @UUID[Compendium.dcc-carl-content.utility-skills.Item.uGtgWEh9HbkbAFMp]{Throwing}, p.200). Unopposed Skill Check; on Success, handles standard explosive devices safely.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can determine the type, status, and raw materials of explosives handled</li>\n<li>Rank 10: can craft explosives (e.g. dynamite) as a crafting Skill, given explosive raw materials and a Sapper&#39;s Table (see Crafting, p.221)</li>\n<li>Rank 15: can create explosive raw materials from non-volatile materials; crafting takes half the time</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.eMYgyUzxK8h2qJw3]{Bomb Squad Tech}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.cXQDHs16cjDeWcE9]{Explosives-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.193",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "explosives",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can determine the type, status, and raw materials of explosives handled"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "can craft explosives (e.g. dynamite) as a crafting Skill, given explosive raw materials and a Sapper's Table (see Crafting, p.221)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "can create explosive raw materials from non-volatile materials; crafting takes half the time"
+      }
+    ]
+  }
+}

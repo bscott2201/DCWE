@@ -1,0 +1,36 @@
+{
+  "_id": "Tz8zUWD8rBHD3WY2",
+  "_key": "!items!Tz8zUWD8rBHD3WY2",
+  "name": "Necromancer",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Necromancer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Mage, Necromancer</p>\n<p>Specializes in manipulating life forces -- drains the living, raises the dead as (mostly) obedient labor.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Intelligence and Dexterity</li>\n<li>-2 Constitution and Charisma</li>\n<li>+4 Soul Collector and Rise, Dead Minion! Spells</li>\n<li>+2 Drain Life and Second Chance Spells</li>\n<li>Once per rest, may ask the corpse of a dead creature a number of questions equal to Int; it answers as truthfully as it can based on what it knew in life</li>\n<li>Killing an undead Mob heals 1 Health Bar (up to 5 Health Bar per combat)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.qUctYqiOjW6TKaga]{NecroBard}, @UUID[Compendium.dcc-carl-content.classes.Item.OqiEkXo8r0CgiZQf]{Forsaken Aerialist}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.156</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.156",
+    "classType": "Mage, Necromancer",
+    "bonuses": [
+      "+2 Intelligence and Dexterity",
+      "-2 Constitution and Charisma",
+      "+4 Soul Collector and Rise, Dead Minion! Spells",
+      "+2 Drain Life and Second Chance Spells",
+      "Once per rest, may ask the corpse of a dead creature a number of questions equal to Int; it answers as truthfully as it can based on what it knew in life",
+      "Killing an undead Mob heals 1 Health Bar (up to 5 Health Bar per combat)"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "7pJ9ppAPxVSmLzy6",
+  "_key": "!items!7pJ9ppAPxVSmLzy6",
+  "name": "Pathfinder",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Pathfinder.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> Ranks only increase by magical means and training.</li>\n</ul>\n<p>The HUD map zooms out on thought, by a multiplier equal to this Skill&#39;s Rank (e.g. Rank 4 = x4 standard area, extending to 1 mile around the crawler).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: notified when near a saferoom or stairwell</li>\n<li>Rank 10: can see through the map while it&#39;s open on the HUD</li>\n<li>Rank 15: Mobs appear as red dots on the HUD map</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.FNkUgn96dm8pZacU]{Lifebringer}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "Ranks only increase by magical means and training.",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "notified when near a saferoom or stairwell"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "can see through the map while it's open on the HUD"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Mobs appear as red dots on the HUD map"
+      }
+    ]
+  }
+}

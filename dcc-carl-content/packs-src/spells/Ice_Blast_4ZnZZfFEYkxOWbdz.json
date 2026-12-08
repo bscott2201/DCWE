@@ -1,0 +1,56 @@
+{
+  "_id": "4ZnZZfFEYkxOWbdz",
+  "_key": "!items!4ZnZZfFEYkxOWbdz",
+  "name": "Ice Blast",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Ice Blast.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Hope they brought a jacket.&quot;</em></p>\n<p><strong>Type:</strong> Attack, Ice\n<strong>Mana Cost:</strong> 9\n<strong>Range:</strong> 40 feet</p>\n<p>With the howl of blizzard winds, you let loose a compact pocket of freezing cold and ice.</p>\n<p><strong>Base Damage:</strong> 1d8 + Int Ice</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d8 base damage.</li>\n<li>Rank 10: +1d8 base damage, and the target is pushed 10 feet away from you.</li>\n<li>Rank 15: +1d8 base damage, and you can change the range to a 15ft Cone Attack.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.209</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.209",
+    "spellType": "Attack, Ice",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 9,
+    "range": "40 feet",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": true,
+    "damage": "1d8",
+    "damageType": "ice",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d8",
+        "text": "+1d8 base damage."
+      },
+      {
+        "rank": 10,
+        "dice": "1d8",
+        "text": "+1d8 base damage, and the target is pushed 10 feet away from you."
+      },
+      {
+        "rank": 15,
+        "dice": "1d8",
+        "text": "+1d8 base damage, and you can change the range to a 15ft Cone Attack."
+      }
+    ]
+  }
+}

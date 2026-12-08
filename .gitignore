@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dcc-carl-content/packs/
+dcc-carl-world/data/
+*.zip

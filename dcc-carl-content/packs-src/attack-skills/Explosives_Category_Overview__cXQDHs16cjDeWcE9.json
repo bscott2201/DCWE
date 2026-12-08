@@ -1,0 +1,38 @@
+{
+  "_id": "cXQDHs16cjDeWcE9",
+  "_key": "!items!cXQDHs16cjDeWcE9",
+  "name": "Explosives (Category Overview)",
+  "img": "icons/svg/sword.svg",
+  "folder": "tQvIJsly6UTKRQyy",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Explosives-Skills-Overview.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p>Handling explosives uses the @UUID[Compendium.dcc-carl-content.utility-skills.Item.EFDKTMeyZH90C3Y5]{Explosives Handling}, @UUID[Compendium.dcc-carl-content.utility-skills.Item.hk9woI6Df875bGLT]{Goblin Explosives}, and @UUID[Compendium.dcc-carl-content.utility-skills.Item.xgWNhIZBAUrucyIf]{Incendiary Device Handling} Utility Skills, not a dedicated Attack Skill -- these also apply when crafting explosives at a Sapper&#39;s Table (Fourth Floor+). See Area of Effect Attacks (p.83) for targeting/Difficulty/miss rules on thrown explosives; a thrown explosive doesn&#39;t use an explosives Skill to attack with, but the GM should call for an Unopposed handling Skill Check before the throw.</p>\n<p>Explosives grow more complex on lower floors than the Tutorial Floors&#39; &quot;light and throw&quot; variety.</p>\n<h2>Sample Explosives by Floor</h2>\n<table>\n<thead>\n<tr>\n<th>Floor</th>\n<th>Explosive</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Standard Explosive -- Dynamite</td>\n<td>1d6 Bludgeoning, 0ft Blast radius + 5ft Splash</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Goblin Explosive -- Dynamite</td>\n<td>2d6 Bludgeoning, 5ft Blast radius + 5ft Splash</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Incendiary Device -- Carl&#39;s Jug O&#39; Boom</td>\n<td>1d8 Fire, 5ft Blast radius + 15ft Splash; losing 1+ Health Bar slot inflicts the Burned Debuff</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Goblin Explosive -- Hob-Lobbers</td>\n<td>3d6 Piercing, +10ft Splash</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Standard Explosive -- Demon Det Cord</td>\n<td>5d6 Bludgeoning, x2 damage to objects; can only target non-moving targets</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Incendiary Device -- Gnomish Knock-Knock</td>\n<td>4d6 Fire, 10ft Blast radius + 10ft Splash; failing to Evade inflicts Burned; notoriously unstable fuel-air explosive -- Critical Fail on a Natural 1-4</td>\n</tr>\n</tbody></table>\n<p>Most explosives are custom-made rather than store-bought (Carl&#39;s own Jelly Bombs, Banger Spheres, Chum Bombs, etc.).</p>\n<h2>Smoke</h2>\n<p>Used for concealment, distraction, and confusion; attacking into or out of smoke is made with Disadvantage (see Mob Advantage/Disadvantage, p.60). Thrown smoke bombs use the @UUID[Compendium.dcc-carl-content.utility-skills.Item.uGtgWEh9HbkbAFMp]{Throwing} Skill for targeting/Difficulty/miss rules; no Skill Check is needed to drop one in the thrower&#39;s own space.</p>\n<table>\n<thead>\n<tr>\n<th>Floor</th>\n<th>Smoke Item</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Goblin Smoke Bomb</td>\n<td>Multicolor smoke, 30ft radius from impact, up to 3-minute duration (a slight breeze dissipates it in 1 minute)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Hobgoblin Smoke Curtain</td>\n<td>Dense white fog, 60ft radius, holds even in a breeze</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Hobgoblin Disco Ball</td>\n<td>A Smoke Curtain infused (see @UUID[Compendium.dcc-carl-content.utility-skills.Item.4bSbhQ4Vb6wDUYd2]{Infusion}) with an Invisibility potion; thick multi-hued smoke that blinds everyone in the area, friend and foe alike</td>\n</tr>\n</tbody></table>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.185-186</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.185-186",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "explosives",
+    "upgrades": []
+  }
+}

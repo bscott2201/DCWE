@@ -1,0 +1,135 @@
+{
+  "_id": "MJuLowdkYL0QtH0d",
+  "_key": "!actors!MJuLowdkYL0QtH0d",
+  "name": "Cow-Tailed Brindle Grub",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Cow-Tailed Brindle Grub.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Cow-Tailed Brindle Grub",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "dxRDXKNJyIdocMJb",
+      "_key": "!actors.items!MJuLowdkYL0QtH0d.dxRDXKNJyIdocMJb",
+      "name": "Sting",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+2 Piercing, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.106",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d6+2",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 3,
+    "creatureType": "Beastly",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "10+S",
+    "dr": 2,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.106",
+    "details": {
+      "biography": "<p>The leveled-up form of @UUID[Compendium.dcc-carl-content.bestiary.Actor.kXbQ1zm9Li5VRuY4]{Brindle Grub}, roughly twice the size (large-dog-sized), with a long pointed tail it whips with minimal effectiveness -- the final stage before it cocoons into a pupa and eventually emerges as a @UUID[Compendium.dcc-carl-content.bestiary.Actor.K0Reb16AmO7HEbV6]{Brindled Vespa}. Killing it while it&#39;s a pupa (10 hours, same stats but can&#39;t attack, +2 DR from the cocoon) prevents the transformation.</p>\n<h2>Stat Block</h2>\n<p><strong>Cow-Tailed Brindle Grub</strong> -- Mob; Petite (3), Beastly</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>3</td>\n<td>11+F</td>\n<td>11+F</td>\n<td>10+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>4 (+2)</td>\n<td>1 (+1)</td>\n<td>7 (+3)</td>\n<td>1 (+1)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Sting:</strong> 12+F to hit, 1d6+2 Piercing, 5ft range.</p>\n<p><strong>Notes:</strong> <em>Upgraded Janitor Mob</em> -- the leveled-up form of the Brindle Grub; continues prioritizing corpses, and on eating enough transforms into a pupa for 10 hours (same stats, can&#39;t attack, +2 DR) before becoming a Brindled Vespa. Killing the pupa prevents the transformation. A crawler who kills one with an Amazing Success or better via melee weapon is covered in white goo, suffering Disadvantage on Dexterity-based Skills until cleaned off in a saferoom.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.kXbQ1zm9Li5VRuY4]{Brindle Grub}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.K0Reb16AmO7HEbV6]{Brindled Vespa}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.106</em></p>",
+      "notes": ""
+    }
+  }
+}

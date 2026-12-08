@@ -1,0 +1,38 @@
+{
+  "_id": "G4GjCOJzEbH0EBjK",
+  "_key": "!items!G4GjCOJzEbH0EBjK",
+  "name": "Elemental Monk",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Elemental Monk.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Mage, Monk</p>\n<p>Monastic training redirected toward the elements after a too-cheap monastery skipped proper weapons training -- earth, wind, water, and fire, wielded both subtly and not.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Intelligence and Dexterity</li>\n<li>+3 Unarmed Combat Skill</li>\n<li>+1 Dirt Clod, Fire Fingers, and Frost Scar Spells</li>\n<li>+1 in all Spells with the Electric, Fire, and Ice damage types</li>\n<li>Advantage when attacking elemental creatures</li>\n<li>Can breathe underwater</li>\n<li>Can burrow</li>\n<li>Can fly</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.A9h06WVvqKlb9IGs]{Boring Ol' Monk}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.156</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.156",
+    "classType": "Mage, Monk",
+    "bonuses": [
+      "+2 Intelligence and Dexterity",
+      "+3 Unarmed Combat Skill",
+      "+1 Dirt Clod, Fire Fingers, and Frost Scar Spells",
+      "+1 in all Spells with the Electric, Fire, and Ice damage types",
+      "Advantage when attacking elemental creatures",
+      "Can breathe underwater",
+      "Can burrow",
+      "Can fly"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "Vu8r5Wd8PJepbx2c",
+  "_key": "!actors!Vu8r5Wd8PJepbx2c",
+  "name": "Dream Eater",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Dream Eater.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dream Eater",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "8cvqOcQi29ueHTaj",
+      "_key": "!actors.items!Vu8r5Wd8PJepbx2c.8cvqOcQi29ueHTaj",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+2 Psychic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Nightmares Debuff (for the rest of the current Floor, wakes each \"morning\" with the Fatigued Debuff).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.117-118",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+2",
+        "damageType": "psychic",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Nightmares Debuff (for the rest of the current Floor, wakes each \"morning\" with the Fatigued Debuff)."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 5,
+    "tier": "5",
+    "size": 2,
+    "creatureType": "Shadow",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 5,
+      "max": 5
+    },
+    "mana": {
+      "value": 10,
+      "max": 10
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.117-118",
+    "details": {
+      "biography": "<p>Pitch-black, cat-sized shadow creatures that stalk the @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM#neighborhood-mind-maze]{Mind Maze}&#39;s hallways, waiting for exhausted crawlers to rest so they can creep close and feed on the fear and tension of induced nightmares. Usually seen in black-cat form but can shift into other similarly-sized creatures (owls, ferrets, monitor lizards, miniature pigs) -- always keeping a spider-like cluster of eyes above a mouth of sharp, iridescent teeth. Mind Maze Mobs (Dream Eaters included) lack conscious thought and are immune to the Neighborhood&#39;s own psionic effects.</p>\n<h2>Stat Block</h2>\n<p><strong>Dream Eater</strong> -- Mob; Small (2), Shadow</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>5</td>\n<td>14+F</td>\n<td>12+F</td>\n<td>20+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>3 (+2)</td>\n<td>10 (+4)</td>\n<td>3 (+2)</td>\n<td>3 (+2)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Bite:</strong> 14+F to hit, 2d6+2 Psychic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Nightmares Debuff (for the rest of the current Floor, wakes each &quot;morning&quot; with the Fatigued Debuff).</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.KM5ctqEMkXOU3LVw]{Lost Souls}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ObWPYEUiRHajtLI4]{Mind Horror}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.g397Zh6XbWWdvytQ]{Troglodyte Basher}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.EV4DMzJGn6mX5RN7]{Cardium Clam}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.117-118</em></p>",
+      "notes": ""
+    }
+  }
+}

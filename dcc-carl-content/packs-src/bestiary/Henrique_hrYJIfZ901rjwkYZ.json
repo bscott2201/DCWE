@@ -1,0 +1,103 @@
+{
+  "_id": "hrYJIfZ901rjwkYZ",
+  "_key": "!actors!hrYJIfZ901rjwkYZ",
+  "name": "Henrique",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Henrique.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Henrique",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 19,
+    "tier": "L19",
+    "size": 4,
+    "creatureType": "NPC",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.486-489",
+    "details": {
+      "biography": "<p>Grease Gremlin, Level 19. Section supervisor of a rapid-deployment repair team in the Dropworks; newly promoted and insufferably proud of it, hiding bone-deep insecurity behind officiousness. Forces his crew to keep working at their posts through the Flavisham crisis rather than seek shelter, even as coworkers are picked off. If crawlers undermine his authority or convince the workers to abandon their posts, the employees hand over two signal dampeners (causes @UUID[Compendium.dcc-carl-content.bestiary.Actor.u2U6zjYYXnMwlAVA]{Harvester}s to ignore the wearer unless attacked/interfered with) -- but Henrique then admits he won&#39;t finish assessing a downed elevator with a dead crawler inside, at the bottom of the Dropworks.</p>\n<pre><code>Henrique. Grease Gremlin. Level 19.\nNPC; uses the standard @UUID[Compendium.dcc-carl-content.bestiary.Actor.3ajavFfZOmVe1uxC]{Grease Gremlin} stat block and abilities (Fast Disassemble, Multi-Weapon, Fast Assembly, Irritable Worker).\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.486-489</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "rh9aOh1d598DgikZ",
+  "_key": "!items!rh9aOh1d598DgikZ",
+  "name": "Swimming",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "QfIsjmK2Lx2qTsZv",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Swimming.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Strength</p>\n<p><strong>Limitations:</strong> After 1 minute of Swimming (Success or Fail) or immediately on a Major Fail or worse, gain the Fatigued Debuff.</p>\n<p>Use this Skill when there are consequences for not swimming strongly or well rather than when you&#39;re taking a casual swim — for instance, racing for your life, swimming against a strong current, or trying to get to shore to avoid a waterfall. Make an Unopposed Skill Check every 30 seconds.</p>\n<p>On Success, you swim well despite the danger.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: After 2 minutes of Swimming (Success or Fail), gain the Fatigued Debuff.</li>\n<li>Rank 10: You can swim at your full Move rate as an Action, but you still can&#39;t take a 10ft Step.</li>\n<li>Rank 15: Make this Check every 5 minutes, and only gain the Fatigue Debuff on a Critical Fail.</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201-202</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.201-202",
+    "category": "utility",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "After 1 minute of Swimming (Success or Fail) or immediately on a Major Fail or worse, gain the Fatigued Debuff.",
+    "group": "movement",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "After 2 minutes of Swimming (Success or Fail), gain the Fatigued Debuff."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You can swim at your full Move rate as an Action, but you still can't take a 10ft Step."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Make this Check every 5 minutes, and only gain the Fatigue Debuff on a Critical Fail."
+      }
+    ]
+  }
+}

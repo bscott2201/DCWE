@@ -1,0 +1,54 @@
+{
+  "_id": "wk7mW2iqA7Ta9Del",
+  "_key": "!items!wk7mW2iqA7Ta9Del",
+  "name": "Acute Ears",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Acute Ears.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence | <strong>Passive</strong></p>\n<p>Improves hearing and reveals more Mobs on the HUD minimap; the information is &quot;somewhat reliable.&quot;</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: adds the Mob&#39;s size and whether it&#39;s been encountered before to the red dot indicator</li>\n<li>Rank 10: Mobs of a lower Level than the crawler cannot Ambush the party</li>\n<li>Rank 15: Mobs cannot Ambush the party</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186",
+    "category": "passive",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "passive",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "adds the Mob's size and whether it's been encountered before to the red dot indicator"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Mobs of a lower Level than the crawler cannot Ambush the party"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Mobs cannot Ambush the party"
+      }
+    ]
+  }
+}

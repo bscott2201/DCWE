@@ -1,0 +1,39 @@
+{
+  "_id": "JoXrNV6nRitouKYb",
+  "_key": "!items!JoXrNV6nRitouKYb",
+  "name": "Hobgoblin",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Hobgoblin.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Large, muscular, explosively destructive alien hooligans, famously ugly even by Gorgon standards. Excel at trapmaking, explosives, and all-out mayhem. Best suited for Rogue and Fighter-based Classes.</p>\n<p><strong>Prerequisites:</strong> Rank 5+ in Explosives Handling and any Trap-based Skill.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+1 Dexterity</li>\n<li>-5 Charisma (Charisma capped at 10)</li>\n<li>+3 in all Trap-based and Explosive-based Skills</li>\n<li>+1 Regeneration Skill</li>\n<li>Free access to all Hobgoblin Sapper Workshops</li>\n<li>At the end of each floor, roll one Explosive- or Trap-based Skill Advancement Check with Advantage</li>\n<li>All explosive and trap-making Skills can be raised to Rank 20</li>\n<li>+1 Popularity when killing an enemy with a trap or explosive (once per scene)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.NjTKlTfldWH8b8UP]{Grulke}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.142</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.142",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+1 Dexterity",
+      "-5 Charisma (Charisma capped at 10)",
+      "+3 in all Trap-based and Explosive-based Skills",
+      "+1 Regeneration Skill",
+      "Free access to all Hobgoblin Sapper Workshops",
+      "At the end of each floor, roll one Explosive- or Trap-based Skill Advancement Check with Advantage",
+      "All explosive and trap-making Skills can be raised to Rank 20",
+      "+1 Popularity when killing an enemy with a trap or explosive (once per scene)"
+    ]
+  }
+}

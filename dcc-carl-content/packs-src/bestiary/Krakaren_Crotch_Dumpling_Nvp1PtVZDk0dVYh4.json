@@ -1,0 +1,135 @@
+{
+  "_id": "Nvp1PtVZDk0dVYh4",
+  "_key": "!actors!Nvp1PtVZDk0dVYh4",
+  "name": "Krakaren Crotch Dumpling",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Krakaren Crotch Dumpling.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Krakaren Crotch Dumpling",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "7Wg9ROimjNCdq4rX",
+      "_key": "!actors.items!Nvp1PtVZDk0dVYh4.7Wg9ROimjNCdq4rX",
+      "name": "Bore",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d2+1 Piercing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.504",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d2+1",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 1,
+    "tier": "L1",
+    "size": 1,
+    "creatureType": "Aberration",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "5",
+    "dr": 1,
+    "health": {
+      "value": 1,
+      "max": 1
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.504",
+    "details": {
+      "biography": "<p>The first stage of Krakaren evolution -- tiny clones of the original Krakaren, about the size of a grain of sand individually and seldom encountered alone. The Cerulean Star stores millions of inert dumpling eggs, loaded by @UUID[Compendium.dcc-carl-content.bestiary.Actor.LhUACIwAmBNCDOud]{Pooka Goal Digger}s into the sedatives distributed to Fourth Floor Mobs.</p>\n<pre><code>Krakaren Crotch Dumpling\nMob; Tiny (1), Aberration\n\nLevel: 1    Surprise: 11+F    Evade: 11+F    Move: 5    DR: 1\nStr: 2 (+1)   Int: 1 (+1)   Con: 2 (+1)   Dex: 2 (+1)   Cha: 1 (+1)\n\nBore: 11+F to hit, 1d2+1 Piercing, 5ft range\n  Any hit crawler gains the Poisoned Debuff.\n\nNotes:\nFast Growth -- Doubles in size at the end of each round of combat. Each size increase grants an additional HB slot, and its Con Mod (in HB slots) and damage each increase by +1.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.504</em></p>",
+      "notes": ""
+    }
+  }
+}

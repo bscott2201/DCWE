@@ -1,0 +1,17 @@
+{
+  "_id": "2Ag7b7H8f1T9i54j",
+  "_key": "!folders!2Ag7b7H8f1T9i54j",
+  "name": "Intelligence",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

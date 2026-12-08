@@ -1,0 +1,197 @@
+{
+  "_id": "yv1n5er3ZetitaLS",
+  "_key": "!actors!yv1n5er3ZetitaLS",
+  "name": "The Dispenser",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/The Dispenser.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "The Dispenser",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "GvrIxhh9fdeEf0kH",
+      "_key": "!actors.items!yv1n5er3ZetitaLS.GvrIxhh9fdeEf0kH",
+      "name": "Aerial Slam",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d10+6 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.379-380",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "3d10+6",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "55MCNqAc19ikV172",
+      "_key": "!actors.items!yv1n5er3ZetitaLS.55MCNqAc19ikV172",
+      "name": "Caustic Mist",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+4 Acid, 20ft Cone +10ft Splash</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.379-380",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+4",
+        "damageType": "acid",
+        "range": "",
+        "area": "20ft Cone +10ft Splash",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "VMs8Ge5bPjmRw3gz",
+      "_key": "!actors.items!yv1n5er3ZetitaLS.VMs8Ge5bPjmRw3gz",
+      "name": "Tail Whip",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+6 Slashing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.379-380",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d6+6",
+        "damageType": "slashing",
+        "range": "10ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 52,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 30,
+    "tier": "Level 30 Neighborhood Boss",
+    "size": 6,
+    "creatureType": "Beastly",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 3,
+    "health": {
+      "value": 13,
+      "max": 13
+    },
+    "mana": {
+      "value": 12,
+      "max": 12
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.379-380",
+    "details": {
+      "biography": "<p>The Necropolis Neighborhood Boss -- a giant manta ray, part blender, part fog machine, that led the army of animated corpses erupting from Scolopendra&#39;s nine-tier attack. Consumes meat and dispenses clouds of red mist that invigorate its undead minions (Shambling Berserkers, Rumble Weeds). Lairs in a hollowed-out mortuary cave in the Bone Bramble quarter, camouflaged against the stone until it peels away to attack. Swoops overhead gassing the party with mist while its minions swarm in and go berserk from the exposure; can slam into crawlers with its bulk to try to swallow them.</p>\n<p><strong>Clues:</strong> well-camouflaged -- watch for Advantage on its attacks in round 1; attacks on its rear gain Advantage (its head is wide and hard to turn); beware being swallowed after a knockdown.</p>\n<pre><code>The Dispenser\nNeighborhood Boss; Huge (6), Beastly\n\nLevel    Surprise    Evade    Move    DR\n  30        14+F       15+F    30+S     3\n\nStr        Int       Con       Dex      Cha\n52 (+6)   12 (+4)    24 (+5)   22 (+5)   5 (+2)\n\nAerial Slam: 16+F to hit, 3d10+6 Bludgeoning, 5ft range\nAny hit crawler gains the Take Down Debuff.\nCaustic Mist: 15+F to hit, 3d8+4 Acid, 20ft Cone +10ft Splash\nAny crawler who fails to Evade gains the Burned Debuff.\nTail Whip: 16+F to hit, 5d6+6 Slashing, 10ft range\nOn an Evade Major Fail or worse, the crawler gains the Staggered Debuff.\n\nNotes: Camouflage -- Advantage on its attacks during round 1 of combat. Them&#39;s Good Eatin&#39; -- spends an action to swallow any crawler with the Take Down Debuff from Aerial Slam (first attack against a target always uses Aerial Slam when available); a failed Str Stat Check inflicts the Swallowed Debuff (1d10+F Acid each round until escape via a Str-Opposed Escape Artist Skill Check or an equal-Difficulty Str Stat Check; the Dispenser&#39;s DR doesn&#39;t apply to a Swallowed crawler&#39;s attacks). Big Head, But Beady Eyes -- rear attacks against it have Advantage. Flight -- moves through air as though on the ground.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.vFlit72WAnTPLdka]{Shambling Berserker}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.axUSqWfyAp5NRJyJ]{Rumble Weed}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8]{Locations} (The Necropolis, Bone Bramble), @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.QQ26t0yevYe7KC1W]{Stat-Block-Format}, @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.X0whLbLxRsj4ZhZN]{Building-Mobs-and-Bosses}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.379-380</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "kWjftGbLxpBPI67m",
+  "_key": "!items!kWjftGbLxpBPI67m",
+  "name": "Enchanted Anarchist's Battle Rattle",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Torso. A sleeveless jacket, meager base protection, but hosts as many upgrade patches as will fit -- one of the most upgradeable protection items in the game.</p>\n<ul>\n<li>+1 to all five Stats, increasing +1 per compatible patch added (doubled if an eligible Back Patch is added)</li>\n<li>Access to the Desperado Club</li>\n<li>Access to the Naughty Boys Employment Agency</li>\n<li>+50% Throwing range and adds Dex Mod a second time to hit for all thrown explosives</li>\n<li>+5 Accessory Gear Slots</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "torso",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

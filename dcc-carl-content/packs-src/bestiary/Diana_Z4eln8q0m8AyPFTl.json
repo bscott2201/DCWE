@@ -1,0 +1,103 @@
+{
+  "_id": "Z4eln8q0m8AyPFTl",
+  "_key": "!actors!Z4eln8q0m8AyPFTl",
+  "name": "Diana",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Diana.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Diana",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 44,
+    "tier": "L44",
+    "size": 4,
+    "creatureType": "NPC (Dirigible Gnome Commander, rogue)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611",
+    "details": {
+      "biography": "<p>A rogue Dirigible Gnome of unusual height, holed up repairing an old Gnomish Drop Bear in The Last Resort&#39;s garage after a falling-out with @UUID[Compendium.dcc-carl-content.bestiary.Actor.dgU7yPBtNswt4CTH]{Braen} (who called her a traitor for looking down on him -- literally, given her height). Wary of tall-folk but bribable, cajolable, or threatenable; happily helps anyone declaring intent to kill Braen, including flying them to the Gnome Academy. Uses the @UUID[Compendium.dcc-carl-content.bestiary.Actor.RbCukeTLjlSi4wF8]{Dirigible Gnome Commander} stat block.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.611</em></p>",
+      "notes": ""
+    }
+  }
+}

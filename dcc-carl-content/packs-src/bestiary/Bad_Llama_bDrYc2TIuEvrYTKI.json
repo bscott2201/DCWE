@@ -1,0 +1,135 @@
+{
+  "_id": "bDrYc2TIuEvrYTKI",
+  "_key": "!actors!bDrYc2TIuEvrYTKI",
+  "name": "Bad Llama",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Bad Llama.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Bad Llama",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "wDeTqwVHgf0zd4OJ",
+      "_key": "!actors.items!bDrYc2TIuEvrYTKI.wDeTqwVHgf0zd4OJ",
+      "name": "Lava Spit",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d8+3 Fire, 30ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51-52 (Neighborhood: The Webbinghoods); also the worked example in the Core Rulebook's Stat-Block-Format (p.269-270, identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.13 (Bad Llama Neighborhood flavor: a trailer-park community of anthropomorphic camelids dealing drugs and hiring thugs)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "1d8+3",
+        "damageType": "fire",
+        "range": "30ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the target gains the Burning Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 5,
+    "creatureType": "Mob (Mutated)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51-52 (Neighborhood: The Webbinghoods); also the worked example in the Core Rulebook's Stat-Block-Format (p.269-270, identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.13 (Bad Llama Neighborhood flavor: a trailer-park community of anthropomorphic camelids dealing drugs and hiring thugs)",
+    "details": {
+      "biography": "<p>Fuzzy, cuddly-looking, and absolutely not to be pet -- Bad Llamas run most of the organized crime out of the Webbinghoods (drugs, protection rackets), spit fireballs from a glowing throat pouch, and summon family with a loud bray. Wear denim jackets with family-crime-clan patches. Also used verbatim as the Core Rulebook&#39;s worked &quot;How to Read a Stat Block&quot; example.</p>\n<pre><code>Bad Llama. Level 3.\n\nMob; Large (5), Mutated\n\nLevel / Surprise / Evade / Move / DR\n3 / 11+F / 13+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n3 (+2) / 1 (+1) / 3 (+2) / 6 (+3) / 1 (+1)\n\nLava Spit: 13+F to hit, 1d8+3 Fire, 30ft range\n  On an Evade Major Fail or worse, the target gains the Burning Debuff.\n\nNotes: Bad Reflux -- Attacks can target the lava pouch in the Llama&#39;s throat during rounds when it uses Lava Spit, but this adds +2 to the Llama&#39;s Evade. The pouch ruptures if such an Attack deals damage, killing the Llama and setting its corpse aflame.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.QQ26t0yevYe7KC1W]{Stat-Block-Format}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.txapv8mdVTnWl8Uy]{Slimy Croaker}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{The Webbinghoods}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.51-52 (Neighborhood: The Webbinghoods); also the worked example in the Core Rulebook's Stat-Block-Format (p.269-270, identical stats); atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.13 (Bad Llama Neighborhood flavor: a trailer-park community of anthropomorphic camelids dealing drugs and hiring thugs)</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "yIyRLX4p7EfUoVz8",
+  "_key": "!items!yIyRLX4p7EfUoVz8",
+  "name": "Trap Engineer",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Trap Engineer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Used to craft traps via a Sapper&#39;s Table with a Trap Module (3,000 gold; see Crafting).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Roll with Advantage when making non-explosive traps.</li>\n<li>Rank 10: Your traps can be set to trigger only against a specific Mob, Boss, NPC, or crawler.</li>\n<li>Rank 15: Add a +5 Splash to your trap at no additional Difficulty, and your crafting takes half the time.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.njxJCQ8dgMCwpXV4]{Find Trap}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.203</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.203",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "crafting",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Roll with Advantage when making non-explosive traps."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Your traps can be set to trigger only against a specific Mob, Boss, NPC, or crawler."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Add a +5 Splash to your trap at no additional Difficulty, and your crafting takes half the time."
+      }
+    ]
+  }
+}

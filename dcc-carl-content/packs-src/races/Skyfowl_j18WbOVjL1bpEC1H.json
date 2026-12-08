@@ -1,0 +1,38 @@
+{
+  "_id": "j18WbOVjL1bpEC1H",
+  "_key": "!items!j18WbOVjL1bpEC1H",
+  "name": "Skyfowl",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Skyfowl.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Regal, devout, and more than a little self-righteous bird-people whose physical form varies by origin -- wild hawk-like flights vs. dull-feathered, small-winged city dwellers. All believe fervently in their own superiority. Good choice for any non-frontline Fighter Class.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+3 Dexterity and Charisma</li>\n<li>-1 Strength and Constitution</li>\n<li>+2 Slice Attack Skill</li>\n<li>+2 in all Charisma-based Skills</li>\n<li>Advantage on Perception Skill for observing things 10+ feet away</li>\n<li>Capable of flight for up to 3 minutes per scene (Cleric-based Classes have their wings clipped: only 10-second hops when flying)</li>\n<li>+1 Popularity on a Critical Hit on a Leadership, Perception, Persuasion, or Taunt Skill Check</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.fE1lcwvvsBCN6Pqd]{Pterolykos}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.143</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.143",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+3 Dexterity and Charisma",
+      "-1 Strength and Constitution",
+      "+2 Slice Attack Skill",
+      "+2 in all Charisma-based Skills",
+      "Advantage on Perception Skill for observing things 10+ feet away",
+      "Capable of flight for up to 3 minutes per scene (Cleric-based Classes have their wings clipped: only 10-second hops when flying)",
+      "+1 Popularity on a Critical Hit on a Leadership, Perception, Persuasion, or Taunt Skill Check"
+    ]
+  }
+}

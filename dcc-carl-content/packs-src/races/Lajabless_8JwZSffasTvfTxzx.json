@@ -1,0 +1,37 @@
+{
+  "_id": "8JwZSffasTvfTxzx",
+  "_key": "!items!8JwZSffasTvfTxzx",
+  "name": "Lajabless",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Lajabless.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Caribbean-folklore shapeshifters who live two lives: beautiful and magically potent (but physically weak) by day, hideous and powerfully strong (but magically depleted) by night. Always has one humanoid leg and one animal leg. Ideal for a diverse half-caster build.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+5 Intelligence during the day, +5 Strength during the night</li>\n<li>+2 in two Spells of choice</li>\n<li>+3 in one Weapon Skill of choice</li>\n<li>Advantage when using Ambush and Intimidation Skills</li>\n<li>During the day: Strength is halved, but Spells cost half Mana to cast</li>\n<li>During the night: Strength is doubled, but Spells cost double Mana to cast</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.cWBXT7ygzbAbQPwD]{Doppelgänger}, @UUID[Compendium.dcc-carl-content.races.Item.hGWivMzUzXL2KPwn]{Changeling}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.138</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.138",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+5 Intelligence during the day, +5 Strength during the night",
+      "+2 in two Spells of choice",
+      "+3 in one Weapon Skill of choice",
+      "Advantage when using Ambush and Intimidation Skills",
+      "During the day: Strength is halved, but Spells cost half Mana to cast",
+      "During the night: Strength is doubled, but Spells cost double Mana to cast"
+    ]
+  }
+}

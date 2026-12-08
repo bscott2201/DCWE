@@ -1,0 +1,166 @@
+{
+  "_id": "8H1rXfC79jGAq1Ad",
+  "_key": "!actors!8H1rXfC79jGAq1Ad",
+  "name": "Whisper",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Whisper.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Whisper",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "xp5pmYoxS0Y0bXY9",
+      "_key": "!actors.items!8H1rXfC79jGAq1Ad.xp5pmYoxS0Y0bXY9",
+      "name": "Light Lance",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Force, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.628-629",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "force",
+        "range": "50ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "9NHdybYRbazyo24F",
+      "_key": "!actors.items!8H1rXfC79jGAq1Ad.9NHdybYRbazyo24F",
+      "name": "Polychrome Vortex Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Force, 60ft range, 15ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.628-629",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "force",
+        "range": "60ft range",
+        "area": "15ft Blast radius",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blinded Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 51,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 40,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 31,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 32,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 26,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 50,
+    "tier": "L50",
+    "size": 4,
+    "creatureType": "NPC (Bune Polychromatic Lightcaster)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+2",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 40,
+      "max": 40
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.628-629",
+    "details": {
+      "biography": "<p>Bune Polychromatic Lightcaster, Level 50. Rules from a cloud-bound castle (potential Castle) with shifting rainbow-metallic scales and a rainbow-trimmed blue dress. Once content to simply lament the world&#39;s dullness from above, but as @UUID[Compendium.dcc-carl-content.bestiary.Actor.kGarqCLGmcnQzbjz]{Aurion}&#39;s psionic influence grew, she became convinced the world was actively suffering for its lack of color -- and set out to &quot;fix&quot; it with a summoned horde of Rainbow Sprites, whether anyone wants it or not. Rarely descends to the surface herself. Not the true villain of the Quest -- her extremism is Aurion&#39;s doing, feeding on the resulting conflict.</p>\n<pre><code>Whisper\nNPC; Medium (4), Humanoid\n\nLevel: 50    Surprise: 15+F    Evade: 15+F    Move: 20+2    DR: 5\nStr: 51 (+6)   Int: 40 (+5)   Con: 31 (+5)   Dex: 32 (+5)   Cha: 26 (+5)\n\nLight Lance: 16+F to hit, 5d8+5 Force, 50ft range\nPolychrome Vortex Spell: 15+F to hit, 4d6+5 Force, 60ft range, 15ft Blast radius\n  On an Evade Major Fail or worse, the crawler gains the Blinded Debuff.\n\nNotes:\nFlight -- Can move through the air as though on the ground.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.628-629</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "_id": "QlQrYA5Zcl6Oscln",
+  "_key": "!actors!QlQrYA5Zcl6Oscln",
+  "name": "War Mage",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/War Mage.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "War Mage",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "mROvC7vGAPd0H2hh",
+      "_key": "!actors.items!QlQrYA5Zcl6Oscln.mROvC7vGAPd0H2hh",
+      "name": "Elemental Attack Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+7 damage (type depends on Spell Specialization), 100ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "5d6",
+        "damageType": "",
+        "range": "100ft range",
+        "area": "10ft Blast radius",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "ug5eU7DafRemfIXi",
+      "_key": "!actors.items!QlQrYA5Zcl6Oscln.ug5eU7DafRemfIXi",
+      "name": "Cloud Attack Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8+7 damage (type depends on Spell Specialization), 100ft range, 20ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "4d8",
+        "damageType": "",
+        "range": "100ft range",
+        "area": "20ft Blast radius",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff."
+      }
+    },
+    {
+      "_id": "3JhKj288BX9rUhKE",
+      "_key": "!actors.items!QlQrYA5Zcl6Oscln.3JhKj288BX9rUhKE",
+      "name": "Pull Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8+7 Bludgeoning, 100ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "4d8+7",
+        "damageType": "bludgeoning",
+        "range": "100ft range",
+        "area": "",
+        "effect": "Any hit crawler is pulled up to 30ft in the War Mage's chosen direction."
+      }
+    },
+    {
+      "_id": "5TDjskMbRgT7jzlQ",
+      "_key": "!actors.items!QlQrYA5Zcl6Oscln.5TDjskMbRgT7jzlQ",
+      "name": "Skin Peel",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8+7 Slashing, 60ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)",
+        "toHit": {
+          "base": 17,
+          "plusF": true
+        },
+        "damage": "4d8+7",
+        "damageType": "slashing",
+        "range": "60ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains The Taint Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 101,
+        "bonus": 0,
+        "modOverride": 7
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 37,
+    "tier": "37",
+    "size": 4,
+    "creatureType": "Neighborhood Boss (Humanoid, Race)",
+    "surprise": {
+      "base": 17,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 101,
+      "max": 101
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)",
+    "details": {
+      "biography": "<p><strong>Training Day Neighborhood Boss, Level 37.</strong> Despite the name, War Mages are an entire Race, not an occupation or Class -- born when a @UUID[Compendium.dcc-carl-content.bestiary.Actor.nVvU9WC3iXE0IVb6]{Flesher}-created Symbiote is Re-Sleeved a dozen-to-sixteen times, fusing many victims&#39; combined magic into one sentient being. Origins trace to a dungeon predating Earth&#39;s destruction. Each has access to hundreds of Spells across multiple dungeon iterations and total apathy toward others&#39; lives, viewing them as harvestable resources (flesh, bone, screams). One War Mage rides every named train on the floor.</p>\n<pre><code>War Mage.\nNeighborhood Boss; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n37 / 17+F / 14+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n6 (+3) / 101 (+7) / 6 (+3) / 12 (+4) / 11 (+4)\n\nElemental Attack Spell: 17+F to hit, 5d6+7 damage (type depends on Spell Specialization), 100ft range, 10ft Blast radius\nCloud Attack Spell: 17+F to hit, 4d8+7 damage (type depends on Spell Specialization), 100ft range, 20ft Blast radius\n  On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.\nPull Spell: 17+F to hit, 4d8+7 Bludgeoning, 100ft range\n  Any hit crawler is pulled up to 30ft in the War Mage&#39;s chosen direction.\nSkin Peel: 17+F to hit, 4d8+7 Slashing, 60ft range\n  On an Evade Major Fail or worse, the crawler gains The Taint Debuff.\n\nNotes: Sapient Moment of Destruction -- Ten minutes after death, a War Mage&#39;s head explodes for 5d12+7 Force damage, 100ft Burst radius. A crawler can delay this by stowing the head in inventory, pausing the timer.\nSpell Specialization -- Has a specialty area (e.g. Fire, Force, Healing Spells) and can cast any Spell in that area at Rank 15.\nWhat a Know-It-All -- Has access to hundreds of Spells; can spend its move to recall one and use it, and can cast virtually any Spell at Rank 10.\nYou&#39;re Not Done Yet Spell -- Cast on a fallen crawler or Mob, rips the flesh from their body and creates a @UUID[Compendium.dcc-carl-content.bestiary.Actor.nVvU9WC3iXE0IVb6]{Flesher}.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day-neighborhood-general-line-template]{Training Day} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#training-day]{Locations}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.nVvU9WC3iXE0IVb6]{Flesher} -- the precursor creature that becomes a War Mage</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.440-441 (Chapter 8: Training Day)</em></p>",
+      "notes": ""
+    }
+  }
+}

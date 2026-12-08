@@ -1,0 +1,56 @@
+{
+  "_id": "NoTk7lRwVD3zUI8L",
+  "_key": "!items!NoTk7lRwVD3zUI8L",
+  "name": "Minion Army",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Minion Army.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;No army can triumph when subjected to internecine conflict.&quot;</em></p>\n<p><strong>Type:</strong> Intelligence, Area of Effect, Mind Control\n<strong>Mana Cost:</strong> 50\n<strong>Range:</strong> 50ft Burst radius\n<strong>Duration:</strong> 2 minutes\n<strong>Cooldown:</strong> 5 hours\n<strong>Limitations:</strong> 5-minute casting time, and the caster cannot move while casting. Only works against Mobs with an Intelligence of 2+.</p>\n<p>When you cast this spell, choose a target within range. On a Standard Success, 1 in 50 Mobs in the affected area (min 1) become an ally and fight for you without needing to command them. Higher levels of success can turn additional Mobs into allies (GM&#39;s discretion).</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: The casting time is 4 minutes. Duration is 5 minutes.</li>\n<li>Rank 10: Add your Charisma Stat to the Burst radius. Duration is 10 minutes.</li>\n<li>Rank 15: Add your Charisma Stat to the Burst radius. Duration is 15 minutes.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211",
+    "spellType": "Intelligence, Area of Effect, Mind Control",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 50,
+    "range": "50ft Burst radius",
+    "duration": "2 minutes",
+    "cooldown": "5 hours",
+    "limitations": "5-minute casting time, and the caster cannot move while casting. Only works against Mobs with an Intelligence of 2+.",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "The casting time is 4 minutes. Duration is 5 minutes."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Add your Charisma Stat to the Burst radius. Duration is 10 minutes."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Add your Charisma Stat to the Burst radius. Duration is 15 minutes."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "4qpquR2OAcMEJEe8",
+  "_key": "!items!4qpquR2OAcMEJEe8",
+  "name": "Straight-to-DVD Action Hero",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Straight-to-DVD Action Hero.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Fighter</p>\n<p>A budget stuntman-fighter, worse for wear from a perpetually hazardous learning process but scrappy enough to survive it.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Strength, Constitution, Dexterity, and Charisma</li>\n<li>-2 Intelligence</li>\n<li>+2 Unarmed Combat Skill</li>\n<li>+1 Driving, Running, and Performance Skills</li>\n<li>Takes no damage from falling</li>\n<li>+1 DR</li>\n<li>The Manager Benefit</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.uSSgoylTIXvV26Hz]{Boring Ol' Fighter}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.153</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.153",
+    "classType": "Fighter",
+    "bonuses": [
+      "+3 Strength, Constitution, Dexterity, and Charisma",
+      "-2 Intelligence",
+      "+2 Unarmed Combat Skill",
+      "+1 Driving, Running, and Performance Skills",
+      "Takes no damage from falling",
+      "+1 DR",
+      "The Manager Benefit",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "oVfHcuvsQnCwK2za",
+  "_key": "!items!oVfHcuvsQnCwK2za",
+  "name": "Reach Weapon Skills (Category)",
+  "img": "icons/svg/sword.svg",
+  "folder": "9XFICXLq6jOIOyaF",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Reach-Weapon-Skills-Overview.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p>Reach weapons make melee attacks against foes up to 10ft away, but not through occupied spaces. Attacking diagonally through the junction of two spaces is allowed as long as at least one of those spaces is unoccupied.</p>\n<p>Entries: @UUID[Compendium.dcc-carl-content.attack-skills.Item.zsIRBClZAqDcyyDS]{Herding Weapons}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.oT9l7VJOamSjjsXt]{Lance}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.NFbzyGMoPcievJXa]{Polearm}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.qPfljA5nhsWCAoPj]{Quarterstaff}</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.epLI5YKCwU8EwX7K]{Attack-Skills-Overview}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "reach-weapon",
+    "upgrades": []
+  }
+}

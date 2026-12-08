@@ -1,0 +1,197 @@
+{
+  "_id": "zcNlG2TQbzf80lA9",
+  "_key": "!actors!zcNlG2TQbzf80lA9",
+  "name": "Pebbles",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Pebbles.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Pebbles",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "kqIxjjO7aoc5sgxU",
+      "_key": "!actors.items!zcNlG2TQbzf80lA9.kqIxjjO7aoc5sgxU",
+      "name": "Punch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.465 (Chapter 8: The Conga Line)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "lfQ1F4Avoet5ncRh",
+      "_key": "!actors.items!zcNlG2TQbzf80lA9.lfQ1F4Avoet5ncRh",
+      "name": "Fire Blast",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+6 Fire, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.465 (Chapter 8: The Conga Line)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d8+6",
+        "damageType": "fire",
+        "range": "30ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Burned Debuff."
+      }
+    },
+    {
+      "_id": "c4KWK8FhhF5ArrI9",
+      "_key": "!actors.items!zcNlG2TQbzf80lA9.c4KWK8FhhF5ArrI9",
+      "name": "Grease Bomb",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d12 Acid, 30ft range, 10ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.465 (Chapter 8: The Conga Line)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d12",
+        "damageType": "acid",
+        "range": "30ft range",
+        "area": "10ft Blast radius",
+        "effect": "Any crawler who fails to Evade gains the Staggered Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 35,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 40,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 45,
+    "tier": "45",
+    "size": 4,
+    "creatureType": "NPC (Igneous)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 15,
+      "max": 15
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.465 (Chapter 8: The Conga Line)",
+    "details": {
+      "biography": "<p>Igneous NPC, Level 45, Iron Tangle Human Resources Junior Associate. One of Hot Toddy&#39;s three lovers -- confident, friendly, golden-retriever-boyfriend energy, body-builder physique hot enough to melt skin. Fears the friend circle/polycule falling apart; reads relationship/parenting advice books aloud to cover his insecurity. Only attracted to Hot Toddy but loves fellow polycule members @UUID[Compendium.dcc-carl-content.bestiary.Actor.uXJknwoIxICrFfQL]{Toothless Nana} and @UUID[Compendium.dcc-carl-content.bestiary.Actor.9F69wewNjK8DWYhd]{Rivet} as friends.</p>\n<pre><code>Pebbles. Igneous. Level 45.\n\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n45 / 14+F / 15+F / 20+S / 5\n\nStr / Int / Con / Dex / Cha\n35 (+5) / 15 (+4) / 50 (+6) / 20 (+5) / 40 (+5)\n\nPunch: 15+F to hit, 4d6+5 Bludgeoning, 5ft range\nFire Blast: 14+F to hit, 3d8+6 Fire, 30ft range\n  On an Evade Major Fail or worse, the crawler gains the Burned Debuff.\nGrease Bomb: 15+F to hit, 2d12 Acid, 30ft range, 10ft Blast radius\n  Any crawler who fails to Evade gains the Staggered Debuff.\n\nNotes: Hot Body -- Overheats during combat, dealing 1d6+F Fire (5ft Burst) as a free Attack each round that always hits.\n</code></pre>\n<p>Can be replaced by the disguised @UUID[Compendium.dcc-carl-content.bestiary.Actor.skMJ685bwuK3RzfK]{Penthos} mid-Quest -- Penthos-as-Pebbles acts extra macho and criticizes Nana/Rivet to isolate them.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#the-conga-line-neighborhood]{The Conga Line} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#the-conga-line]{Locations}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.uXJknwoIxICrFfQL]{Toothless Nana}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.9F69wewNjK8DWYhd]{Rivet}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.skMJ685bwuK3RzfK]{Penthos}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.465 (Chapter 8: The Conga Line)</em></p>",
+      "notes": ""
+    }
+  }
+}

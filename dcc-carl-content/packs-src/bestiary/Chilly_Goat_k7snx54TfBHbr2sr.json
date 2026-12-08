@@ -1,0 +1,197 @@
+{
+  "_id": "k7snx54TfBHbr2sr",
+  "_key": "!actors!k7snx54TfBHbr2sr",
+  "name": "Chilly Goat",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Chilly Goat.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Chilly Goat",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "7NJSubVAWdYGjMfK",
+      "_key": "!actors.items!k7snx54TfBHbr2sr.7NJSubVAWdYGjMfK",
+      "name": "Horns",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+2 Piercing, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.40 (Neighborhood: Serving Warrens)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d6+2",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "iuyugWIZIpgmpOJp",
+      "_key": "!actors.items!k7snx54TfBHbr2sr.iuyugWIZIpgmpOJp",
+      "name": "Fangs",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d4+3 Piercing, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.40 (Neighborhood: Serving Warrens)",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d4+3",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "tjn8UxPomeQ0ET9c",
+      "_key": "!actors.items!k7snx54TfBHbr2sr.tjn8UxPomeQ0ET9c",
+      "name": "Icy Aura",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+3 Ice, 15ft Burst radius, once every three rounds</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.40 (Neighborhood: Serving Warrens)",
+        "toHit": {
+          "base": 11,
+          "plusF": true
+        },
+        "damage": "1d6+3",
+        "damageType": "ice",
+        "range": "",
+        "area": "15ft Burst radius",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 4,
+    "tier": "4",
+    "size": 3,
+    "creatureType": "Mob (Fanged Goat)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 4,
+      "max": 4
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.40 (Neighborhood: Serving Warrens)",
+    "details": {
+      "biography": "<p>Originally bred as beasts of burden on a snow-covered world -- hardy, intelligent, adaptable mounts, if not for their fanged maws and tendency to devour their own riders/handlers when hungry. Their real danger is an icy aura projected in moments of fear/panic. Ridden by @UUID[Compendium.dcc-carl-content.bestiary.Actor.PeFtWbgHBjLfKQTd]{Rat Shamans} and stabled/converted-storage-unit-kept throughout the Cold Halls quarter of @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Serving Warrens}.</p>\n<pre><code>Chilly Goat. Level 4.\n\nMob; Petite (3), Fanged Goat\n\nLevel / Surprise / Evade / Move / DR\n4 / 11+F / 12+F / 20+S / 1\n\nStr / Int / Con / Dex / Cha\n5 (+2) / 1 (+1) / 6 (+3) / 4 (+2) / 1 (+1)\n\nHorns: 12+F to hit, 1d6+2 Piercing, 5ft range\nFangs: 11+F to hit, 1d4+3 Piercing, 5ft range\nIcy Aura: 11+F to hit, 1d6+3 Ice, 15ft Burst radius, once every three rounds\n\nNotes: Already Chilly -- immune to Cold damage.\nPrefers Being Chilly -- Fire deals x2 damage to Chilly Goats.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.PeFtWbgHBjLfKQTd]{Rat Shaman}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Serving Warrens}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.40 (Neighborhood: Serving Warrens)</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "_id": "U0Y41zZArD9mXORP",
+  "_key": "!actors!U0Y41zZArD9mXORP",
+  "name": "Kibril Altheras Darkoak (Keeble)",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Kibril Altheras Darkoak.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Kibril Altheras Darkoak (Keeble)",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "W9Bns8dQBeg0Hwtj",
+      "_key": "!actors.items!U0Y41zZArD9mXORP.W9Bns8dQBeg0Hwtj",
+      "name": "Kinetic Blast",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d10+6 Force, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d10+6",
+        "damageType": "force",
+        "range": "50ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "9xZEHYiLbQFTiEuA",
+      "_key": "!actors.items!U0Y41zZArD9mXORP.9xZEHYiLbQFTiEuA",
+      "name": "Choking Gas",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>6d6+6 Poison, 30ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "6d6+6",
+        "damageType": "poison",
+        "range": "",
+        "area": "30ft Cone",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff."
+      }
+    },
+    {
+      "_id": "BXRuzVLGMaWj083a",
+      "_key": "!actors.items!U0Y41zZArD9mXORP.BXRuzVLGMaWj083a",
+      "name": "Deadly D4s",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>7d4+6 Piercing, 30ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "7d4+6",
+        "damageType": "piercing",
+        "range": "30ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    },
+    {
+      "_id": "wZg2osamAubdP6Yl",
+      "_key": "!actors.items!U0Y41zZArD9mXORP.wZg2osamAubdP6Yl",
+      "name": "Fire Storm",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 300,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+6 Fire, 50ft range, 20ft Blast radius + 10ft Splash</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d8+6",
+        "damageType": "fire",
+        "range": "50ft range",
+        "area": "20ft Blast radius + 10ft Splash",
+        "effect": "Any crawler who fails to Evade gains the Burned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 55,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 55,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 55,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 60,
+    "tier": "60",
+    "size": 4,
+    "creatureType": "Quest Boss (Elf, Human-blooded)",
+    "surprise": {
+      "base": 16,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 55,
+      "max": 55
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)",
+    "details": {
+      "biography": "<p><strong>A Shelf on an Elf Quest Boss.</strong> Introduced to crawlers as &quot;Keeble,&quot; an Elf trapped under a fallen shelf in @UUID[Compendium.dcc-carl-content.bestiary.Actor.6vG00Y9lWJP5iarL]{Helga Elfcrusher}&#39;s warehouse -- actually the tyrannical elven governor of the Medium Elf Settlement, secretly Human beneath cosplay-quality Elf armor and a &quot;Cosplay Aficionado&quot; obsessed with old tabletop RPGs (carries a shoulder bag of Pathfinder guides and a dog-eared Transformers RPG book). His &quot;marbles&quot; are three d20-shaped Soul Crystals (Blue, Red, Green) that grant him elemental power while eroding his sanity toward cruelty -- their absence had softened him; recovering all three fully restores the tyrant.</p>\n<pre><code>Kibril Altheras Darkoak (Keeble). Elf Cosplay Aficionado.\nLevel 60 Quest Boss!\n\nQuest Boss; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n60 / 16+F / 16+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n55 (+6) / 55 (+6) / 30 (+5) / 55 (+6) / 10 (+4)\n\nKinetic Blast: 16+F to hit, 6d10+6 Force, 50ft range\nChoking Gas: 16+F to hit, 6d6+6 Poison, 30ft Cone\n  On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.\nDeadly D4s: 16+F to hit, 7d4+6 Piercing, 30ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\nFire Storm: 16+F to hit, 5d8+6 Fire, 50ft range, 20ft Blast radius + 10ft Splash\n  Any crawler who fails to Evade gains the Burned Debuff.\n\nNotes: Earthen Wall -- Kibril can create earth/stone walls to separate and isolate crawlers as an action, gaining Advantage on attacks against isolated crawlers.\nSoul Crystal Shield -- Several marble-size soul crystals orbit Kibril, sharing his Evade. A crawler can make an Int-Opposed Perception Check (or an Int Stat Check of the same Difficulty) to identify which crystal governs which effect. Hitting a crystal disrupts the corresponding ability for one round AND lowers Kibril&#39;s DR and Evade by 1 for the following round.\n</code></pre>\n<p><strong>Arena:</strong> A great hall littered with rulebooks, dice, and broken RPG-toy scenery; exits seal shut once the fight begins. Loose dice scattered mid-fight generate rolling hazards based on the numbers they land on.</p>\n<p><strong>Clues:</strong></p>\n<ul>\n<li>Disrupting any orbiting crystal reduces the effectiveness of his attacks.</li>\n<li>Disrupting a specific crystal shuts off the corresponding attack (Firestorm/Earthen Wall/Kinetic) for the following round.</li>\n<li>Watching where loose polyhedral dice land telegraphs which battlefield hazards appear where.</li>\n</ul>\n<p>Fought after returning all three Soul Crystals -- may be joined mid-fight by @UUID[Compendium.dcc-carl-content.bestiary.Actor.S3cV8nZehmVIKq4i]{Kaylee Carter} if she survived losing the green crystal.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#a-shelf-on-an-elf-quest-locations-over-city-ruins]{A Shelf on an Elf} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#a-shelf-on-an-elf]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.QVWhWbxC6xV28NMq]{Gazal Furse}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.6vG00Y9lWJP5iarL]{Helga Elfcrusher}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.S3cV8nZehmVIKq4i]{Kaylee Carter}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.412 (Chapter 7: A Shelf on an Elf)</em></p>",
+      "notes": ""
+    }
+  }
+}

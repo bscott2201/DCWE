@@ -1,0 +1,54 @@
+{
+  "_id": "QkGuP61w7PJHNC3T",
+  "_key": "!items!QkGuP61w7PJHNC3T",
+  "name": "Cockroach",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "biKv40bKiqvE4Eae",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Cockroach.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Constitution</p>\n<ul>\n<li><strong>Limitations:</strong> limited Skill, only learnable via a Race, Class, or item; only marked for Advancement until Rank 5 -- after that, Ranks rise only via magic or training.</li>\n<li><strong>Cooldown:</strong> once per scene.</li>\n</ul>\n<p>When an Attack would drop the crawler to 0% Health Bar, roll an Unopposed Skill Check; on Success, drop to 10% instead.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: no Skill Check required anymore</li>\n<li>Rank 10: the crawler&#39;s Health Bar is unaffected by damage that would drop them to 0%</li>\n<li>Rank 15: cooldown becomes twice per scene; on trigger, heal to 100% and gain +Rank DR until the end of the next combat round</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.gKxuCH5NqKh3S9KE]{Former Child Actor}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.190",
+    "category": "utility",
+    "stat": "con",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "limited Skill, only learnable via a Race, Class, or item; only marked for Advancement until Rank 5 -- after that, Ranks rise only via magic or training.",
+    "group": "limited",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "no Skill Check required anymore"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "the crawler's Health Bar is unaffected by damage that would drop them to 0%"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "cooldown becomes twice per scene; on trigger, heal to 100% and gain +Rank DR until the end of the next combat round"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "4VZFLN6hu7FNbyAV",
+  "_key": "!items!4VZFLN6hu7FNbyAV",
+  "name": "Monster Truck Driver",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Monster Truck Driver.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Fighter</p>\n<p>Loud entrances, poor decisions, and turning terrain into a highlight reel -- uses speed and size, on wheel or heel, as both offense and defense.</p>\n<p><strong>Prerequisites:</strong> Rank 5+ in the Driving Skill.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+4 Constitution</li>\n<li>+2 Dexterity</li>\n<li>-2 Strength</li>\n<li>-2 Intelligence</li>\n<li>+3 Gear Head, Driving, and Pathfinder Skills</li>\n<li>While moving in combat, gains a Con Mod bonus to Health Bar slots equal to 1/10th the Move value of their means of conveyance (on foot, requires a Move Action the previous round)</li>\n<li><strong>Bolt attack:</strong> charges across the room, slamming through everything in the way. [Rank = Floor Number] + Dex to hit, 1d12 Bludgeoning in a 2d10+3ft Line, then gains the Fatigued Debuff. Critical Fail on a Natural 4 or less. Cooldown 30 hours; +1d at Rank 5, 10, and 15 (Rank only increases by Floor)</li>\n<li>Once per combat, when losing 2+ Health Bar slots, roll 1d2 -- on a 1, the attacker also loses 1 Health Bar slot</li>\n<li>Resistance to Force damage</li>\n<li>Silver Earth Box, with guaranteed Earth Hobby Potion</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.uSSgoylTIXvV26Hz]{Boring Ol' Fighter}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.154</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.154",
+    "classType": "Fighter",
+    "bonuses": [
+      "+4 Constitution",
+      "+2 Dexterity",
+      "-2 Strength",
+      "-2 Intelligence",
+      "+3 Gear Head, Driving, and Pathfinder Skills",
+      "While moving in combat, gains a Con Mod bonus to Health Bar slots equal to 1/10th the Move value of their means of conveyance (on foot, requires a Move Action the previous round)",
+      "Bolt attack: charges across the room, slamming through everything in the way. [Rank = Floor Number] + Dex to hit, 1d12 Bludgeoning in a 2d10+3ft Line, then gains the Fatigued Debuff. Critical Fail on a Natural 4 or less. Cooldown 30 hours; +1d at Rank 5, 10, and 15 (Rank only increases by Floor)",
+      "Once per combat, when losing 2+ Health Bar slots, roll 1d2 -- on a 1, the attacker also loses 1 Health Bar slot",
+      "Resistance to Force damage",
+      "Silver Earth Box, with guaranteed Earth Hobby Potion"
+    ]
+  }
+}

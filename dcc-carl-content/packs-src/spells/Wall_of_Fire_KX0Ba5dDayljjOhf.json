@@ -1,0 +1,56 @@
+{
+  "_id": "KX0Ba5dDayljjOhf",
+  "_key": "!items!KX0Ba5dDayljjOhf",
+  "name": "Wall of Fire",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Wall of Fire.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;You&#39;re gonna fall in… to a burnin&#39; ring of fire.&quot;</em></p>\n<p><strong>Type:</strong> Passive, Fire\n<strong>Mana Cost:</strong> 15\n<strong>Range:</strong> 30 feet\n<strong>Duration:</strong> 2 rounds</p>\n<p>Creates a 30ft-long x 7ft-high x 2ft-thick wall of fire.</p>\n<p><strong>Base Damage:</strong> 1d2 Fire for every 1ft of wall the victim passes through, and they gain the Burned Debuff.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d2 base damage. The wall can be turned into a ring of fire. Duration is 5 rounds.</li>\n<li>Rank 10: +1d2 base damage. Creates a 50ft-long x 10ft-high x 3ft-thick wall. Duration is 10 rounds.</li>\n<li>Rank 15: +1d2 base damage. Creates a 100ft-long x 20ft-high x 5ft-thick wall. Duration is 15 rounds.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.216</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.216",
+    "spellType": "Passive, Fire",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 15,
+    "range": "30 feet",
+    "duration": "2 rounds",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": true,
+    "damage": "1d2",
+    "damageType": "fire",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d2",
+        "text": "+1d2 base damage. The wall can be turned into a ring of fire. Duration is 5 rounds."
+      },
+      {
+        "rank": 10,
+        "dice": "1d2",
+        "text": "+1d2 base damage. Creates a 50ft-long x 10ft-high x 3ft-thick wall. Duration is 10 rounds."
+      },
+      {
+        "rank": 15,
+        "dice": "1d2",
+        "text": "+1d2 base damage. Creates a 100ft-long x 20ft-high x 5ft-thick wall. Duration is 15 rounds."
+      }
+    ]
+  }
+}

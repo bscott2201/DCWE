@@ -1,0 +1,54 @@
+{
+  "_id": "L5sBikKuA5gZCoB9",
+  "_key": "!items!L5sBikKuA5gZCoB9",
+  "name": "Investigation",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Investigation.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Spend 10 minutes examining an area or puzzle. Unopposed Skill Check; when taking the Look for Clues Action (p.85), only one Action is needed to use this Skill. On Success, learn something useful.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Advantage if familiar with the area being investigated</li>\n<li>Rank 10: each attempt takes 5 minutes</li>\n<li>Rank 15: Advantage if the parties involved are known (e.g. the puzzle&#39;s maker, or a murder&#39;s victim and main suspect)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.W2t7NW7rhqf45pxK]{Identity Thief}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.196",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Advantage if familiar with the area being investigated"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "each attempt takes 5 minutes"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Advantage if the parties involved are known (e.g. the puzzle's maker, or a murder's victim and main suspect)"
+      }
+    ]
+  }
+}

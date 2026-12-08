@@ -1,0 +1,197 @@
+{
+  "_id": "8aDJFQuOB9jTZBsc",
+  "_key": "!actors!8aDJFQuOB9jTZBsc",
+  "name": "Peregrin Perch Prowlers",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Peregrin Perch Prowlers.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Peregrin Perch Prowlers",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "FCsrIF3MDyMSXopi",
+      "_key": "!actors.items!8aDJFQuOB9jTZBsc.FCsrIF3MDyMSXopi",
+      "name": "Crossbow",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6 Piercing, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.395 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d6",
+        "damageType": "piercing",
+        "range": "50ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "RcGJwPCsPzBv4NFi",
+      "_key": "!actors.items!8aDJFQuOB9jTZBsc.RcGJwPCsPzBv4NFi",
+      "name": "Spear",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d8+5 Piercing, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.395 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d8+5",
+        "damageType": "piercing",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    },
+    {
+      "_id": "18jIAI89b0O1zeNT",
+      "_key": "!actors.items!8aDJFQuOB9jTZBsc.18jIAI89b0O1zeNT",
+      "name": "Grab",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.395 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "5ft range",
+        "area": "",
+        "effect": "Any hit crawler gains the Held Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 21,
+    "tier": "21",
+    "size": 3,
+    "creatureType": "Mob (Skyfowl)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "30+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 11,
+      "max": 11
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.395 (Chapter 7: Most Fowl Murder)",
+    "details": {
+      "biography": "<p>Skyfowl Mob, Level 21. The fastest, smallest, and most openly elitist Skyfowl -- dive-bomb and drop flightless victims (&quot;giving a ticket for one&quot;), explosive tail-feather bombs when angered.</p>\n<pre><code>Peregrin Perch Prowlers. Level 21.\n\nMob; Petite (3), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n21 / 14+F / 15+F / 30+S / 3\n\nStr / Int / Con / Dex / Cha\n21 (+5) / 11 (+4) / 8 (+3) / 22 (+5) / 6 (+3)\n\nCrossbow: 15+F to hit, 3d6 Piercing, 50ft range\nSpear: 15+F to hit, 3d8+5 Piercing, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\nGrab: 15+F to hit, No damage, 5ft range\n  Any hit crawler gains the Held Debuff.\n\nNotes: Catch and Release -- Held crawlers are flown up 30 feet and dropped the next round. To escape, they must make a Str-Opposed Escape Artist Skill Check, or a Str Stat Check with the same Difficulty.\nFlight -- Peregrin Perch Prowlers can move through the air as though on the ground.\nRiled Up -- During the first round of combat, add their Stat Mod to the damage a second time.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#most-fowl-murder-quest-locations-over-city]{Most Fowl Murder} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#most-fowl-murder]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.fWg6BjUU4c8PfcCn]{Headhunter Harriet} -- rules Peregrin&#39;s Perch</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.395 (Chapter 7: Most Fowl Murder)</em></p>",
+      "notes": ""
+    }
+  }
+}

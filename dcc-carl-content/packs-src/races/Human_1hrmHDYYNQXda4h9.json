@@ -1,0 +1,37 @@
+{
+  "_id": "1hrmHDYYNQXda4h9",
+  "_key": "!items!1hrmHDYYNQXda4h9",
+  "name": "Human",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Human.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>The baseline Race -- choosing to remain Human changes nothing about a crawler&#39;s appearance and offers only modest advantages, but the galaxy loves an underdog surviving on wits and tenacity alone.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: typically Medium (4)</li>\n<li>+2 to all Stats</li>\n<li>At the end of each floor, roll one Skill Advancement Check with Advantage if that Skill is Rank 9 or less</li>\n<li>Gain 1 AI Favor each time you level up</li>\n<li>When taking damage, may spend 1 AI Favor to gain DR equal to Con (repeatable while AI Favor lasts)</li>\n<li>Once per day, an untrained Skill Check on a non-Passive Utility Skill may be rolled as if the crawler had 2 Ranks in it</li>\n<li>Once per floor, may spend an Action to remove any single Debuff, even Injuries</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.AfXtODANv5NmXBCR]{Primal}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.137</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.137",
+    "size": "typically Medium (4)",
+    "bonuses": [
+      "Size: typically Medium (4)",
+      "+2 to all Stats",
+      "At the end of each floor, roll one Skill Advancement Check with Advantage if that Skill is Rank 9 or less",
+      "Gain 1 AI Favor each time you level up",
+      "When taking damage, may spend 1 AI Favor to gain DR equal to Con (repeatable while AI Favor lasts)",
+      "Once per day, an untrained Skill Check on a non-Passive Utility Skill may be rolled as if the crawler had 2 Ranks in it",
+      "Once per floor, may spend an Action to remove any single Debuff, even Injuries"
+    ]
+  }
+}

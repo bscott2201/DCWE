@@ -1,0 +1,54 @@
+{
+  "_id": "uGtgWEh9HbkbAFMp",
+  "_key": "!items!uGtgWEh9HbkbAFMp",
+  "name": "Throwing",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "QfIsjmK2Lx2qTsZv",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Throwing.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Strength</p>\n<p>This Skill is used for throwing objects — including dynamite. You can Throw an object that weighs up to your Str in pounds at a distance of up to your Str x10 feet. If you want to Throw a heavier or bulkier item (up to the GM&#39;s discretion), you do so with Disadvantage.</p>\n<p>To hit a target area, make an Unopposed Skill Check. To hit a foe with an object, make an Attack Skill Check vs. the target&#39;s Evade.</p>\n<p>On Success, you hit the target. On Fail, roll 1d8 for direction (see the scatter diagram). The amount the Skill Check missed by is the distance away in feet it lands.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You have Advantage when Throwing to a target who wants to catch what you are throwing.</li>\n<li>Rank 10: Choose the direction on a miss, rather than roll.</li>\n<li>Rank 15: Your Throw range is your Str x20 feet.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.cXQDHs16cjDeWcE9]{Explosives-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202-203</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.202-203",
+    "category": "utility",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You have Advantage when Throwing to a target who wants to catch what you are throwing."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "Choose the direction on a miss, rather than roll."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Your Throw range is your Str x20 feet."
+      }
+    ]
+  }
+}

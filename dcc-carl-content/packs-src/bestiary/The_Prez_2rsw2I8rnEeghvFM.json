@@ -1,0 +1,103 @@
+{
+  "_id": "2rsw2I8rnEeghvFM",
+  "_key": "!actors!2rsw2I8rnEeghvFM",
+  "name": "The Prez",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/The Prez.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "The Prez",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 24,
+    "tier": "L24",
+    "size": 4,
+    "creatureType": "NPC (Non-Combatant, City Elf)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.517",
+    "details": {
+      "biography": "<p>&quot;City Elf Smarmy Politician.&quot; Level 24. Non-Combatant NPC. Carries the memories of a struggling actor whose main claim to fame was once playing the U.S. President in a made-for-TV movie; genuinely believes he&#39;s the real President circa 1983 and that the Atomic Grail can heal the &quot;nuke damage.&quot; Captured and held by the @UUID[Compendium.dcc-carl-content.bestiary.Actor.jvrRcGw3ArVXCRFm]{Lobes} in their fortified &quot;Camelot&quot; car-train, to be executed if not rescued. Self-serving, self-aggrandizing, self-confident, self-righteous, self-absorbed, limited self-control -- wants to salvage 1980s American greatness from the Iron Tangle&#39;s wreckage.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.517</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "DbtZeaSpTjsedmY0",
+  "_key": "!items!DbtZeaSpTjsedmY0",
+  "name": "Twinkle Toes",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Twinkle Toes.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Fly my pretties, fly!&quot;</em></p>\n<p><strong>Type:</strong> Intelligence, Passive\n<strong>Mana Cost:</strong> 2\n<strong>Range:</strong> 5 feet\n<strong>Duration:</strong> A number of seconds equal to your Intelligence.</p>\n<p>Target a pet or minion within range. It has Move x2 for the duration.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: The pet or minion has Move x3 for the duration.</li>\n<li>Rank 10: The pet or minion has Move x4 for the duration.</li>\n<li>Rank 15: The pet or minion has Move x5 for the duration.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.215",
+    "spellType": "Intelligence, Passive",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 2,
+    "range": "5 feet",
+    "duration": "A number of seconds equal to your Intelligence.",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "The pet or minion has Move x3 for the duration."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "The pet or minion has Move x4 for the duration."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "The pet or minion has Move x5 for the duration."
+      }
+    ]
+  }
+}

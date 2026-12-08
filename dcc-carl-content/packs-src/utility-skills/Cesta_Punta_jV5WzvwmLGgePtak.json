@@ -1,0 +1,54 @@
+{
+  "_id": "jV5WzvwmLGgePtak",
+  "_key": "!items!jV5WzvwmLGgePtak",
+  "name": "Cesta Punta",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "B3ch5D0kHU3lqP0b",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Cesta Punta.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Dexterity</p>\n<ul>\n<li><strong>Limitations:</strong> only acquired via an Earth Hobby Potion.</li>\n</ul>\n<p>Used when playing jai alai or throwing things that fit in a xistera; follows the Throwing rules (p.200) but with the ranges below. Disadvantage at ranges over 500ft.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: throw range = Strength x20ft</li>\n<li>Rank 10: add 1 Cesta Punta Rank damage die to thrown damaging Attacks</li>\n<li>Rank 15: throw range = Strength x30ft; Disadvantage at ranges over 2,000ft</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.utility-skills.Item.uGtgWEh9HbkbAFMp]{Throwing}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.189",
+    "category": "utility",
+    "stat": "dex",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "only acquired via an Earth Hobby Potion.",
+    "group": "limited",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "throw range = Strength x20ft"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "add 1 Cesta Punta Rank damage die to thrown damaging Attacks"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "throw range = Strength x30ft; Disadvantage at ranges over 2,000ft"
+      }
+    ]
+  }
+}

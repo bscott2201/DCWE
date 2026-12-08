@@ -1,0 +1,54 @@
+{
+  "_id": "IpggEwZqyNT4YePb",
+  "_key": "!items!IpggEwZqyNT4YePb",
+  "name": "Religion",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Religion.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>You have a knack for understanding gods, their followers, and what makes them tick. Make an Unopposed Skill Check.</p>\n<p>On Success, you know the basic information about a god and the practices of their followers.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: You can identify the followers on sight, even if they&#39;re trying to hide their affiliation.</li>\n<li>Rank 10: You know how to sow discord among the followers of that religion.</li>\n<li>Rank 15: You know strengths and weakness of the gods.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.iEhJcr3vHVSFHfU4]{Deities-and-Worship}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.199</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.199",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "You can identify the followers on sight, even if they're trying to hide their affiliation."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "You know how to sow discord among the followers of that religion."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "You know strengths and weakness of the gods."
+      }
+    ]
+  }
+}

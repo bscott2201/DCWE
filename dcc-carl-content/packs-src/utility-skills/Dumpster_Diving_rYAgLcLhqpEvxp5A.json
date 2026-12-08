@@ -1,0 +1,54 @@
+{
+  "_id": "rYAgLcLhqpEvxp5A",
+  "_key": "!items!rYAgLcLhqpEvxp5A",
+  "name": "Dumpster Diving",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Dumpster Diving.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p>Known as &quot;scrounging&quot; in some parts of the world. <strong>Governing Stat:</strong> Intelligence</p>\n<p>Searches dungeon clutter for interesting rubbish/useful items. Takes 1 hour; usable once per 50ft-square area. Unopposed Skill Check; on Success, finds what was sought or another GM-determined interesting item.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: also finds 1 Rank damage die&#39;s-worth of Misc. Junk</li>\n<li>Rank 10: a Dive takes 30 minutes; a Critical Hit finds an additional interesting item</li>\n<li>Rank 15: a Dive takes 10 minutes; an Amazing Success finds an interesting item</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.hNfqh2drYwmo2G8v]{Rat Hooligan}, @UUID[Compendium.dcc-carl-content.races.Item.uFVN042YMpj554kt]{Dwarf, Fathom}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "also finds 1 Rank damage die's-worth of Misc. Junk"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "a Dive takes 30 minutes; a Critical Hit finds an additional interesting item"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "a Dive takes 10 minutes; an Amazing Success finds an interesting item"
+      }
+    ]
+  }
+}

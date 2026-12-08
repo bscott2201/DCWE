@@ -1,0 +1,197 @@
+{
+  "_id": "eRSSk6iYheOjkcul",
+  "_key": "!actors!eRSSk6iYheOjkcul",
+  "name": "Temple Guardian",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Temple Guardian.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Temple Guardian",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "5hqwsqUK8050GaiM",
+      "_key": "!actors.items!eRSSk6iYheOjkcul.5hqwsqUK8050GaiM",
+      "name": "Stone Shot",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d12+6 Piercing, 50ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.619-622",
+        "toHit": {
+          "base": 16,
+          "plusF": true
+        },
+        "damage": "5d12+6",
+        "damageType": "piercing",
+        "range": "50ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "iiCotu7WbYtcsODm",
+      "_key": "!actors.items!eRSSk6iYheOjkcul.iiCotu7WbYtcsODm",
+      "name": "Earthquake Stomp",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+6 Bludgeoning, 20ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.619-622",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+6",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "20ft Burst radius",
+        "effect": "Any hit crawler gains the Take Down Debuff."
+      }
+    },
+    {
+      "_id": "6YMWlHfb52J3ioOB",
+      "_key": "!actors.items!eRSSk6iYheOjkcul.6YMWlHfb52J3ioOB",
+      "name": "Stone Stampede",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+6 Bludgeoning, 20ft Line</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.619-622",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+6",
+        "damageType": "bludgeoning",
+        "range": "",
+        "area": "20ft Line",
+        "effect": "Automatically hits any crawler with the Take Down Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "int": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 60,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 50,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 63,
+    "tier": "L63 Borough Boss",
+    "size": 6,
+    "creatureType": "Insane Guardian",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 15,
+      "max": 15
+    },
+    "mana": {
+      "value": 5,
+      "max": 5
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.619-622",
+    "details": {
+      "biography": "<p>Level 63 Borough Boss of the Lutin Plunder Quest, bound beneath Zhaton&#39;s Great Domed Temple (potential Castle). Created from a mix of Crocodilian and Lutin magic to bind a mortally wounded demon -- but the demon, weakened and unable to eat, starved to death within two weeks, leaving the Guardian with nothing to guard and nothing to do but plot escape, sending pieces of itself into the world as @UUID[Compendium.dcc-carl-content.bestiary.Actor.AMaWUbGOa3mZ3fy2]{Temple Guard}s. Manifests as a giant stone spider, eight pillar-legs bound together with rope and shadowy magic, emerging when the four Temple Keys are placed and @UUID[Compendium.dcc-carl-content.bestiary.Actor.f1zMsZM5smtwhvAB]{Jaakop} and @UUID[Compendium.dcc-carl-content.bestiary.Actor.1riuxzbfzABcuZbl]{King LaClaw} are crushed by a falling stone beam mid-confession.</p>\n<p>Summons Temple Guards as fodder, stomps earthquakes, and charges in a stone stampede. Its binding ropes are its weak point -- cutting them (Attack with Disadvantage vs. Difficulty 16) severs a rope and costs it 2 HB slots, far easier than attacking its body directly. The High-Punchers (if befriended) can help distract it.</p>\n<p>Clues: attack the ropes, not the body; the High-Punchers can distract it while the party cuts ropes.</p>\n<pre><code>Temple Guardian\nBorough Boss; Huge (6), Insane Guardian\n\nLevel: 63    Surprise: 12+F    Evade: 16+F    Move: 20+S    DR: 5\nStr: 50 (+6)   Int: 5 (+2)   Con: 60 (+6)   Dex: 50 (+6)   Cha: 5 (+2)\n\nStone Shot: 16+F to hit, 5d12+6 Piercing, 50ft range\nStone Drop: 15+5 to hit, 7d8 Piercing, 30ft range\nEarthquake Stomp: 15+F to hit, 5d6+6 Bludgeoning, 20ft Burst radius\n  Any hit crawler gains the Take Down Debuff.\nStone Stampede: 15+F to hit, 5d6+6 Bludgeoning, 20ft Line\n  Automatically hits any crawler with the Take Down Debuff.\nSummon Temple Guard: one Temple Guard appears at the end of Mob Action Resolution, maneuvers into position, does not attack that turn.\n\nNotes:\nFit to be Untied -- A crawler can attempt to cut a binding rope with an Attack at Disadvantage vs. Difficulty 16; on Success, the rope severs and the Temple Guardian loses 2 HB slots.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.619-622</em></p>",
+      "notes": ""
+    }
+  }
+}

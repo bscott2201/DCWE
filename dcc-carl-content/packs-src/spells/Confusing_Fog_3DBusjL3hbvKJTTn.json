@@ -1,0 +1,56 @@
+{
+  "_id": "3DBusjL3hbvKJTTn",
+  "_key": "!items!3DBusjL3hbvKJTTn",
+  "name": "Confusing Fog",
+  "img": "icons/svg/daze.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Confusing Fog.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Visibility reduced. Decision-making questionable.&quot;</em></p>\n<p><strong>Type:</strong> Passive\n<strong>Mana Cost:</strong> 6\n<strong>Range:</strong> 40 feet\n<strong>Duration:</strong> Until the end of two full rounds of combat or 20 seconds\n<strong>Cooldown:</strong> 15 minutes</p>\n<p>You create a billowing cloud of fog that you, your party members, and friendly NPCs can see through, but it obscures the area from Mobs, making it more difficult for them to attack you. Mobs attack with Disadvantage against targets in the fog. This fog fills a 25x25ft area. Smart Mobs may attempt to move the combat out of the fog if able.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: The fog fills a 50x50ft area, and its duration is 1 minute.</li>\n<li>Rank 10: The fog fills a 100x100ft area and lasts for 5 minutes.</li>\n<li>Rank 15: The fog fills a 500x500ft area and lasts for 15 minutes.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.206</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.206",
+    "spellType": "Passive",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 6,
+    "range": "40 feet",
+    "duration": "Until the end of two full rounds of combat or 20 seconds",
+    "cooldown": "15 minutes",
+    "limitations": "",
+    "isAttack": false,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "The fog fills a 50x50ft area, and its duration is 1 minute."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "The fog fills a 100x100ft area and lasts for 5 minutes."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "The fog fills a 500x500ft area and lasts for 15 minutes."
+      }
+    ]
+  }
+}

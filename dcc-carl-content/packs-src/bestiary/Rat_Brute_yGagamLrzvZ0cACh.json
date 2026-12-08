@@ -1,0 +1,166 @@
+{
+  "_id": "yGagamLrzvZ0cACh",
+  "_key": "!actors!yGagamLrzvZ0cACh",
+  "name": "Rat Brute",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Rat Brute.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Rat Brute",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "nNqE7Zzvzcg67oUJ",
+      "_key": "!actors.items!yGagamLrzvZ0cACh.nNqE7Zzvzcg67oUJ",
+      "name": "Knife",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+3 Slashing, 5ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41 (Neighborhood: Serving Warrens), p.62-63 (Quest: Food is Love -- identical stats, reskinned as mafia muscle)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "1d6+3",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "HIL20vWSDIDASJ7A",
+      "_key": "!actors.items!yGagamLrzvZ0cACh.HIL20vWSDIDASJ7A",
+      "name": "Crossbow",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d8 Piercing, 50ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41 (Neighborhood: Serving Warrens), p.62-63 (Quest: Food is Love -- identical stats, reskinned as mafia muscle)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d8",
+        "damageType": "piercing",
+        "range": "50ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 4,
+    "tier": "4",
+    "size": 4,
+    "creatureType": "Mob (Humanoid, Rat-kin)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 4,
+      "max": 4
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41 (Neighborhood: Serving Warrens), p.62-63 (Quest: Food is Love -- identical stats, reskinned as mafia muscle)",
+    "details": {
+      "biography": "<p>Rat-kin muscle: loyal soldiers of the @UUID[Compendium.dcc-carl-content.bestiary.Actor.i6cO5fs1105EacKq]{MisChief}, tall enough to look a crawler in the eye, strong enough to break one in half. Wear leather armor tanned from Goblin skin, carry crossbows that can punch through metal but much prefer their mattocks in melee. Deranged and volatile -- prone to a rage response from sudden noises, bright lights, or perceived insults.</p>\n<pre><code>Rat Brute. Level 4.\n\nMob; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n4 / 11+F / 12+F / 20+S / 1\n\nStr / Int / Con / Dex / Cha\n6 (+3) / 1 (+1) / 6 (+3) / 3 (+2) / 1 (+1)\n\nKnife: 13+F to hit, 1d6+3 Slashing, 5ft range\nCrossbow: 12+F to hit, 1d8 Piercing, 50ft range\n\nNotes: Roid Rage -- Rat Brutes are volatile: sudden noises, bright lights, or perceived insults can trigger an immediate rage response, doubling the Stat Mod bonus to their damage rolls. Their chemically-fueled endurance also lets them attack one more time after being reduced to 0% HB.\nWeak-Minded -- difficult to Intimidate, but charm/mind-control effects target them with Advantage.\n</code></pre>\n<p>This exact stat block is reused unchanged in @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.xqZpHa2jpgCP0TzZ]{Quest: Food is Love}, reskinned as Godpapa John&#39;s mafia-muscle Rat Brutes.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.hNfqh2drYwmo2G8v]{Rat Hooligan}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.PeFtWbgHBjLfKQTd]{Rat Shaman}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.i6cO5fs1105EacKq]{MisChief}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ehePW9os5D97GLsM]{Chef BoyardOoze}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Serving Warrens}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.xqZpHa2jpgCP0TzZ]{Quest: Food is Love}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.41 (Neighborhood: Serving Warrens), p.62-63 (Quest: Food is Love -- identical stats, reskinned as mafia muscle)</em></p>",
+      "notes": ""
+    }
+  }
+}

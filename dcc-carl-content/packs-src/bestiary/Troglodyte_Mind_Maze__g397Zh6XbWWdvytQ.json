@@ -1,0 +1,166 @@
+{
+  "_id": "g397Zh6XbWWdvytQ",
+  "_key": "!actors!g397Zh6XbWWdvytQ",
+  "name": "Troglodyte (Mind Maze)",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Troglodyte Basher.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Troglodyte (Mind Maze)",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "K9MKlITlErKg0e2d",
+      "_key": "!actors.items!g397Zh6XbWWdvytQ.K9MKlITlErKg0e2d",
+      "name": "Bash",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+3 Bludgeoning, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.119-120, 146 (Threat Appendix reprint, minor attack discrepancy -- see note below)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d8+3",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "lyPJicxBfsXhbfgY",
+      "_key": "!actors.items!g397Zh6XbWWdvytQ.lyPJicxBfsXhbfgY",
+      "name": "Venom Spit",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+3 Poison, 20ft range. On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.119-120, 146 (Threat Appendix reprint, minor attack discrepancy -- see note below)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "1d6+3",
+        "damageType": "poison",
+        "range": "20ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "dex": {
+        "value": 7,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 6,
+    "tier": "6",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 6,
+      "max": 6
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.119-120, 146 (Threat Appendix reprint, minor attack discrepancy -- see note below)",
+    "details": {
+      "biography": "<p>Lizard-faced, low-intelligence humanoids traveling in packs. The @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM#neighborhood-mind-maze]{Mind Maze}&#39;s Troglodytes differ from their cousins elsewhere by a head-to-toe coat of self-secreted slime (a mild numbing agent, also harvestable for crafting) that protects them from the elements.</p>\n<h2>Stat Block</h2>\n<p><strong>Troglodyte Basher</strong> -- Mob; Medium (4), Humanoid</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>6</td>\n<td>11+F</td>\n<td>13+F</td>\n<td>20+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>7 (+3)</td>\n<td>1 (+1)</td>\n<td>7 (+3)</td>\n<td>7 (+3)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Bash:</strong> 13+F to hit, 2d8+3 Bludgeoning, 5ft range.\n<strong>Venom Spit:</strong> 13+F to hit, 1d6+3 Poison, 20ft range. On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.</p>\n<p><strong>Notes:</strong> <em>Slimed!</em> -- an adjacent crawler who rolls an Amazing Success or better with an attack against a Troglodyte gets splashed with its protective slime, gaining the Queasy Debuff.</p>\n<h2>Threat Appendix Reprint Discrepancy</h2>\n<p>The Threat Appendix (p.146) reprints this stat block with two attacks changed from the Mind Maze printing above: <strong>Bite</strong> (13+F to hit, 1d6+3 Piercing, 5ft range) in place of Bash, and <strong>Venom Spit</strong> at 12+F to hit / 1d6+2 Poison (vs. 13+F / 1d6+3 in the Mind Maze printing) -- otherwise identical (Level 6, same Surprise/Evade/Move/DR/Stats, same Slimed! note, same Poisoned Debuff on Venom Spit). Flagged as a minor source discrepancy between the two printings rather than a distinct creature, consistent with how @UUID[Compendium.dcc-carl-content.bestiary.Actor.jh6soadKLfhqOFKf]{Krakaren Clone}&#39;s two printings are handled.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.Vu8r5Wd8PJepbx2c]{Dream Eater}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.KM5ctqEMkXOU3LVw]{Lost Souls}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ObWPYEUiRHajtLI4]{Mind Horror}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.EV4DMzJGn6mX5RN7]{Cardium Clam}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.119-120, 146 (Threat Appendix reprint, minor attack discrepancy -- see note below)</em></p>",
+      "notes": ""
+    }
+  }
+}

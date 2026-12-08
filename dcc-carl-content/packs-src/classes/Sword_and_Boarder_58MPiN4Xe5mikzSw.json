@@ -1,0 +1,36 @@
+{
+  "_id": "58MPiN4Xe5mikzSw",
+  "_key": "!items!58MPiN4Xe5mikzSw",
+  "name": "Sword and Boarder",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Sword and Boarder.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Fighter</p>\n<p>Specializes in breaching ships and buildings -- first through the door, using a massive shield and terrain to pin foes and hold the line for allies filtering in behind.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Strength, Constitution, and Dexterity</li>\n<li>-2 Intelligence</li>\n<li>+5 Shield Block Skill</li>\n<li>+3 in an Edged Weapon Skill of choice</li>\n<li>+2 Attack of Opportunity and Catcher Skills</li>\n<li>Access to the Desperado Club</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.uSSgoylTIXvV26Hz]{Boring Ol' Fighter}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.153</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.153",
+    "classType": "Fighter",
+    "bonuses": [
+      "+2 Strength, Constitution, and Dexterity",
+      "-2 Intelligence",
+      "+5 Shield Block Skill",
+      "+3 in an Edged Weapon Skill of choice",
+      "+2 Attack of Opportunity and Catcher Skills",
+      "Access to the Desperado Club"
+    ]
+  }
+}

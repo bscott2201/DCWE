@@ -1,0 +1,54 @@
+{
+  "_id": "iBfvdeOKPPAv0xev",
+  "_key": "!items!iBfvdeOKPPAv0xev",
+  "name": "Detect Trap",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Detect Trap.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Used when suspecting an active trap on a room/door/chest/object. Unopposed Skill Check (Disadvantage scanning an entire room or while moving); on Success, alerted to a non-magic trap&#39;s presence (typically avoidable); on Fail, senses nothing either way.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can detect magical traps</li>\n<li>Rank 10: no longer Disadvantage when searching a broad area or moving</li>\n<li>Rank 15: when aware of nearby traps, the party has Advantage on their first Check to avoid/escape them</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.XBCJkHpYh0SuGA5L]{Boring Ol' Rogue}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can detect magical traps"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "no longer Disadvantage when searching a broad area or moving"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "when aware of nearby traps, the party has Advantage on their first Check to avoid/escape them"
+      }
+    ]
+  }
+}

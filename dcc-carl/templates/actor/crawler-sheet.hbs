@@ -1,0 +1,72 @@
+<div class="dcc-sheet">
+  <header class="dcc-header">
+    <img class="dcc-portrait" src="{{actor.img}}" data-edit="img" data-action="editImage" alt=""/>
+    <div class="dcc-header-main">
+      <input class="dcc-name" type="text" name="name" value="{{actor.name}}" placeholder="Name"/>
+      <div class="dcc-header-row">
+        <label>Level <input type="number" name="system.level" value="{{system.level}}"/></label>
+        <label>Race <input type="text" name="system.details.race" value="{{system.details.race}}"/></label>
+        <label>Class <input type="text" name="system.details.class" value="{{system.details.class}}"/></label>
+      </div>
+      <div class="dcc-header-row">
+        <label>Background <input type="text" name="system.details.background" value="{{system.details.background}}"/></label>
+        <label>Patron <input type="text" name="system.details.patron" value="{{system.details.patron}}"/></label>
+      </div>
+    </div>
+  </header>
+
+  {{> "systems/dcc-carl/templates/actor/parts/stats.hbs"}}
+
+  <section class="dcc-derived">
+    {{> "systems/dcc-carl/templates/actor/parts/healthbar.hbs"}}
+    <div class="dcc-box"><label>Mana</label><div><input type="number" name="system.mana.value" value="{{system.mana.value}}"/> / {{system.mana.max}}</div>
+      <label class="small">bonus <input type="number" name="system.mana.bonus" value="{{system.mana.bonus}}"/></label></div>
+    <div class="dcc-box"><a data-action="rollEvade" data-tooltip="Roll an Evade Check (d20 + Dex Mod)">Evade</a><div class="big">{{system.evade.value}}</div>
+      <label class="small">bonus <input type="number" name="system.evade.bonus" value="{{system.evade.bonus}}"/></label>
+      <label class="small">check <input type="number" name="system.evade.checkBonus" value="{{system.evade.checkBonus}}"/></label></div>
+    <div class="dcc-box"><label>DR</label><input type="number" name="system.dr" value="{{system.dr}}"/></div>
+    <div class="dcc-box"><label>Move</label><input type="number" name="system.move" value="{{system.move}}"/></div>
+    <div class="dcc-box"><label>Size</label><select name="system.size">{{selectOptions config.sizes selected=system.size}}</select></div>
+    <div class="dcc-box"><label>Floor</label><div class="big">{{system.floor}}</div></div>
+  </section>
+  {{#if system.dying.active}}<div class="dcc-dying">DYING: <input type="number" name="system.dying.rounds" value="{{system.dying.rounds}}"/> rounds left <label><input type="checkbox" name="system.dying.active" {{checked system.dying.active}}/> active</label></div>{{/if}}
+  <div class="dcc-rest"><button type="button" data-action="shortRest">Short Rest</button><button type="button" data-action="longRest">Long Rest</button></div>
+
+  <nav class="dcc-tabs">
+    <a data-tab="main" class="{{#if (eq tab "main")}}active{{/if}}">Skills</a>
+    <a data-tab="spells" class="{{#if (eq tab "spells")}}active{{/if}}">Spells</a>
+    <a data-tab="gear" class="{{#if (eq tab "gear")}}active{{/if}}">Gear</a>
+    <a data-tab="features" class="{{#if (eq tab "features")}}active{{/if}}">Class &amp; Race</a>
+    <a data-tab="show" class="{{#if (eq tab "show")}}active{{/if}}">The Show</a>
+    <a data-tab="bio" class="{{#if (eq tab "bio")}}active{{/if}}">Bio</a>
+  </nav>
+
+  <div class="dcc-body">
+    {{#if (eq tab "main")}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Attack Skills" type="skill" category="attack" items=attackSkills}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Utility Skills" type="skill" category="utility" items=utilitySkills}}
+    {{else if (eq tab "spells")}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Spells" type="spell" items=spells}}
+    {{else if (eq tab "gear")}}
+      <div class="dcc-header-row"><label>Gold <input type="number" name="system.gold" value="{{system.gold}}"/></label></div>
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Gear" type="gear" items=gear}}
+    {{else if (eq tab "features")}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Race" type="race" items=races}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Class" type="class" items=classes}}
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Features &amp; Benefits" type="feature" items=features}}
+    {{else if (eq tab "show")}}
+      <div class="dcc-header-row">
+        <label>Views <input type="number" name="system.popularity.views" value="{{system.popularity.views}}"/></label>
+        <label>Followers <input type="number" name="system.popularity.followers" value="{{system.popularity.followers}}"/></label>
+        <label>Favorites <input type="number" name="system.popularity.favorites" value="{{system.popularity.favorites}}"/></label>
+        <label>AI Favor <input type="number" name="system.aiFavor" value="{{system.aiFavor}}"/></label>
+      </div>
+      {{> "systems/dcc-carl/templates/actor/parts/item-list.hbs" title="Achievements" type="achievement" items=achievements}}
+    {{else}}
+      <h3>Biography</h3>
+      {{formInput systemFields.details.fields.biography name="system.details.biography" value=system.details.biography enriched=enrichedBiography toggled=true}}
+      <h3>Notes</h3>
+      {{formInput systemFields.details.fields.notes name="system.details.notes" value=system.details.notes enriched=enrichedNotes toggled=true}}
+    {{/if}}
+  </div>
+</div>

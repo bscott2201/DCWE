@@ -1,0 +1,135 @@
+{
+  "_id": "dHJnidi10XKq1Nbg",
+  "_key": "!actors!dHJnidi10XKq1Nbg",
+  "name": "Gnawtria",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Gnawtria.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Gnawtria",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "wAfGArKZXdYEVvTD",
+      "_key": "!actors.items!dHJnidi10XKq1Nbg.wAfGArKZXdYEVvTD",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+2 Piercing, 5ft range, Armor Piercing</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.22 (Neighborhood: Bogbricks)",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "1d6+2",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "int": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 3,
+    "creatureType": "Mob (Animal)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 1,
+      "max": 1
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.22 (Neighborhood: Bogbricks)",
+    "details": {
+      "biography": "<p>Amphibious, dog-sized mammals crossed with possum and beaver, with a long prehensile tail and blood-red, armor-piercing teeth. Solitary hunters (don&#39;t operate in groups), found in the Vibrant Walls quarter of @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Bogbricks}; can move through water as though on ground.</p>\n<pre><code>Gnawtria. Level 3.\n\nMob; Petite (3), Animal\n\nLevel / Surprise / Evade / Move / DR\n3 / 11+F / 13+F / 20+S / 1\n\nStr / Int / Con / Dex / Cha\n3 (+2) / 1 (+1) / 3 (+2) / 6 (+3) / 1 (+1)\n\nBite: 12+F to hit, 1d6+2 Piercing, 5ft range, Armor Piercing\n  On an Evade Major Fail or worse, the crawler gains the Poisoned Debuff.\n\nNotes: Swim -- Gnawtria can move through the water as though on the ground and trade water in place.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.GZI5gWnS8R9rcxcu]{Gobblin' Gators}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.FIEwDBxNJJZwUQvI]{Rayzer}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Bogbricks}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.22 (Neighborhood: Bogbricks)</em></p>",
+      "notes": ""
+    }
+  }
+}

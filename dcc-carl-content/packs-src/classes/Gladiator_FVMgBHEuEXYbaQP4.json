@@ -1,0 +1,38 @@
+{
+  "_id": "FVMgBHEuEXYbaQP4",
+  "_key": "!items!FVMgBHEuEXYbaQP4",
+  "name": "Gladiator",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Gladiator.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Barbarian, Bard</p>\n<p>A slave turned crowd favorite, fighting for glory (and survival) in front of countless strangers. Being used and abused only made this crawler stronger -- strong enough that their masters might want to knock them down a peg.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Strength, Constitution, and Charisma</li>\n<li>+2 in a Weapon Skill of choice</li>\n<li>+2 Performance and Intimidation Skills</li>\n<li>+1 Attack of Opportunity Skill</li>\n<li><strong>Rage (Benefit):</strong> melee attacks deal +1 damage for each Health Bar slot lost</li>\n<li>+1 DR Buff</li>\n<li>Once per combat, after killing an enemy, an Unopposed Performance Skill Check; Amazing Success+ grants +1 Popularity</li>\n<li>One Weapon Skill can be raised to Rank 20</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.bWBOrbQjX79oxmWR]{Boring Ol' Barbarian}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.146",
+    "classType": "Barbarian, Bard",
+    "bonuses": [
+      "+3 Strength, Constitution, and Charisma",
+      "+2 in a Weapon Skill of choice",
+      "+2 Performance and Intimidation Skills",
+      "+1 Attack of Opportunity Skill",
+      "Rage (Benefit): melee attacks deal +1 damage for each Health Bar slot lost",
+      "+1 DR Buff",
+      "Once per combat, after killing an enemy, an Unopposed Performance Skill Check; Amazing Success+ grants +1 Popularity",
+      "One Weapon Skill can be raised to Rank 20"
+    ]
+  }
+}

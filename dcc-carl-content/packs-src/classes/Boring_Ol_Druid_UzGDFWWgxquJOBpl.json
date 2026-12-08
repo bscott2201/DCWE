@@ -1,0 +1,37 @@
+{
+  "_id": "UzGDFWWgxquJOBpl",
+  "_key": "!items!UzGDFWWgxquJOBpl",
+  "name": "Boring Ol' Druid",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Boring Ol' Druid.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Druid</p>\n<p>Standard nature-protector Druid -- tree-hugging, occasionally overprotective, and more than willing to weaponize ecological forces against anyone who litters.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Intelligence, Constitution, and Dexterity</li>\n<li>+3 Nature&#39;s Breath Spell</li>\n<li>+3 in a Spell of choice</li>\n<li>+2 in a Spell of choice</li>\n<li>+2 Survival Skill</li>\n<li>Mana recovers at 2x normal rate in a natural environment</li>\n<li>Access to the Dungeon Book of the Floor club (&quot;Favored: Druid&quot; Spells only)</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.i03HfACynY4qYwPR]{Herbalist}, @UUID[Compendium.dcc-carl-content.classes.Item.zUYY4SBPCeMmbgyF]{Shepherd}, Classes</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.150",
+    "classType": "Druid",
+    "bonuses": [
+      "+2 Intelligence, Constitution, and Dexterity",
+      "+3 Nature's Breath Spell",
+      "+3 in a Spell of choice",
+      "+2 in a Spell of choice",
+      "+2 Survival Skill",
+      "Mana recovers at 2x normal rate in a natural environment",
+      "Access to the Dungeon Book of the Floor club (\"Favored: Druid\" Spells only)"
+    ]
+  }
+}

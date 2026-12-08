@@ -1,0 +1,197 @@
+{
+  "_id": "k9IdZxKlVpIrL6Uz",
+  "_key": "!actors!k9IdZxKlVpIrL6Uz",
+  "name": "Beloved Mimic",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Beloved Mimic.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Beloved Mimic",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 4,
+    "height": 4
+  },
+  "items": [
+    {
+      "_id": "U7exjtcmSteZvZHP",
+      "_key": "!actors.items!k9IdZxKlVpIrL6Uz.U7exjtcmSteZvZHP",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d12+5 Piercing, 15ft range. If the crawler doesn't successfully Evade, they gain the Swallowed Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.145 (Threat Appendix: Second Floor Bosses)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d12+5",
+        "damageType": "piercing",
+        "range": "15ft range",
+        "area": "",
+        "effect": "If the crawler doesn't successfully Evade, they gain the Swallowed Debuff."
+      }
+    },
+    {
+      "_id": "OQGD6XVrDevccgQq",
+      "_key": "!actors.items!k9IdZxKlVpIrL6Uz.OQGD6XVrDevccgQq",
+      "name": "Heartstrings",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>no damage, 100ft range, 20ft Blast radius. Crawlers make a free Cha Stat Check (Difficulty 15+F) or gain the Mesmerized Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.145 (Threat Appendix: Second Floor Bosses)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "100ft range",
+        "area": "20ft Blast radius",
+        "effect": "Crawlers make a free Cha Stat Check (Difficulty 15+F) or gain the Mesmerized Debuff."
+      }
+    },
+    {
+      "_id": "Hlf3mmSj5vcCcRJ0",
+      "_key": "!actors.items!k9IdZxKlVpIrL6Uz.Hlf3mmSj5vcCcRJ0",
+      "name": "Psionic Strike",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d10+5 Psychic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Mental Scarring Debuff (-1 to Int Mod until the end of combat).</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.145 (Threat Appendix: Second Floor Bosses)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "3d10+5",
+        "damageType": "psychic",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Mental Scarring Debuff (-1 to Int Mod until the end of combat)."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 20,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 100,
+        "bonus": 0,
+        "modOverride": 7
+      },
+      "dex": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 25,
+    "tier": "25",
+    "size": 7,
+    "creatureType": "Aberration",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "5+S",
+    "dr": 2,
+    "health": {
+      "value": 22,
+      "max": 22
+    },
+    "mana": {
+      "value": 20,
+      "max": 20
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.145 (Threat Appendix: Second Floor Bosses)",
+    "details": {
+      "biography": "<p><strong>Threat Appendix City Boss (Second Floor).</strong> Capable of swallowing a sedan whole, armed with psionic and psychic abilities, and rooted in place while being observed -- its most sinister tactic uses psychic mimicry rather than physical shapeshifting: it perfectly impersonates whomever the observer loves most (a child, a spouse, a long-dead friend, a childhood pet), with no manipulation of the heart too cruel to draw prey in.</p>\n<h2>Stat Block</h2>\n<p><strong>Beloved Mimic</strong> -- City Boss; Colossal (7), Aberration</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>25</td>\n<td>15+F</td>\n<td>13+F</td>\n<td>5+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>20 (+5)</td>\n<td>20 (+5)</td>\n<td>100 (+7)</td>\n<td>9 (+3)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Bite:</strong> 15+F to hit, 3d12+5 Piercing, 15ft range. If the crawler doesn&#39;t successfully Evade, they gain the Swallowed Debuff.\n<strong>Heartstrings:</strong> 15+F to hit, no damage, 100ft range, 20ft Blast radius. Crawlers make a free Cha Stat Check (Difficulty 15+F) or gain the Mesmerized Debuff.\n<strong>Psionic Strike:</strong> 15+F to hit, 3d10+5 Psychic, 5ft range. On an Evade Major Fail or worse, the crawler gains the Mental Scarring Debuff (-1 to Int Mod until the end of combat).</p>\n<p><strong>Notes:</strong> <em>Mesmerized</em> -- the Mimic perfectly mimics whomever the crawler loves most; the crawler can&#39;t attack it and must Step toward it each turn. Each time a Mesmerized crawler takes damage, they may make an Int Stat Check (Difficulty 15+F) to remove the Debuff. <em>Swallowed</em> -- the crawler is swallowed whole, taking 1d8+F Acid at the end of each round and attacking with Disadvantage, though the Mimic has no DR against attacks from inside it and Slashing attacks deal x2 damage; all Swallowed crawlers are freed when an attack against the Mimic scores an Amazing Success or better, or when it dies.</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.145 (Threat Appendix: Second Floor Bosses)</em></p>",
+      "notes": ""
+    }
+  }
+}

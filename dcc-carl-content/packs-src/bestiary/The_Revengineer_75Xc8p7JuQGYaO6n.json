@@ -1,0 +1,166 @@
+{
+  "_id": "75Xc8p7JuQGYaO6n",
+  "_key": "!actors!75Xc8p7JuQGYaO6n",
+  "name": "The Revengineer",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/The Revengineer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "The Revengineer",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "4kRCRgQj6RLQodp2",
+      "_key": "!actors.items!75Xc8p7JuQGYaO6n.4kRCRgQj6RLQodp2",
+      "name": "Fire Axe",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d10+5 Fire, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.476-477",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d10+5",
+        "damageType": "fire",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "0t6IO5XliDZL4B3a",
+      "_key": "!actors.items!75Xc8p7JuQGYaO6n.0t6IO5XliDZL4B3a",
+      "name": "Burning Agony",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d8 Fire, 30ft Cone</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.476-477",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "4d8",
+        "damageType": "fire",
+        "range": "",
+        "area": "30ft Cone",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Burned Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 38,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 40,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 41,
+    "tier": "L41 Neighborhood Boss",
+    "size": 4,
+    "creatureType": "Undead",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 30,
+      "max": 30
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.476-477",
+    "details": {
+      "biography": "<p>&quot;Vengeful Protector.&quot; Level 41 Neighborhood Boss of Ghostlight Station. The ghost of Revvin&#39; John, former engineer of the Foxville Grapeshot, who was steamed alive by a boiler failure caused by @UUID[Compendium.dcc-carl-content.bestiary.Actor.fyeh8QaMbESctFCQ]{Chuck}&#39;s mistake while no one came to help. As a ghost he demands kindness and happiness at all costs in his haunting grounds, punishing rudeness or noise with &quot;Accidents&quot; (collapsing stairs, dropping ceilings, exploding toilets), each marked by a dropped rusted bolt as a calling card.</p>\n<p>Fight triggers the moment crawlers open the door to the Foxville Grapeshot passenger car (Revvin&#39; John&#39;s former home) -- he blows the doors off their hinges and chases crawlers through the Service Tunnels.</p>\n<p>Clues: only takes damage from weapons/attacks that affect ephemeral foes unless he is wet; his diary (found in the Foxville Grapeshot passenger cars, after clearing the @UUID[Compendium.dcc-carl-content.bestiary.Actor.4wpftzGt7IdKeY5g]{Energy Vampire}s guarding them) reveals he&#39;s terrified of drowning and water in general; having been killed by steam, he isn&#39;t fond of it either -- steam can keep him at bay.</p>\n<pre><code>Revengineer\nNeighborhood Boss; Medium (4), Undead\n\nLevel: 41    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 4\nStr: 38 (+5)   Int: 30 (+5)   Con: 40 (+5)   Dex: 30 (+5)   Cha: 10 (+4)\n\nFire Axe: 15+F to hit, 5d10+5 Fire, 5ft range\nBurning Agony: 14+F to hit, 4d8 Fire, 30ft Cone\n  On an Evade Major Fail or worse, the crawler gains the Burned Debuff.\n\nNotes:\nFleeting -- Unless he is wet, the Revengineer is immune to damage that does not specifically affect ephemeral enemies.\nSteam Punked -- The Revengineer died by steam and is afraid of it. Crawlers Evade all his attacks with Advantage if he&#39;s within steam, or merely his next attack if he is sprayed with steam.\n</code></pre>\n<p>Also immune to most other damage; invisible when moving through shadows; can teleport short distances to appear in front of crawlers; spends the fight screaming for someone to help stop the pain.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.476-477</em></p>",
+      "notes": ""
+    }
+  }
+}

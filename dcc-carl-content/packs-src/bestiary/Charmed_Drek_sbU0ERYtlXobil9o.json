@@ -1,0 +1,166 @@
+{
+  "_id": "sbU0ERYtlXobil9o",
+  "_key": "!actors!sbU0ERYtlXobil9o",
+  "name": "Charmed Drek",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Charmed Drek.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Charmed Drek",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "qdQN4hEs74Xn0uRN",
+      "_key": "!actors.items!sbU0ERYtlXobil9o.qdQN4hEs74Xn0uRN",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+4 Piercing, 5ft range, Armor-Piercing</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.459-460 (Chapter 8: The Conga Line)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d8+4",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "NkiTizIdmAnRB4pA",
+      "_key": "!actors.items!sbU0ERYtlXobil9o.NkiTizIdmAnRB4pA",
+      "name": "Claw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.459-460 (Chapter 8: The Conga Line)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 6,
+    "tier": "6",
+    "size": 2,
+    "creatureType": "Mob (Humanoid, Demon)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 5,
+    "health": {
+      "value": 6,
+      "max": 6
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.459-460 (Chapter 8: The Conga Line)",
+    "details": {
+      "biography": "<p>Demon Mob, Level 6. A @UUID[Compendium.dcc-carl-content.bestiary.Actor.LrAunQvySVZEecy8]{Drek} variant used by Penthos to inject conflict into Hot Toddy&#39;s baby shower -- resembles a fat, wrinkly, two-foot toddler demon, harmless alone but dangerous in swarms of 50+. Penthos casts a Spell during Hot Toddy&#39;s &quot;gender reveal&quot; births to warp a half-Sheol-Demon baby into a Drek hybrid revealing the baby&#39;s Race parentage.</p>\n<pre><code>Charmed Drek. Level 6.\n\nMob; Small (2), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n6 / 11+F / 12+F / 25+S / 5\n\nStr / Int / Con / Dex / Cha\n10 (+4) / 2 (+1) / 3 (+2) / 4 (+2) / 4 (+2)\n\nBite: 14+F to hit, 2d8+4 Piercing, 5ft range, Armor-Piercing\nClaw: 14+F to hit, 2d6+4 Slashing, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Blood Trail Debuff.\n\nNotes: Swarming Behavior -- Packs of 50+; when 10+ attack the same crawler, that crawler has Disadvantage on all Evade Checks against Charmed Dreks.\nWall Walker -- Moves along vertical surfaces/ceilings as though on the ground.\nWarped by Magic -- During a &quot;gender reveal,&quot; a Charmed Drek can mutate into a humanoid hybrid: goes berserk (attacks nearest target regardless of ally/foe), grows to Medium size, gains 4 HB slots, +1 to hit, one additional damage die, plus a Race-specific trait:\n  - Cretin/Igneous: Resistance to Piercing and Slashing (stony skin).\n  - Crocodilian: Steals one random Buff from a target that fails to Evade its Bite.\n  - Gnome: Shrinks to Petite, grows a beard, diaper becomes a kilt.\n  - Human: At combat start, all Humans within 30ft make an Int Stat Check; On Fail, become psychically linked (share emotions/surface thoughts, take 1d6+F Psychic damage/round) until the Drek dies or moves 1+ mile away.\n  - Mantaur: Grows Large (5), gains a second arm pair that can Grapple (15+F to hit, 2d6+5 Bludgeoning, 10ft range); On Evade Major Fail or worse, pulls the target adjacent and Bites them.\n  - Razor Fox: Move becomes 30+S, Evade becomes 14+F.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#the-conga-line-neighborhood]{The Conga Line} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#the-conga-line]{Locations}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.LrAunQvySVZEecy8]{Drek} -- the base creature this variant is drawn from</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.skMJ685bwuK3RzfK]{Penthos}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.459-460 (Chapter 8: The Conga Line)</em></p>",
+      "notes": ""
+    }
+  }
+}

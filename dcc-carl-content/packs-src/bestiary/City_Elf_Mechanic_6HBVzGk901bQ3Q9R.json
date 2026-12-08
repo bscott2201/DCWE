@@ -1,0 +1,166 @@
+{
+  "_id": "6HBVzGk901bQ3Q9R",
+  "_key": "!actors!6HBVzGk901bQ3Q9R",
+  "name": "City Elf Mechanic",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/City Elf Mechanic.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "City Elf Mechanic",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "wn2Vgx4iL5kdaShM",
+      "_key": "!actors.items!6HBVzGk901bQ3Q9R.wn2Vgx4iL5kdaShM",
+      "name": "Wrench",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "u8Q0Qbr6iGyKDk4S",
+      "_key": "!actors.items!6HBVzGk901bQ3Q9R.u8Q0Qbr6iGyKDk4S",
+      "name": "Explosive Exit",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>4d6 Fire, 10ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "4d6",
+        "damageType": "fire",
+        "range": "",
+        "area": "10ft Burst radius",
+        "effect": "Any hit crawler gains the Burned Debuff. Used only at 20% HB or less when outnumbered, and the Mechanic dies using it."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 39,
+    "tier": "L39",
+    "size": 4,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 30,
+      "max": 30
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553",
+    "details": {
+      "biography": "<p>The mission leaders of the Howling Winds City Elf detachment -- more intelligent than their kin and even more insane, obsessed with patterns and how things work. Excellent builders, repairers, and tacticians, but sometimes see patterns where none exist, occasionally leading to paranoid purges of their own subordinates.</p>\n<pre><code>City Elf Mechanic\nNPC; Medium (4), Humanoid\n\nLevel: 39    Surprise: 15+F    Evade: 15+F    Move: 20+S    DR: 5\nStr: 30 (+5)   Int: 30 (+5)   Con: 30 (+5)   Dex: 30 (+5)   Cha: 2 (+1)\n\nWrench: 15+F to hit, 5d8+5 Bludgeoning, 5ft range\nExplosive Exit: 15+F to hit, 4d6 Fire, 10ft Burst radius\n  Any hit crawler gains the Burned Debuff. Used only at 20% HB or less when outnumbered, and the Mechanic dies using it.\n\nNotes:\nSee Patterns -- Can see invisible entities. If crawlers benefit from the Tactics Skill, its effects last only one round against them.\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.553</em></p>",
+      "notes": ""
+    }
+  }
+}

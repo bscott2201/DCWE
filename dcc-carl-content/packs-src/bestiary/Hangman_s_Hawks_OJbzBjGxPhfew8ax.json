@@ -1,0 +1,166 @@
+{
+  "_id": "OJbzBjGxPhfew8ax",
+  "_key": "!actors!OJbzBjGxPhfew8ax",
+  "name": "Hangman's Hawks",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Hangman's Hawks.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Hangman's Hawks",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "Ji4YSyufXMi7Sqpw",
+      "_key": "!actors.items!OJbzBjGxPhfew8ax.Ji4YSyufXMi7Sqpw",
+      "name": "Acid Blast Spell",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+5 Acid, 15ft Cone + 5ft Splash</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.394-395 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d8+5",
+        "damageType": "acid",
+        "range": "",
+        "area": "15ft Cone + 5ft Splash",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Burned Debuff."
+      }
+    },
+    {
+      "_id": "EfccC1Y4ZYpDHsAL",
+      "_key": "!actors.items!OJbzBjGxPhfew8ax.EfccC1Y4ZYpDHsAL",
+      "name": "Explosive Charge",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6 Fire, 20ft range, 15ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.394-395 (Chapter 7: Most Fowl Murder)",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6",
+        "damageType": "fire",
+        "range": "20ft range",
+        "area": "15ft Blast radius",
+        "effect": "Any crawler who fails to Evade gains the Queasy Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 23,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 14,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 8,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 20,
+    "tier": "20",
+    "size": 4,
+    "creatureType": "Mob (Skyfowl)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 23,
+      "max": 23
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.394-395 (Chapter 7: Most Fowl Murder)",
+    "details": {
+      "biography": "<p>Skyfowl Mob, Level 20. Gray-feathered, dour, chronically even-tempered Skyfowl of the settlement of Hangman -- far-ranging, studious, secretive, powerful magic users with a long tongue-noose &quot;attack&quot; for grabbing prey.</p>\n<pre><code>Hangman&#39;s Hawks. Level 20.\n\nMob; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n20 / 15+F / 14+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n8 (+3) / 23 (+5) / 12 (+4) / 14 (+4) / 8 (+3)\n\nAcid Blast Spell: 15+F to hit, 2d8+5 Acid, 15ft Cone + 5ft Splash\n  On an Evade Major Fail or worse, the crawler gains the Burned Debuff.\nExplosive Charge: 14+F to hit, 2d6 Fire, 20ft range, 15ft Blast radius\n  Any crawler who fails to Evade gains the Queasy Debuff.\n\nNotes: Even Keeled -- Intelligence and Charisma-based Skills used against Hangman&#39;s Hawks are rolled with Disadvantage.\nFlight -- Hangman&#39;s Hawks can move through the air as though on the ground.\n</code></pre>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#most-fowl-murder-quest-locations-over-city]{Most Fowl Murder} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#most-fowl-murder]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.m7r5sXdi6DarrwH6]{Mayor Mordhau} -- rules the settlement of Hangman</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.394-395 (Chapter 7: Most Fowl Murder)</em></p>",
+      "notes": ""
+    }
+  }
+}

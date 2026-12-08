@@ -1,0 +1,56 @@
+{
+  "_id": "opwBFnREYbWheKuO",
+  "_key": "!items!opwBFnREYbWheKuO",
+  "name": "Paladin's Smite",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Paladin's Smite.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Repent or die!&quot;</em></p>\n<p><strong>Type:</strong> Attack, Holy\n<strong>Governing Stat:</strong> Charisma\n<strong>Favored:</strong> Paladin\n<strong>Mana Cost:</strong> 11\n<strong>Range:</strong> 30 feet</p>\n<p>You channel a torrent of divine wrath toward a soon-to-be repentant foe.</p>\n<p><strong>Base Damage:</strong> 1d8 + Cha Holy</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d8 base damage.</li>\n<li>Rank 10: +1d8 base damage, and the target gains the Take Down Debuff.</li>\n<li>Rank 15: +1d8 base damage, and the damage is Armor-Piercing (ignores DR).</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.211",
+    "spellType": "Attack, Holy",
+    "stat": "cha",
+    "rank": 1,
+    "manaCost": 11,
+    "range": "30 feet",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": true,
+    "damage": "1d8",
+    "damageType": "holy",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "1d8",
+        "text": "+1d8 base damage."
+      },
+      {
+        "rank": 10,
+        "dice": "1d8",
+        "text": "+1d8 base damage, and the target gains the Take Down Debuff."
+      },
+      {
+        "rank": 15,
+        "dice": "1d8",
+        "text": "+1d8 base damage, and the damage is Armor-Piercing (ignores DR)."
+      }
+    ]
+  }
+}

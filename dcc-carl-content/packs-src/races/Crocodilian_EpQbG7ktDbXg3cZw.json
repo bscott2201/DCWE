@@ -1,0 +1,38 @@
+{
+  "_id": "EpQbG7ktDbXg3cZw",
+  "_key": "!items!EpQbG7ktDbXg3cZw",
+  "name": "Crocodilian",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Crocodilian.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Bipedal reptilian killing machines -- bone-crushing jaws, thick scales, predatory instincts. Need to eat large amounts daily to stay active but are otherwise resilient, terrifying combatants. Make excellent Barbarians, Fighters, and Monks.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Large (5)</li>\n<li>+4 Strength</li>\n<li>+3 Constitution</li>\n<li>+2 Pugilism and Powerful Strike Skills</li>\n<li>Advantage on Intimidate Skill Checks when physically menacing someone in person</li>\n<li>+3 DR Buff</li>\n<li>+1 Buff to all Skill Checks for 1 hour after eating a full meal</li>\n<li>Disadvantage on all Charisma-based Checks while Fatigued</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.chqJGyM6G5DwsZnX]{Igneous}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.131</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.131",
+    "size": "Large (5)",
+    "bonuses": [
+      "Size: Large (5)",
+      "+4 Strength",
+      "+3 Constitution",
+      "+2 Pugilism and Powerful Strike Skills",
+      "Advantage on Intimidate Skill Checks when physically menacing someone in person",
+      "+3 DR Buff",
+      "+1 Buff to all Skill Checks for 1 hour after eating a full meal",
+      "Disadvantage on all Charisma-based Checks while Fatigued"
+    ]
+  }
+}

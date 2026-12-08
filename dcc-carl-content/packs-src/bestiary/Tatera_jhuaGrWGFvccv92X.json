@@ -1,0 +1,166 @@
+{
+  "_id": "jhuaGrWGFvccv92X",
+  "_key": "!actors!jhuaGrWGFvccv92X",
+  "name": "Tatera",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Tatera.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Tatera",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "rO2nDSCf29bPfeUU",
+      "_key": "!actors.items!jhuaGrWGFvccv92X.rO2nDSCf29bPfeUU",
+      "name": "Scratch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Slashing, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535, 537",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "hfKQ4MLIlAt5fMWw",
+      "_key": "!actors.items!jhuaGrWGFvccv92X.hfKQ4MLIlAt5fMWw",
+      "name": "Gnaw",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d6+5 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535, 537",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d6+5",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Sepsis Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 24,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 53,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "cha": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 42,
+    "tier": "L42",
+    "size": 4,
+    "creatureType": "Critter",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 16,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 16,
+      "max": 16
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535, 537",
+    "details": {
+      "biography": "<p>Frenzied Gerbil, Level 42. Cast out of the Gerbil Kingdom after being caught hiding the best tribute for herself; ritually dunked in barbecue sauce and set adrift on Puddle Lake in @UUID[Compendium.dcc-carl-content.bestiary.Actor.4pvqnBCmLkIVyK9u]{Nerodia Water Snake} hunting territory as punishment. Vibrates with frantic speech and movement rather than typical Frenzied aggression. If rescued, can&#39;t return to the kingdom but reveals she buried some of her best tribute (an Enormous Chunk of Edam Cheese) under a picnic table in the Gerbil Kingdom.</p>\n<pre><code>Giant Frenzied Gerbil\nMob; Medium (4), Critter\n\nLevel: 42    Surprise: 14+F    Evade: 16+F    Move: 20+S    DR: 5\nStr: 25 (+5)   Int: 16 (+4)   Con: 24 (+5)   Dex: 53 (+6)   Cha: 13 (+4)\n\nScratch: 15+F to hit, 5d8+5 Slashing, 5ft range\nGnaw: 15+F to hit, 5d6+5 Bludgeoning, 5ft range\n  On an Evade Major Fail or worse, the crawler gains the Sepsis Debuff.\n\nNotes:\nFrenzied -- Frenzied Gerbils have a Step distance of 20ft instead of 10ft.\n</code></pre>\n<p>Note: this printed stat block is weaker across the board than the generic @UUID[Compendium.dcc-carl-content.bestiary.Actor.PZTNwxobHdYd2Sr1]{Giant Frenzied Gerbil} Mob (Level 42 vs. Level 55) despite sharing the same ability list -- recorded as printed, likely representing Tatera&#39;s diminished state after her punishment.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.535, 537</em></p>",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "bWHdJcW1FpFOuxtu",
+  "_key": "!actors!bWHdJcW1FpFOuxtu",
+  "name": "Frankie",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Frankie.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Frankie",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 19,
+    "tier": "L19",
+    "size": 4,
+    "creatureType": "NPC",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.486-488",
+    "details": {
+      "biography": "<p>Grease Gremlin, Level 19. Scrappy, resourceful, gregarious -- has a talent for sniffing out the best scrap and an almost perfect memory for mechanical parts and their uses. On good terms with most of the station; never gives information away free but barters it. Rescued from a pursuing @UUID[Compendium.dcc-carl-content.bestiary.Actor.u2U6zjYYXnMwlAVA]{Harvester} at the Outer Platform Junction; knows the missing clearing-arm component is in Flavisham&#39;s workshop and trades that info (or an introduction to the Enclave&#39;s vendors) for an escort to the Grease Gremlin Enclave.</p>\n<pre><code>Frankie. Grease Gremlin. Level 19.\nNPC; uses the standard @UUID[Compendium.dcc-carl-content.bestiary.Actor.3ajavFfZOmVe1uxC]{Grease Gremlin} stat block and abilities (Fast Disassemble, Multi-Weapon, Fast Assembly, Irritable Worker).\n</code></pre>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.486-488</em></p>",
+      "notes": ""
+    }
+  }
+}

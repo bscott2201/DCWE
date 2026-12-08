@@ -1,0 +1,54 @@
+{
+  "_id": "PGJi5jL4vtEOEt6N",
+  "_key": "!items!PGJi5jL4vtEOEt6N",
+  "name": "Bomb Surgeon",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Bomb Surgeon.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Deconstructs explosive and smoke bombs into a half-sized bomb or component parts for crafting new ones. At a Sapper&#39;s Table, no Unopposed Explosives Handling Skill Check is needed to avoid a mishap. Time required: 1 hour. Unopposed Skill Check; on Success, the bomb is deconstructed.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: time required drops to 30 minutes</li>\n<li>Rank 10: never need an Explosives Handling Skill Check when using this Skill</li>\n<li>Rank 15: when cutting dynamite in half for smaller bombs, round dice up; time required is 15 minutes</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.eMYgyUzxK8h2qJw3]{Bomb Squad Tech}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.cXQDHs16cjDeWcE9]{Explosives-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.188",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "explosives",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "time required drops to 30 minutes"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "never need an Explosives Handling Skill Check when using this Skill"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "when cutting dynamite in half for smaller bombs, round dice up; time required is 15 minutes"
+      }
+    ]
+  }
+}

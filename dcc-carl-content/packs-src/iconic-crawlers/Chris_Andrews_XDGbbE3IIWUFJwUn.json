@@ -1,0 +1,320 @@
+{
+  "_id": "XDGbbE3IIWUFJwUn",
+  "_key": "!actors!XDGbbE3IIWUFJwUn",
+  "name": "Chris Andrews",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Chris Andrews.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Chris Andrews",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "VGNoZcqmbrCflk5I",
+      "_key": "!actors.items!XDGbbE3IIWUFJwUn.VGNoZcqmbrCflk5I",
+      "name": "Attack of Opportunity",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.4kjUUvH9AwcxQNaD"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive, Interrupt</strong></p>\n<ul>\n<li><strong>Limitations:</strong> requires a single-handed melee weapon with a range no greater than 5ft.</li>\n</ul>\n<p>When a foe moves out of a space adjacent to the crawler (except via a Step), may spend an Action to make an Attack Action as an Interrupt against that foe. On Success, roll damage and apply other Attack effects.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: if the foe moves into another adjacent space, they must stop</li>\n<li>Rank 10: a foe&#39;s Step no longer prevents this ability</li>\n<li>Rank 15: roll the Attack Skill Check with Advantage</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.187</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.187",
+        "category": "passive",
+        "stat": "int",
+        "rank": 2,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "requires a single-handed melee weapon with a range no greater than 5ft.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "if the foe moves into another adjacent space, they must stop"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "a foe's Step no longer prevents this ability"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "roll the Attack Skill Check with Advantage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "zWEviECTFDJwznyT",
+      "_key": "!actors.items!XDGbbE3IIWUFJwUn.zWEviECTFDJwznyT",
+      "name": "Dodge",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.kaq3Kx4RbNxI3FhB"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.</li>\n</ul>\n<p>Grants a +1 Evade Buff.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action</li>\n<li>Rank 10: +2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks</li>\n<li>Rank 15: +2 Evade Buff; may perform the Evade Action without spending an Action in combat</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.Bc3rpB4Pc7eemPD4]{Artist Alley Mogul}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.192",
+        "category": "passive",
+        "stat": "int",
+        "rank": 2,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "marked for Advancement when Evading only until Rank 5 -- after that, Ranks only rise via magic or training.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "+1 Evade Buff (as base); may Step an additional 5ft when performing the Evade Action"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "+2 Evade Buff; Evade rolled with Advantage vs. Spells and Ranged Attacks"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "+2 Evade Buff; may perform the Evade Action without spending an Action in combat"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "54RTzrGbxmQMIB9w",
+      "_key": "!actors.items!XDGbbE3IIWUFJwUn.54RTzrGbxmQMIB9w",
+      "name": "Ambush",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10002,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.5uvd4u4sTxjbnhep"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Skilled at appearing out of nowhere. When a Mob is moving toward the crawler (even if generally aware of their presence), make an Int-Opposed Skill Check. On Success, gain a surprise Action before combat starts, attacking with Advantage as an unseen attacker.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: if attacking with the Surprise Action, add an Ambush Rank damage die to the Surprise Attack damage</li>\n<li>Rank 10: other party members rolling this Skill untrained roll normally (not with Disadvantage)</li>\n<li>Rank 15: gain a second bonus Action as a surprise Action (this bonus Action cannot be an Attack)</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186",
+        "category": "utility",
+        "stat": "int",
+        "rank": 3,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "",
+        "group": "",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "if attacking with the Surprise Action, add an Ambush Rank damage die to the Surprise Attack damage"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "other party members rolling this Skill untrained roll normally (not with Disadvantage)"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "gain a second bonus Action as a surprise Action (this bonus Action cannot be an Attack)"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "B4nYvURW3cBCZ3Gk",
+      "_key": "!actors.items!XDGbbE3IIWUFJwUn.B4nYvURW3cBCZ3Gk",
+      "name": "Shuriken",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10003,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.FOKXnVX3hJ6iGTMZ"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Ranged, Dex</p>\n<p>A Ranged Weapon Skill.</p>\n<ul>\n<li><strong>Range:</strong> 30ft</li>\n<li><strong>AI Favor:</strong> 1</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Piercing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage, and range becomes 40ft</li>\n<li>Rank 10: +1d4 base damage; may make an extra free Attack with Disadvantage</li>\n<li>Rank 15: +1d4 base damage; may make an extra free Attack with Disadvantage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.mG3MmcsIeprpB09e]{Dagger}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184",
+        "category": "attack",
+        "stat": "dex",
+        "rank": 5,
+        "attackType": "ranged",
+        "damage": "1d4",
+        "damageStat": "str",
+        "damageType": "piercing",
+        "range": "30ft",
+        "limitations": "",
+        "group": "ranged-weapon",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 base damage, and range becomes 40ft"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage; may make an extra free Attack with Disadvantage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage; may make an extra free Attack with Disadvantage"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 21,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 9,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 30,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 10,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 5,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 9,
+      "max": 9
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Attack of Opportunity 2, Dodge 2, Ambush 3, Spear 10, Shuriken 5, Geocaching 3",
+    "keyItems": "Enchanted Shuriken of Bloodlust (12), Headcap of Smarting, Spear of Density, Belt of the Swole Troglodyte",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.50; par_for_the_course_digital_hi-res_watermarked.pdf p.6 (Ready-to-Play Starter Set framing: spear-wielding damage dealer, most perceptive character, fights near tanky Brandon); par_for_the_course_pre-gens.pdf p.9-12 (Ready-to-Play character sheet)",
+    "details": {
+      "biography": "<p>Brother of Brandon Andrews and fellow Meadow Lark maintenance staff. A man of few words; his story mirrors Brandon&#39;s until an argument splits their paths.</p>\n<h2>Stat Block (Appendix 2, p.643)</h2>\n<p>Chris. Igneous. Zulu Warrior.\nLevel 10, Surprise 13+F, Evade 14+F, Move 20+S, DR 5\nStr 21 (+5), Int 9 (+3), Con 30 (+5), Dex 12 (+4), Cha 1 (+1)\nKey Skills: Attack of Opportunity 2, Dodge 2, Ambush 3, Spear 10, Shuriken 5, Geocaching 3\nKey Items: Enchanted Shuriken of Bloodlust (12), Headcap of Smarting, Spear of Density, Belt of the Swole Troglodyte</p>\n<h2>Starter Set Ready-to-Play Sheet (par_for_the_course_pre-gens.pdf)</h2>\n<p>Human. Class: Not Yet Assigned (Tutorial Floor sheet -- Race/Class isn&#39;t chosen until the Third Floor). Crawler Number 324,116. Move 20/Step 10, AI Favor 1, Size Medium (4), Popularity 0.</p>\n<p><strong>Past Trauma:</strong> &quot;My mother treated me like I had a defect because I rarely talked.&quot;\n<strong>Loose End:</strong> &quot;I wanted to leave Wenatchee, but I hesitated, as I didn&#39;t want to leave Brandon behind.&quot;\n<strong>Regret:</strong> &quot;I should have stood up to the teachers at my &#39;special&#39; school when they disrespected the students.&quot;</p>\n<h3>Level 1 (Floor 1)</h3>\n<p>Str 4/4 (+2), Int 6/6 (+3), Con 3/3 (+2), Dex 5/5 (+2), Cha 2/2 (+1). HB 10 slots (Con Mod +2 each). Evade 2, DR 1 (Metal Skullcap), Max Mana 6.</p>\n<ul>\n<li>Spear: 3+2 to hit, 1d8+2 Piercing (two-handed, Range 10ft/Reach).</li>\n<li>Unarmed Combat: 3+2 to hit, 1d4+2 Bludgeoning.</li>\n<li>Skills: Negotiation 1 (Cha+1, Int-Opposed), Engineering 3 (Int+3), Repair 3 (Int+3), Investigation 1 (Int+3), Perception 1 (Int+3), Fabricate 2 (Int+3), Running 1 (Dex+2), Ambush 2 (Int+3, Int-Opposed).</li>\n<li>Gear: Head Metal Skullcap (DR1), Torso Blue Shirt, Hands/Holding Spear, Legs Work Pants, Feet Work Boots. Hotlist: Heal Spell, 2 Healing Potions.</li>\n</ul>\n<h3>Level 8 (Floor 2)</h3>\n<p>Str 10/6 (+4), Int 11/6 (+4), Con 7/7 (+3), Dex 8/6 (+3), Cha 5/2 (+2). HB 10 slots (Con Mod +3 each). Evade printed as 2 (DEX Mod shown as +3 -- likely a sheet inconsistency, transcribed as printed), DR 1 (Skullcap of Smarting), Max Mana 11.</p>\n<ul>\n<li>Spear of Density: 4+4 to hit, 1d8+4 Piercing (two-handed, Range 10ft/Reach; x3 damage vs deities).</li>\n<li>Enchanted Shuriken of Bloodlust: 5+3 to hit, 2d4+4 Piercing (Range 40ft; cumulative +1d4 damage after each hit).</li>\n<li>Skills: Negotiation 4 (Cha+2, Int-Opposed), Engineering 4 (Int+4), Repair 2 (Int+4), Investigation 3 (Int+4), Perception 4 (Int+4), Fabricate 4 (Int+4), Running 3 (Dex+3), Ambush 3 (Int+4, Int-Opposed), Unarmed Combat 5 (Dex+2, Evade).</li>\n<li>Gear: Head Skullcap of Smarting (+5 Int, DR1), Torso Blue Shirt, Hands/Holding Spear of Density, Legs Work Pants, Feet Work Boots. Accessories: Silver Ring (+2 Dex), Belt of the Swole Troglodyte (+4 Str). Hotlist: Heal Spell, 1 Healing Potion, 20 Enchanted Shuriken of Bloodlust. Inventory: Misc. Junk x12.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.sh87rbammblLMDbd]{Brandon Andrews}, @UUID[Compendium.dcc-carl-content.races.Item.chqJGyM6G5DwsZnX]{Igneous} (Race).</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.50; par_for_the_course_digital_hi-res_watermarked.pdf p.6 (Ready-to-Play Starter Set framing: spear-wielding damage dealer, most perceptive character, fights near tanky Brandon); par_for_the_course_pre-gens.pdf p.9-12 (Ready-to-Play character sheet)</em></p>",
+      "notes": "<p><strong>Key Items:</strong> Enchanted Shuriken of Bloodlust (12), Headcap of Smarting, Spear of Density, Belt of the Swole Troglodyte</p>"
+    }
+  }
+}

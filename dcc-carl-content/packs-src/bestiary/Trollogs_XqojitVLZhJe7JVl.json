@@ -1,0 +1,166 @@
+{
+  "_id": "XqojitVLZhJe7JVl",
+  "_key": "!actors!XqojitVLZhJe7JVl",
+  "name": "Trollogs",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Trollogs.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Trollogs",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 2,
+    "height": 2
+  },
+  "items": [
+    {
+      "_id": "hKGhIKHsJSEglzXq",
+      "_key": "!actors.items!XqojitVLZhJe7JVl.hKGhIKHsJSEglzXq",
+      "name": "Bite",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+3 Piercing, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.87-88",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d6+3",
+        "damageType": "piercing",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "G1aJ6a9D7ivgbYPH",
+      "_key": "!actors.items!XqojitVLZhJe7JVl.G1aJ6a9D7ivgbYPH",
+      "name": "Javelin",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+3 Piercing, 30ft range; once per combat.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.87-88",
+        "toHit": {
+          "base": 12,
+          "plusF": true
+        },
+        "damage": "2d8+3",
+        "damageType": "piercing",
+        "range": "30ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 4,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 5,
+    "tier": "5",
+    "size": 5,
+    "creatureType": "Humanoid",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 13,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 5,
+      "max": 5
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.87-88",
+    "details": {
+      "biography": "<p>Gray-skinned, sharp-toothed, red-eyed humanoids who can shapeshift into the appearance of @UUID[Compendium.dcc-carl-content.bestiary.Actor.p0rh4NvFtMZ3F1UH]{Sprites} to close on prey before reverting and attacking. They like to split up opponents, bombard them with rocks and javelins, then close in with their teeth. Exposing a disguised Trollog to a mirror forces it to transform back (the mirror cracks in the process).</p>\n<h2>Stat Block</h2>\n<p><strong>Trollogs</strong> -- Mob; Large (5), Humanoid</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>5</td>\n<td>12+F</td>\n<td>13+F</td>\n<td>20+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>6 (+3)</td>\n<td>3 (+2)</td>\n<td>4 (+2)</td>\n<td>6 (+3)</td>\n<td>1 (+1)</td>\n</tr>\n</tbody></table>\n<p><strong>Bite:</strong> 13+F to hit, 2d6+3 Piercing, 5ft range.\n<strong>Javelin:</strong> 12+F to hit, 2d8+3 Piercing, 30ft range; once per combat.</p>\n<p><strong>Notes:</strong> <em>Shapeshifting</em> -- Trollogs can disguise themselves as Sprites to approach a target before attacking in their natural form. <em>Mirror Change</em> -- exposure to a mirror cracks it and forces a Trollog to revert to its true form.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.6vk6GPtXcQ13syno]{Shambling Acid Impaler}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.p0rh4NvFtMZ3F1UH]{Sprites}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.yireYZb5e8C1e89L]{Canis Knights}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.ZCvu8q0GjpGaNyo1]{Grimes}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.43YtvKkLhD86d8H6]{Dread Wizard Grimblegore}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.87-88</em></p>",
+      "notes": ""
+    }
+  }
+}

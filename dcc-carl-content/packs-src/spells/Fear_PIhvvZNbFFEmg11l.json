@@ -1,0 +1,56 @@
+{
+  "_id": "PIhvvZNbFFEmg11l",
+  "_key": "!items!PIhvvZNbFFEmg11l",
+  "name": "Fear",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Fear.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;Run away, little piggies!&quot;</em></p>\n<p><strong>Type:</strong> Attack, Mind Control\n<strong>Mana Cost:</strong> 3\n<strong>Range:</strong> 25 feet\n<strong>Limitations:</strong> Scary-ass Mobs are immune to Fear effects (GM&#39;s discretion).</p>\n<p>Target a non-Boss Mob of half your level or less. On a Standard Success, it stands its ground, but it loses its Dex Mod for the duration of the combat. On a higher success, it uses two of its Actions during the next round to run away.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +5ft Blast radius.</li>\n<li>Rank 10: +5ft Blast radius, and on a Critical Hit, the affected creatures gain the Paralyzed Debuff.</li>\n<li>Rank 15: +5ft Blast radius.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.206-207</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.206-207",
+    "spellType": "Attack, Mind Control",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 3,
+    "range": "25 feet",
+    "duration": "",
+    "cooldown": "",
+    "limitations": "Scary-ass Mobs are immune to Fear effects (GM's discretion).",
+    "isAttack": true,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "+5ft Blast radius."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "+5ft Blast radius, and on a Critical Hit, the affected creatures gain the Paralyzed Debuff."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "+5ft Blast radius."
+      }
+    ]
+  }
+}

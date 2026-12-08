@@ -1,0 +1,54 @@
+{
+  "_id": "xE6PmBAbHIP8zrVm",
+  "_key": "!items!xE6PmBAbHIP8zrVm",
+  "name": "Diplomacy",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "iYCxbNdjTphemCkT",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Diplomacy.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Charisma</p>\n<p>Mediation between opposing organizations/parties. Int-Opposed Skill Check (rolled by the side with the higher Int Mod); on Success, both parties are willing to discuss options.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: Advantage if the mediator belongs to neither party</li>\n<li>Rank 10: each side accepts consequences if they break the deal</li>\n<li>Rank 15: hostilities cease for at least the rest of the day</li>\n</ul>\n<p>See also: Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.191",
+    "category": "utility",
+    "stat": "cha",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "Advantage if the mediator belongs to neither party"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "each side accepts consequences if they break the deal"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "hostilities cease for at least the rest of the day"
+      }
+    ]
+  }
+}

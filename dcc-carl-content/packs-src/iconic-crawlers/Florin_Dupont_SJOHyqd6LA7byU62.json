@@ -1,0 +1,374 @@
+{
+  "_id": "SJOHyqd6LA7byU62",
+  "_key": "!actors!SJOHyqd6LA7byU62",
+  "name": "Florin Dupont",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Florin Dupont.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Florin Dupont",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "iEc1l6NEBE5hhcSG",
+      "_key": "!actors.items!SJOHyqd6LA7byU62.iEc1l6NEBE5hhcSG",
+      "name": "Aiming",
+      "img": "icons/svg/upgrade.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.utility-skills.Item.beHyf6fZbvABzPyU"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Passive</strong></p>\n<ul>\n<li><strong>Limitations:</strong> used only alongside Ranged Attacks; only mark for Advancement when applied to such an Attack.</li>\n</ul>\n<p>Skilled at targeting vital body parts. When making a Ranged Attack, may add this Skill&#39;s Ranks to the Attack Skill Check if the Check is made with Disadvantage. On Success, add 1d4 to the damage.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 damage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +1d4 base damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.186",
+        "category": "passive",
+        "stat": "int",
+        "rank": 4,
+        "attackType": "none",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "used only alongside Ranged Attacks; only mark for Advancement when applied to such an Attack.",
+        "group": "passive",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "yZN7wfckxArabSGm",
+      "_key": "!actors.items!SJOHyqd6LA7byU62.yZN7wfckxArabSGm",
+      "name": "Handgun",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.EjOeLSJfBhfQgBWx"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Ranged, Dex</p>\n<p>A Ranged Weapon Skill.</p>\n<ul>\n<li><strong>Range:</strong> 150ft</li>\n<li><strong>Limitations:</strong> each Attack requires proper ammunition; spend one Action to reload after a Major Fail or worse.</li>\n<li><strong>Base Damage:</strong> 1d8, Piercing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d8 base damage</li>\n<li>Rank 10: +1d8 base damage</li>\n<li>Rank 15: +1d8 base damage, and the target gains the Staggered Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.w89AkkN0bJDiBqMh]{Shotgun}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.183</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.183",
+        "category": "attack",
+        "stat": "dex",
+        "rank": 10,
+        "attackType": "ranged",
+        "damage": "1d8",
+        "damageStat": "none",
+        "damageType": "piercing",
+        "range": "150ft",
+        "limitations": "each Attack requires proper ammunition; spend one Action to reload after a Major Fail or worse.",
+        "group": "ranged-weapon",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d8",
+            "text": "+1d8 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d8",
+            "text": "+1d8 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d8",
+            "text": "+1d8 base damage, and the target gains the Staggered Debuff"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "06XsVBihQAo5dbGv",
+      "_key": "!actors.items!SJOHyqd6LA7byU62.06XsVBihQAo5dbGv",
+      "name": "Shotgun",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10002,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.w89AkkN0bJDiBqMh"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Ranged, Dex</p>\n<p>A Ranged Weapon Skill.</p>\n<ul>\n<li><strong>Range:</strong> 30ft</li>\n<li><strong>Limitations:</strong> requires two hands to wield; each Attack requires proper ammunition; spend one Action to reload after a Major Fail or worse.</li>\n<li><strong>Base Damage:</strong> 1d10, Piercing</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d10 base damage</li>\n<li>Rank 10: +1d10 base damage</li>\n<li>Rank 15: +1d10 base damage, +5ft Splash</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.attack-skills.Item.7Y9qdZMAn4YDDWpx]{Ranged-Weapon-Skills-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.EjOeLSJfBhfQgBWx]{Handgun}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.184",
+        "category": "attack",
+        "stat": "dex",
+        "rank": 10,
+        "attackType": "ranged",
+        "damage": "1d10",
+        "damageStat": "none",
+        "damageType": "piercing",
+        "range": "30ft",
+        "limitations": "requires two hands to wield; each Attack requires proper ammunition; spend one Action to reload after a Major Fail or worse.",
+        "group": "ranged-weapon",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d10",
+            "text": "+1d10 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d10",
+            "text": "+1d10 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d10",
+            "text": "+1d10 base damage, +5ft Splash"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "9zVdgh3eHaUDs1fH",
+      "_key": "!actors.items!SJOHyqd6LA7byU62.9zVdgh3eHaUDs1fH",
+      "name": "Pugilism",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10003,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p>Philistines call it punching. <strong>Attack Type:</strong> Melee, Dex</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 2 (only if no Damage Effect is used)</li>\n<li>May choose the Dirty Fighting, Iron Punch, or Powerful Strike Damage Effect before rolling to hit.</li>\n<li><strong>Base Damage:</strong> 1d2 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +2d2 base damage</li>\n<li>Rank 10: +1d2 base damage</li>\n<li>Rank 15: +1d2 base damage, and may make an extra free Attack with Disadvantage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.0IonE3hynWIDkQxV]{Iron Punch}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.XYcUzjrMnI5e831f]{Dirty Fighting}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+        "category": "attack",
+        "stat": "str",
+        "rank": 2,
+        "attackType": "melee",
+        "damage": "1d2",
+        "damageStat": "str",
+        "damageType": "bludgeoning",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "2d2",
+            "text": "+2d2 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d2",
+            "text": "+1d2 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d2",
+            "text": "+1d2 base damage, and may make an extra free Attack with Disadvantage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "A8b97fdmWmRtiZsk",
+      "_key": "!actors.items!SJOHyqd6LA7byU62.A8b97fdmWmRtiZsk",
+      "name": "Powerful Strike",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10004,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.tx3FR35FlhbgReqx"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Foot Soldier, Noggin Nocker, or Pugilism Damage Effect, Passive.</strong></p>\n<p>Multiply the base damage dice result by this Skill&#39;s Rank, then add modifiers and Buffs.</p>\n<ul>\n<li><strong>Cooldown:</strong> 30 hours</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: cooldown reduced to 10 hours</li>\n<li>Rank 10: cooldown reduced to 5 hours</li>\n<li>Rank 15: cooldown reduced to 2 hours</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.ORrpzf93qrSFd2X8]{Foot Soldier}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.JT9WYvUQamdIkgFi]{Noggin Nocker}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8]{Pugilism}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+        "category": "attack",
+        "stat": "str",
+        "rank": 2,
+        "attackType": "melee",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand-damage-effect",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "cooldown reduced to 10 hours"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "cooldown reduced to 5 hours"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "cooldown reduced to 2 hours"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 26,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 10,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 6,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Aiming 4, Handgun 10, Shotgun 10, Pugilism 2, Powerful Strike 2, Scrapbooking 3",
+    "keyItems": "Skin-Slougher 5000 Shotgun, Enchanted Waistcoat",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52",
+    "details": {
+      "biography": "<p>A Crocodilian crawler claiming French origin with an Australian accent and a background in African private security; took the Shotgun Messenger Class to specialize in firearms. Forms a powerful, loving partnership with the healer Ifechi.</p>\n<h2>Stat Block (Appendix 2, p.642)</h2>\n<p>Florin. Crocodilian. Shotgun Messenger.\nLevel 10, Surprise 13+F, Evade 15+F, Move 20+S, DR 6\nStr 16 (+4), Int 6 (+3), Con 12 (+4), Dex 26 (+5), Cha 1 (+1)\nKey Skills: Aiming 4, Handgun 10, Shotgun 10, Pugilism 2, Powerful Strike 2, Scrapbooking 3\nKey Items: Skin-Slougher 5000 Shotgun, Enchanted Waistcoat</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.gfDbr87eCAbYcbOf]{Ifechi}.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.52</em></p>",
+      "notes": "<p><strong>Key Items:</strong> Skin-Slougher 5000 Shotgun, Enchanted Waistcoat</p>"
+    }
+  }
+}

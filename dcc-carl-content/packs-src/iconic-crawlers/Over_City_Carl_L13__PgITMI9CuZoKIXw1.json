@@ -1,0 +1,374 @@
+{
+  "_id": "PgITMI9CuZoKIXw1",
+  "_key": "!actors!PgITMI9CuZoKIXw1",
+  "name": "Over City Carl (L13)",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Carl.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Over City Carl (L13)",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "OypaGgoPcgFhkEqS",
+      "_key": "!actors.items!PgITMI9CuZoKIXw1.OypaGgoPcgFhkEqS",
+      "name": "Foot Soldier",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.ORrpzf93qrSFd2X8"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Attack Type:</strong> Melee, Str</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 1 (only if no Damage Effect is used)</li>\n<li>May choose the Powerful Strike or Smush Damage Effect before rolling to hit.</li>\n<li><strong>Base Damage:</strong> 1d4 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +1d4 base damage</li>\n<li>Rank 10: +1d4 base damage</li>\n<li>Rank 15: +1d4 base damage, and the target gains the Sore as Shit Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.tx3FR35FlhbgReqx]{Powerful Strike}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.RKPw2fsgsXxtt8yl]{Smush}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+        "category": "attack",
+        "stat": "str",
+        "rank": 6,
+        "attackType": "melee",
+        "damage": "1d4",
+        "damageStat": "str",
+        "damageType": "bludgeoning",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d4",
+            "text": "+1d4 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d4",
+            "text": "+1d4 base damage, and the target gains the Sore as Shit Debuff"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "XsOTAe6g8WpX3BRS",
+      "_key": "!actors.items!PgITMI9CuZoKIXw1.XsOTAe6g8WpX3BRS",
+      "name": "Iron Punch",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10001,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.0IonE3hynWIDkQxV"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Pugilism Damage Effect, Passive.</strong></p>\n<p>Deals +1d2 base damage.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: add 1 Rank damage die</li>\n<li>Rank 10: may choose to inflict the Stunned Debuff on the target instead of rolling damage</li>\n<li>Rank 15: add 1 Rank damage die, and the target gains the Stunned Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8]{Pugilism}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+        "category": "attack",
+        "stat": "str",
+        "rank": 7,
+        "attackType": "melee",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand-damage-effect",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "add 1 Rank damage die"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "may choose to inflict the Stunned Debuff on the target instead of rolling damage"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "add 1 Rank damage die, and the target gains the Stunned Debuff"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "m4T3IIagPwwPcXzB",
+      "_key": "!actors.items!PgITMI9CuZoKIXw1.m4T3IIagPwwPcXzB",
+      "name": "Powerful Strike",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10002,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.tx3FR35FlhbgReqx"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Foot Soldier, Noggin Nocker, or Pugilism Damage Effect, Passive.</strong></p>\n<p>Multiply the base damage dice result by this Skill&#39;s Rank, then add modifiers and Buffs.</p>\n<ul>\n<li><strong>Cooldown:</strong> 30 hours</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: cooldown reduced to 10 hours</li>\n<li>Rank 10: cooldown reduced to 5 hours</li>\n<li>Rank 15: cooldown reduced to 2 hours</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.ORrpzf93qrSFd2X8]{Foot Soldier}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.JT9WYvUQamdIkgFi]{Noggin Nocker}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8]{Pugilism}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+        "category": "attack",
+        "stat": "str",
+        "rank": 9,
+        "attackType": "melee",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand-damage-effect",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "cooldown reduced to 10 hours"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "cooldown reduced to 5 hours"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "cooldown reduced to 2 hours"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "gpGHnMrRAt4kJ66x",
+      "_key": "!actors.items!PgITMI9CuZoKIXw1.gpGHnMrRAt4kJ66x",
+      "name": "Pugilism",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10003,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p>Philistines call it punching. <strong>Attack Type:</strong> Melee, Dex</p>\n<p>A Hand-to-Hand Combat Skill.</p>\n<ul>\n<li><strong>AI Favor:</strong> 2 (only if no Damage Effect is used)</li>\n<li>May choose the Dirty Fighting, Iron Punch, or Powerful Strike Damage Effect before rolling to hit.</li>\n<li><strong>Base Damage:</strong> 1d2 + Str, Bludgeoning</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: +2d2 base damage</li>\n<li>Rank 10: +1d2 base damage</li>\n<li>Rank 15: +1d2 base damage, and may make an extra free Attack with Disadvantage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.0IonE3hynWIDkQxV]{Iron Punch}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.XYcUzjrMnI5e831f]{Dirty Fighting}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.181",
+        "category": "attack",
+        "stat": "str",
+        "rank": 10,
+        "attackType": "melee",
+        "damage": "1d2",
+        "damageStat": "str",
+        "damageType": "bludgeoning",
+        "range": "",
+        "limitations": "",
+        "group": "hand-to-hand",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "2d2",
+            "text": "+2d2 base damage"
+          },
+          {
+            "rank": 10,
+            "dice": "1d2",
+            "text": "+1d2 base damage"
+          },
+          {
+            "rank": 15,
+            "dice": "1d2",
+            "text": "+1d2 base damage, and may make an extra free Attack with Disadvantage"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "gXld2JeugL6vgek0",
+      "_key": "!actors.items!PgITMI9CuZoKIXw1.gXld2JeugL6vgek0",
+      "name": "Smush",
+      "img": "icons/svg/sword.svg",
+      "folder": null,
+      "sort": 10004,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.dcc-carl-content.attack-skills.Item.RKPw2fsgsXxtt8yl"
+        }
+      },
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "type": "skill",
+      "system": {
+        "description": "<p><strong>Foot Soldier Damage Effect, Passive.</strong></p>\n<ul>\n<li><strong>Limitations:</strong> only applies to targets at 20% Health Bar or less.</li>\n<li><strong>Cooldown:</strong> once per round.</li>\n<li>Deals x2 total damage.</li>\n</ul>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: activates at 30% Health Bar or less, deals x3 total damage</li>\n<li>Rank 10: no cooldown</li>\n<li>Rank 15: activates at 40% Health Bar or less, deals x4 total damage</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.ORrpzf93qrSFd2X8]{Foot Soldier}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.183</em></p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.183",
+        "category": "attack",
+        "stat": "str",
+        "rank": 9,
+        "attackType": "melee",
+        "damage": "",
+        "damageStat": "",
+        "damageType": "",
+        "range": "",
+        "limitations": "only applies to targets at 20% Health Bar or less.",
+        "group": "hand-to-hand-damage-effect",
+        "upgrades": [
+          {
+            "rank": 5,
+            "dice": "",
+            "text": "activates at 30% Health Bar or less, deals x3 total damage"
+          },
+          {
+            "rank": 10,
+            "dice": "",
+            "text": "no cooldown"
+          },
+          {
+            "rank": 15,
+            "dice": "",
+            "text": "activates at 40% Health Bar or less, deals x4 total damage"
+          }
+        ]
+      }
+    }
+  ],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 16,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 19,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 11,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      }
+    },
+    "level": 13,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 1,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 5,
+      "max": 5
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "Foot Soldier 6, Iron Punch 7, Powerful Strike 9, Pugilism 10, Smush 9",
+    "keyItems": "Enchanted BigBoi Boxers, Enchanted Nightgaunt Cloak of Stoutness, Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Enchanted Toe Ring of the Splatter Skunk, Enchanted Trollskin Shirt of Pummeling, Enchanted War Gauntlet of the Exalted Grull",
+    "source": "",
+    "details": {
+      "biography": "<p>The protagonist. Entered the World Dungeon chasing his ex-girlfriend&#39;s runaway cat, Princess Donut, wearing only heart-print boxers, an old leather jacket, and too-small pink Crocs. Has proven capable of handling nearly any threat and serves as a rallying point/beacon of hope for other crawlers. Quote: &quot;You will not break me. Fuck you all. I will break you.&quot;</p>\n<h2>Stat Blocks (Appendix 2, p.638-639)</h2>\n<p>Race: Primal. Class: Compensated Anarchist (all tiers).</p>\n<h3>Over City Carl (Level 13)</h3>\n<p>Surprise 12+F, Evade 14+F, Move 20+S, DR 1\nStr 16 (+4), Int 5 (+2), Con 19 (+4), Dex 11 (+4), Cha 25 (+5)\nKey Skills: Foot Soldier 6, Iron Punch 7, Powerful Strike 9, Pugilism 10, Smush 9\nKey Items: Enchanted BigBoi Boxers, Enchanted Nightgaunt Cloak of Stoutness, Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Enchanted Toe Ring of the Splatter Skunk, Enchanted Trollskin Shirt of Pummeling, Enchanted War Gauntlet of the Exalted Grull</p>\n<h3>Iron Tangle Carl (Level 27)</h3>\n<p>Surprise 14+F, Evade 15+F, Move 20+S, DR 3\nStr 43 (+5), Int 15 (+4), Con 34 (+5), Dex 23 (+5), Cha 25 (+5)\nKey Skills: Foot Soldier 6, Iron Punch 8, Powerful Strike 9, Pugilism 10, Smush 9\nKey Items: Enchanted BigBoi Boxers, Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Enchanted Nightgaunt Cloak of Stoutness, Enchanted Toe Ring of the Splatter Skunk, Enchanted Trollskin Shirt of Pummeling, Enchanted War Gauntlet of the Exalted Grull, Ring of Constitution</p>\n<h3>Bubbles Carl (Level 41)</h3>\n<p>Surprise 14+F, Evade 15+F, Move 20+S, DR 3\nStr 73 (+5), Int 17 (+4), Con 34 (+4), Dex 32 (+4), Cha 25 (+5)\nKey Skills: Cesta Punta 3, Chopper Pilot 7, Explosives Handling 11, Foot Soldier 6, Incendiary Device Handling 9, Iron Punch 8, Powerful Strike 12, Pugilism 10, Regeneration 7, Smush 9\nKey Items: Carl&#39;s Xistera, Earth Upgrade Patch, Enchanted Anarchist&#39;s Battle Rattle, Enchanted BigBoi Boxers, Enchanted Night Wyrm&#39;s Ring of Divine Suffering, Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Enchanted Trollskin Shirt of Pummeling, Enchanted Toe Ring of the Splatter Skunk, Enchanted War Gauntlet of the Exalted Grull, Ring of Constitution</p>\n<h2>Starter Set Ready-to-Play Sheet (par_for_the_course_pre-gens.pdf)</h2>\n<p>Human. Class: Not Yet Assigned (Tutorial Floor sheet -- Race/Class isn&#39;t chosen until the Third Floor; distinct, lower-power version from the Appendix 2 novel-canon stat blocks above). Crawler Number 4,122. Move 20/Step 10, AI Favor 1, Size Medium (4), Popularity 0.</p>\n<p><strong>Past Trauma:</strong> &quot;My mother and father abandoned me.&quot;\n<strong>Loose End:</strong> &quot;I feel like I have no home or family.&quot;\n<strong>Regret:</strong> &quot;Not breaking up with my toxic, cheating, and manipulative girlfriend before the collapse.&quot;</p>\n<h3>Level 1 (Floor 1)</h3>\n<p>Str 6/6 (+3), Int 3/3 (+2), Con 5/5 (+2), Dex 5/5 (+2), Cha 4/4 (+2). HB 10 slots (Con Mod +2 each). Evade 2, DR 1 (Leather Jacket), Max Mana 3.</p>\n<ul>\n<li>Pugilism: 4+2 to hit (DEX to hit, STR for damage), 1d2+3 Bludgeoning (add Iron Punch or Powerful Strike).</li>\n<li>Unarmed Combat: 3+3 to hit, 1d4+3 Bludgeoning (does not use Damage Effects).</li>\n<li>Iron Punch (Passive, Rank 3): add 1d2 damage. Powerful Strike (Passive, Rank 3): multiply base damage dice by Rank; Cooldown 30 hours.</li>\n<li>Skills: Explosives Handling 1 (Int+2), Goblin Explosives 1 (Int+2), Improvised Explosive Device 3 (Int+2), Chopper Pilot 1 (Dex+2), Swimming 2 (Str+3).</li>\n<li>Gear: Torso Leather Jacket (DR1), Legs Boxer Shorts, Feet Beatrice&#39;s Pink Crocs. Hotlist: Heal Spell, 2 Healing Potions. Inventory: half pack of cigarettes, lighter.</li>\n</ul>\n<h3>Level 10 (Floor 2)</h3>\n<p>Str 12/6 (+4), Int 3/3 (+2), Con 12/5 (+4), Dex 6/5 (+3), Cha 4/4 (+2). HB 10 slots (Con Mod +4 each). Evade 3, DR 1 (Leather Jacket), Max Mana 3. External Buffs: Resistance to Ice, Damage Reflection, Resistance to Poison.</p>\n<ul>\n<li>Pugilism: 6+3 to hit, 3d2+4 Bludgeoning. Foot Soldier: 6+4 to hit, 2d4+4 Bludgeoning.</li>\n<li>Iron Punch (Passive, Rank 7): add 1d2 damage + 1 Rank damage die (1d6). Powerful Strike (Passive, Rank 9): multiply base damage dice by Rank; Cooldown 10 hours. Smush (Passive, Rank 6): x3 damage vs foes at 30% HB or less; Cooldown once per round.</li>\n<li>Skills: Throw 3 (Str+4), Taunt 5 (Cha+2, Int-Opposed; Rank 5 Upgrade: free Evade Check against each Taunted attack), Determine Value 2 (Passive), Explosives Handling 5 (Int+2), Goblin Explosives 5 (Int+2), Regeneration 7 (Passive: heal 1 HB slot at end of each combat round), Chopper Pilot 5 (Dex+3, motorcycle riding).</li>\n<li>Gear: Hands/Holding Enchanted War Gauntlet of the Exalted Grull (+3 Str, +1 Dex, +2 Iron Punch, +1 Powerful Strike; Hit by 10+ with Pugilism: target gains Stunned Debuff), Torso Leather Jacket (DR1), Legs Boxer Shorts (&quot;Not BigBoi yet!&quot;), Feet Beatrice&#39;s Pink Crocs. Accessories: Nightgaunt Cloak of Stoutness (+4 Con, Resistance to Ice, Resistance to Poison, worn DR items gain Anti-Piercing), Spiked Kneepads of the Shade Gnoll Riot Forces (Damage Reflection: lose 8+ HB slots in one blow, attacker loses 1 HB slot; cancels momentum attacks -- negates Rush/Trample/Ramming), Toe Ring of the Splatter Skunk (+3 Str, +3 Powerful Strike), Silver Ring +2 Con, Silver Ring +1 Con, Trollskin Shirt of Pummeling (+7 Regeneration, immune to melee damage Debuffs). Hotlist: Heal Spell, 2 Healing Potions, 1 Goblin Dynamite. Inventory: empty cigarette box, lighter, Misc. Junk x43, Goblin Chopper x1 (&quot;Some would call this a Motorcycle&quot;).</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.6OTq5zPQbVIogWva.JournalEntryPage.6rxRDJdCw21mQ4vR]{Iconic-Gear} for named item mechanics, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.Ax2fQ8YRuTEVaEGn]{Princess Donut}.</p>\n",
+      "notes": "<p><strong>Key Items:</strong> Enchanted BigBoi Boxers, Enchanted Nightgaunt Cloak of Stoutness, Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces, Enchanted Toe Ring of the Splatter Skunk, Enchanted Trollskin Shirt of Pummeling, Enchanted War Gauntlet of the Exalted Grull</p>"
+    }
+  }
+}

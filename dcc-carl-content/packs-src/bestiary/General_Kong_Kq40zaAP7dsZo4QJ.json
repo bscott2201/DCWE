@@ -1,0 +1,166 @@
+{
+  "_id": "Kq40zaAP7dsZo4QJ",
+  "_key": "!actors!Kq40zaAP7dsZo4QJ",
+  "name": "General Kong",
+  "type": "mob",
+  "img": null,
+  "folder": "rFI2HR6dpyz6f0NW",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/General Kong.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "General Kong",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "5MXei77XiacOlJCT",
+      "_key": "!actors.items!Kq40zaAP7dsZo4QJ.5MXei77XiacOlJCT",
+      "name": "Kong Smash",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Bludgeoning, 5ft range</p>",
+        "source": "par_for_the_course_digital_hi-res_watermarked.pdf p.20-23 (Scene 6: Boss Battle -- The Kong Country Club Invitational)",
+        "toHit": {
+          "base": 16,
+          "plusF": false
+        },
+        "damage": "3d6+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "lowONIw88Zdb11HS",
+      "_key": "!actors.items!Kq40zaAP7dsZo4QJ.lowONIw88Zdb11HS",
+      "name": "Explosive Barrel",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8 Bludgeoning, 60ft range, 20ft Blast radius (once per round)</p>",
+        "source": "par_for_the_course_digital_hi-res_watermarked.pdf p.20-23 (Scene 6: Boss Battle -- The Kong Country Club Invitational)",
+        "toHit": {
+          "base": 14,
+          "plusF": false
+        },
+        "damage": "2d8",
+        "damageType": "bludgeoning",
+        "range": "60ft range",
+        "area": "20ft Blast radius (once per round)",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "boss",
+    "stats": {
+      "str": {
+        "value": 19,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 10,
+    "tier": "10",
+    "size": 6,
+    "creatureType": "Primate",
+    "surprise": {
+      "base": 14,
+      "plusF": false
+    },
+    "evade": {
+      "base": 16,
+      "plusF": false
+    },
+    "move": "20",
+    "dr": 4,
+    "health": {
+      "value": 12,
+      "max": 12
+    },
+    "mana": {
+      "value": 5,
+      "max": 5
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "par_for_the_course_digital_hi-res_watermarked.pdf p.20-23 (Scene 6: Boss Battle -- The Kong Country Club Invitational)",
+    "details": {
+      "biography": "<p>A twelve-foot mountain of muscle and fury draped in an army-green button-up lined with medals and general&#39;s stars -- once just another angry primate with a plumbing problem until a broken toilet and a no-show repair appointment &quot;snapped&quot; something in him. Enlisted, trained, rose through the ranks, and now commands an army of golf-obsessed @UUID[Compendium.dcc-carl-content.bestiary.Actor.Ncu6vF9jXau9CbtO]{Back Nine Battle Baboons} from the Kong Country Club, a mini-golf-themed Second Floor Neighborhood. AI intro: &quot;Par: 1981. Course hazards include: explosive barrels and violent primates. Play it where it lies.&quot;</p>\n<pre><code>General Kong\nNeighborhood Boss, Huge (6), Primate\n\nLevel Surprise Evade Move DR\n10    14      16    20   4\n\nStr 19 (+4)  Int 5 (+2)  Con 15 (+4)  Dex 10 (+4)  Cha 6 (+3)\n\nKong Smash: 16 to hit, 3d6+4 Bludgeoning, 5ft range\nExplosive Barrel: 14 to hit, 2d8 Bludgeoning, 60ft range, 20ft Blast radius (once per round)\n</code></pre>\n<p><strong>Notes:</strong> <em>Commanding</em> -- as an Action, shouts tactical commands granting all his Baboons +2 damage on their Golf Club attacks; only does this while every PC is at 30% Health Bar or higher and at least three Baboons remain. <em>Tyrannical Loyalty</em> -- if Kong loses 4+ Health Bar slots in a single blow, the nearest Baboon (if any) dives in the way and takes the damage instead. <em>Golf Ball Rage</em> -- shares the Back Nine Battle Baboon&#39;s vulnerability: if a crawler hits Kong with a thrown golf ball, 1d4+1 nearby Baboons see it and turn on him for their next action, wasting one of Kong&#39;s own Actions retaliating against his troops (no damage, but burns the Action) -- this is the fight&#39;s central tactical clue, normally surfaced by @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vp4jrwh1VUTdKnPz.JournalEntryPage.PSi7gIjVwg2dnJq4]{Rosie Q}&#39;s Look for Clues Advantage. <em>Jar Crack</em> -- the first Amazing Success or better against Kong breaks the peanut butter jar he&#39;s holding hostage (see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vp4jrwh1VUTdKnPz.JournalEntryPage.OJZxaNGyMoKN4BWq]{Peanut Butter of Alien Protection}), freeing its occupant but leaving them Dying (2 rounds to live at +2 Con Mod) until healed -- forcing an immediate finish-the-fight-or-save-the-hostage dilemma.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.Ncu6vF9jXau9CbtO]{Back Nine Battle Baboon}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vp4jrwh1VUTdKnPz.JournalEntryPage.0tyLJcDhSKID7VmQ]{Par for the Course}</p>\n<p class=\"dcc-source\"><em>Source: par_for_the_course_digital_hi-res_watermarked.pdf p.20-23 (Scene 6: Boss Battle -- The Kong Country Club Invitational)</em></p>",
+      "notes": ""
+    }
+  }
+}

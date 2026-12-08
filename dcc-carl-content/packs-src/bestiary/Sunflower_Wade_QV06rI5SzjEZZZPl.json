@@ -1,0 +1,103 @@
+{
+  "_id": "QV06rI5SzjEZZZPl",
+  "_key": "!actors!QV06rI5SzjEZZZPl",
+  "name": "Sunflower Wade",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Sunflower Wade.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Sunflower Wade",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 36,
+    "tier": "L36",
+    "size": 4,
+    "creatureType": "Crawler NPC (Human)",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.527",
+    "details": {
+      "biography": "<p>Crawler #12,444,345. Level 36 Human, Cosmic Surfer class. Survived the world&#39;s collapse because he was stoned at Imperial Beach, gazing at the moon, when the portal opened -- assumed it was his &quot;inner third-eye chakra,&quot; walked in, and now believes he&#39;s in some MMORPG afterlife rather than an alien dungeon (his enemies are &quot;just hungry ghosts or demons, bro&quot;). Not bright, but inexplicably lucky -- has survived too many sketchy situations in too many unlikely ways, to the point Borant might start wondering why. Lean, tan, sun-bleached hair, wetsuit covered in objects he considers &quot;holy&quot; (including an old Coke bottle cap); talks endlessly.</p>\n<pre><code>Mellow Surfer\nCrawler; Medium (4), Human\n\nLevel: 36    Surprise: 13+F    Evade: 16+F    Move: 20+S    DR: F\nStr: 20 (+5)   Int: 16 (+3)   Con: 20 (+5)   Dex: 50 (+6)   Cha: 22 (+5)\n\nHigh Five: 15+F to hit (source lists &quot;152+F&quot;, likely an OCR/print error for 15+F), 5d4+5 Bludgeoning, 5ft range\n</code></pre>\n<p>GM Toolkit crawler (Table 96) for use as a rival or ally NPC on the Fifth Floor -- see @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.1b8gUZUTAMGMIFTe.JournalEntryPage.6BvTC2FfATedtxrK]{Overview}.</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.527</em></p>",
+      "notes": ""
+    }
+  }
+}

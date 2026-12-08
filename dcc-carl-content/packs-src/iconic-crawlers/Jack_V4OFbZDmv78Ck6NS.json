@@ -1,0 +1,103 @@
+{
+  "_id": "V4OFbZDmv78Ck6NS",
+  "_key": "!actors!V4OFbZDmv78Ck6NS",
+  "name": "Jack",
+  "type": "mob",
+  "img": null,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Iconic-Crawlers/Jack.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Jack",
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [],
+  "system": {
+    "category": "crawler",
+    "stats": {
+      "str": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "con": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "dex": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      },
+      "cha": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": null
+      }
+    },
+    "level": 1,
+    "tier": "",
+    "size": 4,
+    "creatureType": "",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 11,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 0,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.32",
+    "details": {
+      "biography": "<p>A former resident of the Meadow Lark Elder Care Facility -- careless, entitled, selfish, thoughtless, and perverse well before the Collapse, and further diminished by old age and Alzheimer&#39;s. Unable or unwilling to follow simple instructions (like not urinating in dungeon hallways), Jack does things his own way regardless of consequences. Played for dark comic relief -- more of a liability than an asset in the World Dungeon.</p>\n<blockquote>\n<p>&quot;Whose dick do I gotta suck to get another drink?&quot;\n-- Jack</p>\n</blockquote>\n<p>No stat block given in this source.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.sh87rbammblLMDbd]{Brandon Andrews}, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.XDGbbE3IIWUFJwUn]{Chris Andrews}, @UUID[Compendium.dcc-carl-content.iconic-crawlers.Actor.g9rkk1bjFmH0jprU]{Imani C}</p>\n<p class=\"dcc-source\"><em>Source: atlas-tutorial_floors_digital_hi-res_watermarked.pdf p.32</em></p>",
+      "notes": ""
+    }
+  }
+}

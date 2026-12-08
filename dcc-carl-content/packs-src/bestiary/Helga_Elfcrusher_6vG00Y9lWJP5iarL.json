@@ -1,0 +1,197 @@
+{
+  "_id": "6vG00Y9lWJP5iarL",
+  "_key": "!actors!6vG00Y9lWJP5iarL",
+  "name": "Helga Elfcrusher",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Helga Elfcrusher.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Helga Elfcrusher",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 3,
+    "height": 3
+  },
+  "items": [
+    {
+      "_id": "WgHcNTVEOIwoTqeM",
+      "_key": "!actors.items!6vG00Y9lWJP5iarL.WgHcNTVEOIwoTqeM",
+      "name": "Fast Disassemble",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>No damage, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.407 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "",
+        "damageType": "",
+        "range": "10ft range",
+        "area": "",
+        "effect": "Any hit crawler must make a Dex Stat Check. On Fail, one held item is disassembled and unusable until the crawler spends 2 Actions to reassemble it."
+      }
+    },
+    {
+      "_id": "uubmtthWF6pku0aP",
+      "_key": "!actors.items!6vG00Y9lWJP5iarL.uubmtthWF6pku0aP",
+      "name": "Monkey Wrench",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d8+5 Bludgeoning, 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.407 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d8+5",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Staggered Debuff."
+      }
+    },
+    {
+      "_id": "DHISfETgB1urTBg0",
+      "_key": "!actors.items!6vG00Y9lWJP5iarL.DHISfETgB1urTBg0",
+      "name": "Multi-Weapon",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>5d10+5 Bludgeoning, Piercing, or Slashing (her choice), 10ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.407 (Chapter 7: A Shelf on an Elf)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "5d10+5",
+        "damageType": "bludgeoning",
+        "range": "10ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Woozy Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 23,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "con": {
+        "value": 57,
+        "bonus": 0,
+        "modOverride": 6
+      },
+      "dex": {
+        "value": 22,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "cha": {
+        "value": 13,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 45,
+    "tier": "45",
+    "size": 6,
+    "creatureType": "NPC (Cyborg Giantess)",
+    "surprise": {
+      "base": 15,
+      "plusF": true
+    },
+    "evade": {
+      "base": 15,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 25,
+      "max": 25
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.407 (Chapter 7: A Shelf on an Elf)",
+    "details": {
+      "biography": "<p>Giant Mechanic, Level 45. A 20-foot-tall half-machine Giantess who lives in a warehouse-turned-workshop in the Over City -- specializes in truck engines and cupcakes (sometimes not separately), dabbles in cybernetics, replaced her left arm with a weapon/whisk multi-tool and one eye with a variable-magnification lens. Doesn&#39;t take kindly to intruders but won&#39;t chase off fleeing &quot;vermin,&quot; and can be calmed/negotiated with (e.g. in exchange for setting up her traps to keep pests out).</p>\n<pre><code>Helga Elfcrusher. Giant Mechanic. Level 45.\n\nCyborg Mechanic\nNPC; Huge (6), Cyborg\n\nLevel / Surprise / Evade / Move / DR\n45 / 15+F / 15+F / 25+S / 4\n\nStr / Int / Con / Dex / Cha\n23 (+5) / 25 (+5) / 57 (+6) / 22 (+5) / 13 (+4)\n\nFast Disassemble: 15+F to hit, No damage, 10ft range\n  Any hit crawler must make a Dex Stat Check. On Fail, one held item is disassembled and unusable until the crawler spends 2 Actions to reassemble it.\nMonkey Wrench: 15+F to hit, 5d8+5 Bludgeoning, 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Staggered Debuff.\nMulti-Weapon: 15+F to hit, 5d10+5 Bludgeoning, Piercing, or Slashing (her choice), 10ft range\n  On an Evade Major Fail or worse, the crawler gains the Woozy Debuff.\n\nNotes: Identify Weakness -- Helga Elfcrusher can spend an Action to study a crawler and gains Advantage on her next attack against them.\n</code></pre>\n<p>Can repair gear or build new items/cyber-gear for crawlers who help clear her workshop of vermin (e.g. by setting several of her Eviscerating Cruncher traps).</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8#a-shelf-on-an-elf-quest-locations-over-city-ruins]{A Shelf on an Elf} Quest write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.Y6VgzGKwzeU8qpnk#a-shelf-on-an-elf]{Quests}</li>\n<li>@UUID[Compendium.dcc-carl-content.bestiary.Actor.QVWhWbxC6xV28NMq]{Gazal Furse} -- trades supplies/inventions with her</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.407 (Chapter 7: A Shelf on an Elf)</em></p>",
+      "notes": ""
+    }
+  }
+}

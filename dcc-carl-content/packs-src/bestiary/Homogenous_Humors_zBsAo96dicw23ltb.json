@@ -1,0 +1,135 @@
+{
+  "_id": "zBsAo96dicw23ltb",
+  "_key": "!actors!zBsAo96dicw23ltb",
+  "name": "Homogenous Humors",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Homogenous Humors.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Homogenous Humors",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "5HasQlg6jjX5FLHg",
+      "_key": "!actors.items!zBsAo96dicw23ltb.5HasQlg6jjX5FLHg",
+      "name": "Evil Eye",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d6+3 Necrotic, 50ft range</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.32 (Neighborhood: Prickly Pack Alleys)",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "1d6+3",
+        "damageType": "necrotic",
+        "range": "50ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Fatigued Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "int": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      },
+      "con": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 1,
+        "bonus": 0,
+        "modOverride": 1
+      }
+    },
+    "level": 3,
+    "tier": "3",
+    "size": 4,
+    "creatureType": "Mob (Aberration)",
+    "surprise": {
+      "base": 13,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 2,
+    "health": {
+      "value": 3,
+      "max": 3
+    },
+    "mana": {
+      "value": 6,
+      "max": 6
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.32 (Neighborhood: Prickly Pack Alleys)",
+    "details": {
+      "biography": "<p>Giant floating eyeballs that silently hover in the shadows above torchlight, slowly blinking, waiting to drift down and ambush. Largely immune to ranged and blunt weapons as blobs of floating goo. Travel in packs of 2-6; two or more within 5ft of each other merge into a single larger creature (+1 to hit and +1 damage die per additional creature merged in).</p>\n<pre><code>Homogenous Humors. Level 3.\n\nMob; Medium (4), Aberration\n\nLevel / Surprise / Evade / Move / DR\n3 / 13+F / 12+F / 20+S / 2\n\nStr / Int / Con / Dex / Cha\n1 (+1) / 6 (+3) / 3 (+2) / 3 (+2) / 1 (+1)\n\nEvil Eye: 13+F to hit, 1d6+3 Necrotic, 50ft range\n  On an Evade Major Fail or worse, the crawler gains the Fatigued Debuff.\n\nNotes: Flight -- Homogenous Humors can move through the air as though on the ground and hover in place.\nMerge -- if two or more of these Mobs are within 5ft of each other, they merge into a single larger creature. This merged form gains +1 to hit and +1 damage die for each additional creature that merged into it.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.8SPxaQVBffjFQhFM]{Canidna}, @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.OaxlkZMqZEQk9xqy.JournalEntryPage.du9aomHRXhohWhnM]{Prickly Pack Alleys}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.32 (Neighborhood: Prickly Pack Alleys)</em></p>",
+      "notes": ""
+    }
+  }
+}

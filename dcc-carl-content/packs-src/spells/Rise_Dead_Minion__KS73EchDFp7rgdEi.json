@@ -1,0 +1,56 @@
+{
+  "_id": "KS73EchDFp7rgdEi",
+  "_key": "!items!KS73EchDFp7rgdEi",
+  "name": "Rise, Dead Minion!",
+  "img": "icons/svg/fire.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Magic-Abilities/Spells-Abilities/Rise, Dead Minion!.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "spell",
+  "system": {
+    "description": "<p><em>&quot;The bigger they are, the deeper they&#39;re buried.&quot;</em></p>\n<p><strong>Type:</strong> Attack\n<strong>Favored:</strong> Necromancer\n<strong>Mana Cost:</strong> 10\n<strong>Range:</strong> 30 feet\n<strong>Duration:</strong> 1 round</p>\n<p>At your command, a Medium (4) size skeleton emerges from the ground to attack your foe in melee combat, dealing 1d8 + Int Necrotic damage. After the Attack, the skeleton collapses, creating difficult terrain in the space it occupied.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: The skeleton attacks twice before collapsing.</li>\n<li>Rank 10: The skeleton increases to size Large (5), and its Attack range is 10 feet. +1d8 base damage.</li>\n<li>Rank 15: The skeleton increases to size Colossal (7), and its Attack range is 15 feet. Add one Rise, Dead Minion! Rank damage die to the damage.</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.1NkkRv4lv8wyyJ0Y.JournalEntryPage.IxfFMyURLZNhLoMQ]{Casting-Rules}, List of Spells</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.213</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.213",
+    "spellType": "Attack",
+    "stat": "int",
+    "rank": 1,
+    "manaCost": 10,
+    "range": "30 feet",
+    "duration": "1 round",
+    "cooldown": "",
+    "limitations": "",
+    "isAttack": true,
+    "damage": "",
+    "damageType": "",
+    "area": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "The skeleton attacks twice before collapsing."
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "The skeleton increases to size Large (5), and its Attack range is 10 feet. +1d8 base damage."
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "The skeleton increases to size Colossal (7), and its Attack range is 15 feet. Add one Rise, Dead Minion! Rank damage die to the damage."
+      }
+    ]
+  }
+}

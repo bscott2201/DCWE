@@ -1,0 +1,40 @@
+{
+  "_id": "fWLexegnEiCsSVg6",
+  "_key": "!items!fWLexegnEiCsSVg6",
+  "name": "Sacred Paladin",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Sacred Paladin.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Paladin</p>\n<p>Pure, noble, and utterly humorless about it -- a valiant protector who fights the good fight, heals the sick, and won&#39;t let anyone have any fun in the dungeon.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+3 Strength</li>\n<li>+2 Charisma</li>\n<li>+2 Catcher Skill</li>\n<li>+2 in a Weapon Skill of choice</li>\n<li>+2 Heal Others, Smite, and Turn Undead Spells</li>\n<li>Access to the Dungeon Book of the Floor club (&quot;Favored: Cleric&quot; or &quot;Favored: Paladin&quot; Spells only)</li>\n<li>+2 DR Buff</li>\n<li>Access to Club Vanquisher</li>\n<li>Must worship a deity</li>\n<li>Cannot choose this Class with access to the Desperado Club</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.weeN5h2l1xPji17I]{Boring Ol' Paladin}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.158</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.158",
+    "classType": "Paladin",
+    "bonuses": [
+      "+3 Strength",
+      "+2 Charisma",
+      "+2 Catcher Skill",
+      "+2 in a Weapon Skill of choice",
+      "+2 Heal Others, Smite, and Turn Undead Spells",
+      "Access to the Dungeon Book of the Floor club (\"Favored: Cleric\" or \"Favored: Paladin\" Spells only)",
+      "+2 DR Buff",
+      "Access to Club Vanquisher",
+      "Must worship a deity",
+      "Cannot choose this Class with access to the Desperado Club"
+    ]
+  }
+}

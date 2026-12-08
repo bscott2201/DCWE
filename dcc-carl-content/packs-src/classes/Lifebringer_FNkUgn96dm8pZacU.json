@@ -1,0 +1,36 @@
+{
+  "_id": "FNkUgn96dm8pZacU",
+  "_key": "!items!FNkUgn96dm8pZacU",
+  "name": "Lifebringer",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Lifebringer.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Druid</p>\n<p>A wasteland survivor who learned to restore dead lands and help flora thrive, taking in lost souls along the way.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Constitution</li>\n<li>+1 Intelligence</li>\n<li>+2 First Aid, Pathfinder, Regeneration, and Survival Skills</li>\n<li>+2 Nature&#39;s Breath Spell</li>\n<li>+1 Rank in all Spells with the Heal keyword</li>\n<li>Once per day, may grant Regeneration (at Skill Rank) to all party members within 30ft for 10 minutes</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.UzGDFWWgxquJOBpl]{Boring Ol' Druid}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.151</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.151",
+    "classType": "Druid",
+    "bonuses": [
+      "+2 Constitution",
+      "+1 Intelligence",
+      "+2 First Aid, Pathfinder, Regeneration, and Survival Skills",
+      "+2 Nature's Breath Spell",
+      "+1 Rank in all Spells with the Heal keyword",
+      "Once per day, may grant Regeneration (at Skill Rank) to all party members within 30ft for 10 minutes"
+    ]
+  }
+}

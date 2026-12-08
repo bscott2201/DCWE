@@ -1,0 +1,166 @@
+{
+  "_id": "UtlT2RS1mv0B3xpw",
+  "_key": "!actors!UtlT2RS1mv0B3xpw",
+  "name": "Beat Cop",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Beat Cop.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Beat Cop",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "ETEeGZGbdOtfY7Ec",
+      "_key": "!actors.items!UtlT2RS1mv0B3xpw.ETEeGZGbdOtfY7Ec",
+      "name": "Beatbox",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+3 Sonic, 15ft Burst radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.347",
+        "toHit": {
+          "base": 13,
+          "plusF": true
+        },
+        "damage": "2d8+3",
+        "damageType": "sonic",
+        "range": "",
+        "area": "15ft Burst radius",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "EYCaa11tm3VPFECl",
+      "_key": "!actors.items!UtlT2RS1mv0B3xpw.EYCaa11tm3VPFECl",
+      "name": "Truncheon",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>3d6+4 Bludgeoning, 5ft range</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.347",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "3d6+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 12,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 2,
+        "bonus": 0,
+        "modOverride": 1
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 5,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 6,
+        "bonus": 0,
+        "modOverride": 3
+      }
+    },
+    "level": 10,
+    "tier": "Level 10",
+    "size": 4,
+    "creatureType": "Construct",
+    "surprise": {
+      "base": 11,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 3,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 2,
+      "max": 2
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.347",
+    "details": {
+      "biography": "<p>Robot police officers who dance -- and smash -- to self-generated beatbox rhythms with a jazzy flare. Old-timey uniforms, truncheons, ready to &quot;whap&quot; anyone for any transgression, small or large. Fight in sync and back each other up; anyone they catch against a wall gets tossed in the Pattie Wagon (a giant grill that slices, dices, and fries crawlers into patties sold as delicacies to Noir Town&#39;s organic Mobs).</p>\n<pre><code>Beat Cop\nMob; Medium (4), Construct\n\nLevel    Surprise    Evade    Move    DR\n  10        11+F       12+F    20+S     3\n\nStr        Int       Con       Dex      Cha\n12 (+4)   2 (+1)     10 (+4)   5 (+2)    6 (+3)\n\nBeatbox: 13+F to hit, 2d8+3 Sonic, 15ft Burst radius\nTruncheon: 14+F to hit, 3d6+4 Bludgeoning, 5ft range\n\nNotes: It&#39;s Curtains for You -- Beat Cops dance in sync even when not attacking; any crawler witnessing two or more dancing together must make a Cha Stat Check (Difficulty 10+F plus the number of Beat Cops) or gain the Terrified Debuff. On the Beat -- adjacent Beat Cops performing the same attack in a round each gain +1 to hit/damage per adjacent attacking Beat Cop, up to +3; a crawler hit for 3+ HB slots can make a free Unopposed Performance Skill Check to spot the pattern and add Int as an Evade bonus against these attacks (once one crawler notices, the rest do too). Robot -- immune to Psychic damage, but DR drops to 0 against Electric attacks.\n</code></pre>\n<p>See also: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.eha8ZkvbZ8X7cZ4q.JournalEntryPage.ixCEdQoUvayaTbD8]{Locations} (Noir Town), @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.QQ26t0yevYe7KC1W]{Stat-Block-Format}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.347</em></p>",
+      "notes": ""
+    }
+  }
+}

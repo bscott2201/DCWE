@@ -1,0 +1,34 @@
+<h2>What's in here</h2>
+<p>This world runs on the <strong>Dungeon Crawler Carl RPG (Homebrew)</strong> system and the private <strong>Vault Content</strong> module built from your Obsidian vault. Everything lives in the compendium sidebar under <em>Dungeon Crawler Carl</em>, and the first time a GM loads the world you're offered a one-click import into world folders.</p>
+<ul>
+<li><strong>Rules Reference</strong>: Core Mechanics, Combat &amp; Equipment, Character Creation, Magic, GM Quick Reference, Glossary and House Rules.</li>
+<li><strong>Adventures</strong>: one journal per adventure with Overview, Locations, NPCs, Quests and Encounters pages.</li>
+<li><strong>Character options</strong>: Classes, Races, Attack Skills, Utility Skills, Spells and Iconic Gear as items you can drag onto a crawler.</li>
+<li><strong>Creatures</strong>: the Bestiary (Mobs, Bosses, NPCs, Pets) and the Iconic Crawlers, with their attacks ready to use.</li>
+</ul>
+<h2>Set the Floor</h2>
+<p>Go to <em>Game Settings &gt; Configure Settings &gt; System</em> and set <strong>Current Floor</strong>. Every +F value (Mob Surprise, Evade, attack Difficulties) and crawler Evade scores update automatically.</p>
+<h2>Making a crawler</h2>
+<ol>
+<li>Create an Actor of type <strong>Crawler</strong>. Enter the five Stat scores; Stat Mods, Mana (1:1 with Int) and Evade (10 + Dex Mod + Floor) are calculated.</li>
+<li>Drag a Race and Class onto the sheet for reference, then add their Stat bonuses into each Stat's <em>bonus</em> box.</li>
+<li>Drag Attack Skills, Utility Skills and Spells onto the sheet and set each Rank. Rank Upgrades that add damage dice (Rank 5/10/15) are applied automatically.</li>
+</ol>
+<h2>Rolling</h2>
+<ul>
+<li>Click a Stat name for a Stat Check, or a Skill/Spell to make a Check: d20 + Stat Mod + Rank. A dialog asks for Advantage/Disadvantage, a situational bonus and the Difficulty. <strong>Shift-click</strong> skips the dialog.</li>
+<li>Rank 0 (untrained) Skills roll with Disadvantage. Spells spend their Mana Cost when cast.</li>
+<li>If you have exactly one token targeted, its Evade becomes the Difficulty. Chat shows the Degree of Success: Critical Hit, Amazing Success, Success, Near Miss, Fail, Major Fail, Critical Fail.</li>
+<li>Click <em>Roll Damage</em> on the card. A Critical Hit doubles it.</li>
+</ul>
+<h2>Mob attacks and Evade Checks</h2>
+<p>Mobs don't roll to hit. Click a Mob's attack: the chat card shows the Evade Difficulty (e.g. 15+F). Players select their crawler token and click <em>Roll Evade</em> (d20 + Dex Mod). The GM rolls damage, using <em>+F (Major Fail)</em> or <em>x2 (Crit Fail)</em> when the Evade went badly.</p>
+<h2>Applying damage</h2>
+<p>Select tokens and click <em>Apply</em>, <em>Apply ½</em> (e.g. AoE after a successful Evade) or <em>Apply ¼</em>. Damage goes through DR, then Resistance (halve), Vulnerability (double) and Immunity, then becomes Health Bar slots at the Con Mod per slot; leftovers smaller than a slot are lost. A crawler at 0 slots starts Dying for Con Mod rounds. Short Rest heals 5 slots and half Mana; Long Rest restores everything.</p>
+<h2>Good to know</h2>
+<ul>
+<li>Mob Health Bars follow the Building Mobs rules: slots equal Level (max 10); Bosses use Table 50 (base + F); a stat block that prints its own Health Bar wins.</li>
+<li>Mobs whose stat blocks print Stat Mods keep those exact Mods.</li>
+<li>Bestiary entries with no stat block in the books (story NPCs) are NPC actors with their biography only.</li>
+<li>This content is built from personally owned PDFs and is for private use only.</li>
+</ul>

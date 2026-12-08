@@ -1,0 +1,20 @@
+{
+  "name": "dcwe-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "package": "node package.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5",
+    "js-yaml": "^5.5.1",
+    "marked": "^15.0.12"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "zzTOoftQdfL5iHJ0",
+  "_key": "!items!zzTOoftQdfL5iHJ0",
+  "name": "Tigran",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Species-Ancestries/Tigran.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "race",
+  "system": {
+    "description": "<p>Tiger-headed humanoids over six feet tall, covered in vibrant orange-and-black fur, with a long tail and clawed hands (great for combat, bad for lockpicking). Cunning ambush predators who prefer overwhelming speed to drawn-out fights, though their coloring makes stealth hard in most of the dungeon. Great Barbarians, Monks, and Paladins.</p>\n<p><strong>Racial Bonuses:</strong></p>\n<ul>\n<li>Size: Medium (4)</li>\n<li>+3 Dexterity</li>\n<li>+2 Strength</li>\n<li>-4 Charisma</li>\n<li>+2 Ambush, Cat-like Reflexes, and Slice Attack Skills</li>\n<li>Can see in total darkness</li>\n<li>+1 DR Buff</li>\n<li>+10ft Move</li>\n<li>Deals x2 total melee damage when attacking during a Surprise Action</li>\n<li>Disadvantage on Dexterity-based Skills requiring fine manipulation or motor coordination</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.bfTyqsXdlZdR2zZb]{Tetrakai}, @UUID[Compendium.dcc-carl-content.races.Item.2oMuo28h2ErxP07E]{Sasquatch}</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.140</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.140",
+    "size": "Medium (4)",
+    "bonuses": [
+      "Size: Medium (4)",
+      "+3 Dexterity",
+      "+2 Strength",
+      "-4 Charisma",
+      "+2 Ambush, Cat-like Reflexes, and Slice Attack Skills",
+      "Can see in total darkness",
+      "+1 DR Buff",
+      "+10ft Move",
+      "Deals x2 total melee damage when attacking during a Surprise Action",
+      "Disadvantage on Dexterity-based Skills requiring fine manipulation or motor coordination"
+    ]
+  }
+}

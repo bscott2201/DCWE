@@ -1,0 +1,197 @@
+{
+  "_id": "xB5V5xLDQNCsSKP4",
+  "_key": "!actors!xB5V5xLDQNCsSKP4",
+  "name": "Jacked Kangaroo",
+  "type": "mob",
+  "img": null,
+  "folder": "dsXUKJopN8lqgCD0",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Jacked Kangaroo.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Jacked Kangaroo",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "OVNPnkn75GIRhqaS",
+      "_key": "!actors.items!xB5V5xLDQNCsSKP4.OVNPnkn75GIRhqaS",
+      "name": "Kick",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8+4 Bludgeoning, 5ft range. On an Evade Major Fail or worse, the crawler is pushed 15ft.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.97, 102",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d8+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler is pushed 15ft."
+      }
+    },
+    {
+      "_id": "Dej8jd8hfYsPDYh6",
+      "_key": "!actors.items!xB5V5xLDQNCsSKP4.Dej8jd8hfYsPDYh6",
+      "name": "Punch",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 100,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d6+4 Bludgeoning, 5ft range.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.97, 102",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "2d6+4",
+        "damageType": "bludgeoning",
+        "range": "5ft range",
+        "area": "",
+        "effect": ""
+      }
+    },
+    {
+      "_id": "iypS8TAS5VtJb7iO",
+      "_key": "!actors.items!xB5V5xLDQNCsSKP4.iypS8TAS5VtJb7iO",
+      "name": "Tail Whip",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 200,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>1d10+4 Slashing, 5ft range. On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.</p>",
+        "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.97, 102",
+        "toHit": {
+          "base": 14,
+          "plusF": true
+        },
+        "damage": "1d10+4",
+        "damageType": "slashing",
+        "range": "5ft range",
+        "area": "",
+        "effect": "On an Evade Major Fail or worse, the crawler gains the Take Down Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "mob",
+    "stats": {
+      "str": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "int": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "con": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "dex": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      },
+      "cha": {
+        "value": 3,
+        "bonus": 0,
+        "modOverride": 2
+      }
+    },
+    "level": 8,
+    "tier": "8",
+    "size": 4,
+    "creatureType": "Animal",
+    "surprise": {
+      "base": 12,
+      "plusF": true
+    },
+    "evade": {
+      "base": 12,
+      "plusF": true
+    },
+    "move": "25+S",
+    "dr": 2,
+    "health": {
+      "value": 8,
+      "max": 8
+    },
+    "mana": {
+      "value": 3,
+      "max": 3
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "gamemasters_toolkit_digital_hi-res_watermarked.pdf p.97, 102",
+    "details": {
+      "biography": "<p>Over six-and-a-half feet of rippling marsupial muscle, fighting in an MMA style blending Muay Thai kicks with Wushu tail whips. Near-impossible to knock prone thanks to superb tail balance -- but utterly devoted to leg day, to the point that a Jacked Kangaroo caught mid-squat (even mid-combat) will simply start doing reps instead of fighting, letting crawlers walk away unmolested. Resistant to heat/fire; take 20% more damage from cold.</p>\n<h2>Stat Block</h2>\n<p><strong>Jacked Kangaroo</strong> -- Mob; Medium (4), Animal</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Surprise</th>\n<th>Evade</th>\n<th>Move</th>\n<th>DR</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>8</td>\n<td>12+F</td>\n<td>12+F</td>\n<td>25+S</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Str</th>\n<th>Int</th>\n<th>Con</th>\n<th>Dex</th>\n<th>Cha</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>10 (+4)</td>\n<td>3 (+2)</td>\n<td>10 (+4)</td>\n<td>3 (+2)</td>\n<td>3 (+2)</td>\n</tr>\n</tbody></table>\n<p><strong>Kick:</strong> 14+F to hit, 2d8+4 Bludgeoning, 5ft range. On an Evade Major Fail or worse, the crawler is pushed 15ft.\n<strong>Punch:</strong> 14+F to hit, 2d6+4 Bludgeoning, 5ft range.\n<strong>Tail Whip:</strong> 14+F to hit, 1d10+4 Slashing, 5ft range. On an Evade Major Fail or worse, the crawler gains the Take Down Debuff.</p>\n<p>See also: @UUID[Compendium.dcc-carl-content.bestiary.Actor.MVsiPZ63Y4EHVLmj]{Cocaine Kobold}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.TiHxt2EfAW1QkxFe]{Danger Dingo}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.q4jLpo2W1jgfcbnz]{Jazmanian Devil}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.PVzZIBto6yNzp0zP]{Whambat}, @UUID[Compendium.dcc-carl-content.bestiary.Actor.shTQUJebNh1CbTbi]{Mick Moran}</p>\n<p class=\"dcc-source\"><em>Source: gamemasters_toolkit_digital_hi-res_watermarked.pdf p.97, 102</em></p>",
+      "notes": ""
+    }
+  }
+}

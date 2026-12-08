@@ -1,0 +1,54 @@
+{
+  "_id": "0IonE3hynWIDkQxV",
+  "_key": "!items!0IonE3hynWIDkQxV",
+  "name": "Iron Punch",
+  "img": "icons/svg/sword.svg",
+  "folder": "kdUz1JDVA6L4ckW8",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Attack-Skills/Iron Punch.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Pugilism Damage Effect, Passive.</strong></p>\n<p>Deals +1d2 base damage.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: add 1 Rank damage die</li>\n<li>Rank 10: may choose to inflict the Stunned Debuff on the target instead of rolling damage</li>\n<li>Rank 15: add 1 Rank damage die, and the target gains the Stunned Debuff</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.rules.JournalEntry.Q4DaLytDUX1QB5qe.JournalEntryPage.WRWxtNfrJIPYpxyj]{Hand-to-Hand-Damage-Effects-Overview}, @UUID[Compendium.dcc-carl-content.attack-skills.Item.vtMOdGMagNwcwmv8]{Pugilism}, Attack Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.182",
+    "category": "attack",
+    "stat": "str",
+    "rank": 1,
+    "attackType": "melee",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "hand-to-hand-damage-effect",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "add 1 Rank damage die"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "may choose to inflict the Stunned Debuff on the target instead of rolling damage"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "add 1 Rank damage die, and the target gains the Stunned Debuff"
+      }
+    ]
+  }
+}

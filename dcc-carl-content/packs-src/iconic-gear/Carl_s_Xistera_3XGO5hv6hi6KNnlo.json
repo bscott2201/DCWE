@@ -1,0 +1,29 @@
+{
+  "_id": "3XGO5hv6hi6KNnlo",
+  "_key": "!items!3XGO5hv6hi6KNnlo",
+  "name": "Carl's Xistera",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": "<p>Gear Slot: Hand/Holding (when not retracted). A non-magical, wicker-like scoop for playing Cesta Punta, highly customized.</p>\n<ul>\n<li>Increase Throwing Skill range x4 for things thrown this way</li>\n<li>Basket is retractable via a pull-ring; retracted, it doesn&#39;t impede gauntlets</li>\n<li>Items from Inventory may be summoned (as an Action) straight into the basket; it auto-resizes for throwable items</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.636-639 (Appendix 1); par_for_the_course_pre-gens.pdf p.19-20 (Enchanted Crown of the Sepsis Whore mechanics)",
+    "slot": "hands",
+    "equipped": false,
+    "quantity": 1,
+    "dr": 0,
+    "tier": "legendary",
+    "value": 0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "B0UdS6Dw4CC4wkNQ",
+  "_key": "!actors!B0UdS6Dw4CC4wkNQ",
+  "name": "Hector",
+  "type": "mob",
+  "img": null,
+  "folder": "QOdXgJxKKpOn6Yiw",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "02-Bestiary/Monsters/Hector.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Hector",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "mana"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "OhJabj8X3fVoigLK",
+      "_key": "!actors.items!B0UdS6Dw4CC4wkNQ.OhJabj8X3fVoigLK",
+      "name": "Booze Bomb",
+      "type": "attack",
+      "img": "icons/svg/sword.svg",
+      "sort": 0,
+      "flags": {},
+      "effects": [],
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "dcc-carl",
+        "systemVersion": "0.1.0"
+      },
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "description": "<p>2d8 Fire, 30ft range, 5ft Blast radius</p>",
+        "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.452-455 (Chapter 8: Chartreuse Line)",
+        "toHit": {
+          "base": 15,
+          "plusF": true
+        },
+        "damage": "2d8",
+        "damageType": "fire",
+        "range": "30ft range",
+        "area": "5ft Blast radius",
+        "effect": "Any hit crawler gains the Shit-Faced Debuff."
+      }
+    }
+  ],
+  "system": {
+    "category": "npc",
+    "stats": {
+      "str": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "int": {
+        "value": 15,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "con": {
+        "value": 25,
+        "bonus": 0,
+        "modOverride": 5
+      },
+      "dex": {
+        "value": 14,
+        "bonus": 0,
+        "modOverride": 4
+      },
+      "cha": {
+        "value": 10,
+        "bonus": 0,
+        "modOverride": 4
+      }
+    },
+    "level": 28,
+    "tier": "28",
+    "size": 4,
+    "creatureType": "NPC (Dwarf)",
+    "surprise": {
+      "base": 14,
+      "plusF": true
+    },
+    "evade": {
+      "base": 14,
+      "plusF": true
+    },
+    "move": "20+S",
+    "dr": 4,
+    "health": {
+      "value": 10,
+      "max": 10
+    },
+    "mana": {
+      "value": 15,
+      "max": 15
+    },
+    "resistances": {
+      "resist": [],
+      "vulnerable": [],
+      "immune": []
+    },
+    "keySkills": "",
+    "keyItems": "",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.452-455 (Chapter 8: Chartreuse Line)",
+    "details": {
+      "biography": "<p>Level 28. Conductor of the Broad Beard Express, surly and standoffish -- an amateur alchemist who ventured beyond mixing drinks into real Alchemy before being &quot;promoted&quot; (forcibly reassigned) to conductor. Frizzy black hair, cigar, burnt-sugar smell. Crawlers willing to sit through his rants about family troubles and unpaid overtime can earn low-level potion recipes; genuine friendship (hard-won, given his sour mood and volatile experiments) can unlock dwarven ale and other specialized brewing knowledge.</p>\n<pre><code>Hector. Level 28.\n\nNPC; Medium (4), Humanoid\n\nLevel / Surprise / Evade / Move / DR\n28 / 14+F / 14+F / 20+S / 4\n\nStr / Int / Con / Dex / Cha\n25 (+5) / 15 (+4) / 25 (+5) / 14 (+4) / 10 (+4)\n\nBooze Bomb: 15+F to hit, 2d8 Fire, 30ft range, 5ft Blast radius\n  Any hit crawler gains the Shit-Faced Debuff.\n</code></pre>\n<p>Runs the engine of the Broad Beard Express, which also carries a Ghoul Generator (see @UUID[Compendium.dcc-carl-content.bestiary.Actor.gJzeyt2hoaUJAwCZ]{Blister Ghoul}) behind a normally-sealed sliding door.</p>\n<h2>See also</h2>\n<ul>\n<li>@UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#chartreuse-line-neighborhood]{Chartreuse Line} Neighborhood write-up: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL#chartreuse-line]{Locations}</li>\n<li>Broad Beard Express: @UUID[Compendium.dcc-carl-content.adventures.JournalEntry.vmpjXFLpYqcwHT73.JournalEntryPage.IdtMCA8ohZ8YD8EL]{Locations}</li>\n</ul>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.452-455 (Chapter 8: Chartreuse Line)</em></p>",
+      "notes": ""
+    }
+  }
+}

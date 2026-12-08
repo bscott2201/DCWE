@@ -1,0 +1,17 @@
+{
+  "_id": "QfIsjmK2Lx2qTsZv",
+  "_key": "!folders!QfIsjmK2Lx2qTsZv",
+  "name": "Strength",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "description": "",
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  }
+}

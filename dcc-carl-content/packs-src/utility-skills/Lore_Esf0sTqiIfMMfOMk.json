@@ -1,0 +1,54 @@
+{
+  "_id": "Esf0sTqiIfMMfOMk",
+  "_key": "!items!Esf0sTqiIfMMfOMk",
+  "name": "Lore",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "2Ag7b7H8f1T9i54j",
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Combat/Utility-Skills/Lore.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "skill",
+  "system": {
+    "description": "<p><strong>Governing Stat:</strong> Intelligence</p>\n<p>Studied knowledge of dungeon goings-on. Unopposed Skill Check; on Success, know something about a neighborhood, its Mobs, or how to avoid angering locals.</p>\n<p><strong>Upgrades:</strong></p>\n<ul>\n<li>Rank 5: can identify the major factions in the area</li>\n<li>Rank 10: aware of important local NPCs (without demanding it all up front)</li>\n<li>Rank 15: Advantage on the first Charisma-based Skill Check when encountering an organized group in a neighborhood</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.races.Item.ZIceaLPAYs7AWZUG]{Elf, High}, @UUID[Compendium.dcc-carl-content.classes.Item.anhshaVoICe1eKuz]{Douchy Wizard School Wand-Maker}, Utility Skills</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.197",
+    "category": "utility",
+    "stat": "int",
+    "rank": 1,
+    "attackType": "none",
+    "damage": "",
+    "damageStat": "",
+    "damageType": "",
+    "range": "",
+    "limitations": "",
+    "group": "",
+    "upgrades": [
+      {
+        "rank": 5,
+        "dice": "",
+        "text": "can identify the major factions in the area"
+      },
+      {
+        "rank": 10,
+        "dice": "",
+        "text": "aware of important local NPCs (without demanding it all up front)"
+      },
+      {
+        "rank": 15,
+        "dice": "",
+        "text": "Advantage on the first Charisma-based Skill Check when encountering an organized group in a neighborhood"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "uSSgoylTIXvV26Hz",
+  "_key": "!items!uSSgoylTIXvV26Hz",
+  "name": "Boring Ol' Fighter",
+  "img": "icons/svg/book.svg",
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dcc-carl-content": {
+      "sourceNote": "01-Rules-Reference/Character-Creation/Classes/Boring Ol' Fighter.md"
+    }
+  },
+  "effects": [],
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "dcc-carl",
+    "systemVersion": "0.1.0"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "type": "class",
+  "system": {
+    "description": "<p><strong>Class Type:</strong> Fighter</p>\n<p>No big decisions here -- run up and hit stuff. Decent fighting ability, weak at magic, and that&#39;s fine.</p>\n<p><strong>Class Bonuses:</strong></p>\n<ul>\n<li>+2 Strength and Constitution</li>\n<li>+5 in a Weapon Skill of choice</li>\n<li>+3 Dodge Skill</li>\n<li>+2 in two of: Aiming, Attack of Opportunity, Catcher, Shield Block, or Zone of Control Skills</li>\n<li>Can access any Weapon Training Guild; on arrival at each floor, a coupon for one free training</li>\n</ul>\n<p>See also: @UUID[Compendium.dcc-carl-content.classes.Item.rgw7WVJNlPwNJRAZ]{Pit Fighter}, Classes</p>\n<p class=\"dcc-source\"><em>Source: carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.152</em></p>",
+    "source": "carl_rpg_core_rulebook_digital_hi-res_watermarked.pdf p.152",
+    "classType": "Fighter",
+    "bonuses": [
+      "+2 Strength and Constitution",
+      "+5 in a Weapon Skill of choice",
+      "+3 Dodge Skill",
+      "+2 in two of: Aiming, Attack of Opportunity, Catcher, Shield Block, or Zone of Control Skills",
+      "Can access any Weapon Training Guild; on arrival at each floor, a coupon for one free training"
+    ]
+  }
+}
